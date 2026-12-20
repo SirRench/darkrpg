@@ -1,0 +1,159 @@
+{
+	"name": "fortified_towns:forlorn_castle",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_entrance",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_grandhall1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_17x17_1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_17x17_2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_17x17_3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_5x5_1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_5x5_2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_5x5_3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_7x7_1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_7x7_2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_7x7_3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_7x7_4",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_7x7_5",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_7x7_6",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_9x9_1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_9x9_2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_9x9_3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

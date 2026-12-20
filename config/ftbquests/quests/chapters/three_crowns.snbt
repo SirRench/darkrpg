@@ -1,0 +1,322 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "three_crowns"
+	group: ""
+	icon: "minecraft:white_banner"
+	id: "67CC65A6C6D1B687"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["604319797BAEA2F0"]
+			description: [
+				"Отправляйся на север, в студёные земли (z меньше -1500)."
+				"Квест зачтётся сам, когда ты войдёшь в земли Севера."
+				"Найди деревню и поговори с Глашатаем Северной короны (ПКМ по NPC)."
+			]
+			icon: "minecraft:snowball"
+			id: "75EFA91BAD4602BF"
+			rewards: [
+				{
+					id: "1715147E91ED48B0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 18
+					id: "57E8D7506C0BE6C3"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players add {p} darkrpg.rep_north 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "2E0FC6D3CFD8B4B3"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "3FF75544FDCBFCB8"
+				ignore_dimension: false
+				position: [I;
+					-5000
+					-64
+					-5000
+				]
+				size: [I;
+					10000
+					384
+					3500
+				]
+				type: "location"
+			}]
+			title: "Северная корона"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["604319797BAEA2F0"]
+			description: [
+				"Отправляйся на восток (x больше 1500) в земли торговых городов."
+				"Квест зачтётся сам при входе в земли Востока."
+				"Поговори с Глашатаем Вольных городов (ПКМ по NPC)."
+			]
+			icon: "minecraft:gold_ingot"
+			id: "5FD8B90913BAC160"
+			rewards: [
+				{
+					id: "721CF13A7E44E6FE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 24
+					id: "021F4621204D91BE"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players add {p} darkrpg.rep_east 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "1EB49E83A111F1A5"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "3CF6E779AFD4D63B"
+				ignore_dimension: false
+				position: [I;
+					1500
+					-64
+					-1500
+				]
+				size: [I;
+					3500
+					384
+					6500
+				]
+				type: "location"
+			}]
+			title: "Вольные города"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["604319797BAEA2F0"]
+			description: [
+				"Отправляйся на запад (x меньше -1500) в леса и руины."
+				"Квест зачтётся сам при входе в земли Запада."
+				"Поговори с Глашатаем Древнего предела (ПКМ по NPC)."
+			]
+			icon: "minecraft:oak_sapling"
+			id: "68C307FD83C59F4D"
+			rewards: [
+				{
+					id: "6C4D24DF70184A7E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 18
+					id: "0B05A6D92F8D7263"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players add {p} darkrpg.rep_west 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "67CD40D2063493D0"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "5CF6BF9F018F132B"
+				ignore_dimension: false
+				position: [I;
+					-5000
+					-64
+					-1500
+				]
+				size: [I;
+					3500
+					384
+					6500
+				]
+				type: "location"
+			}]
+			title: "Древний предел"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["75EFA91BAD4602BF"]
+			description: [
+				"Лордам Севера нужны уголь для очагов и кожа для тёплой одежды."
+				"Выполняй заказ, чтобы крепить доверие Севера."
+				"Сдавай предметы, нажав на задание."
+			]
+			icon: "minecraft:coal"
+			id: "131B8B667176EF6D"
+			rewards: [
+				{
+					id: "30286B11A2EE58A8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 27
+					id: "7715DFC0BDF39FAA"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players add {p} darkrpg.rep_north 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "7D00F078018E74A5"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "02A29D1289E6A8CA"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "2909C71183E3A2B5"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			title: "Заказ Северной короны"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5FD8B90913BAC160"]
+			description: [
+				"Купеческим домам нужен хлеб для караванов и железо для охраны."
+				"Выполняй заказ, чтобы крепить доверие Вольных городов."
+				"Сдавай предметы, нажав на задание."
+			]
+			icon: "minecraft:bread"
+			id: "5D9B0FB9607CC467"
+			rewards: [
+				{
+					id: "1EF510438B2EA0E6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 36
+					id: "0677EEC29DC71485"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players add {p} darkrpg.rep_east 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "038C5DFD30D8ED23"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "761DC694C194DC2A"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "4C9E04E4BFAD2563"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			title: "Заказ Вольных городов"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["68C307FD83C59F4D"]
+			description: [
+				"Хранителям лесов нужна древесина для построек и изумруды для обрядов."
+				"Выполняй заказ, чтобы крепить доверие Древнего предела."
+				"Сдавай предметы, нажав на задание."
+			]
+			icon: "minecraft:emerald"
+			id: "7A207C8D62452A32"
+			rewards: [
+				{
+					id: "6A99ECDD3B3BF7A6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 27
+					id: "0CE98114A14F6CEC"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players add {p} darkrpg.rep_west 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "763CCF25E1C6AFC7"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "3E9F553DA7C6DA86"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "0C4CF566B690ED94"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "Заказ Древнего предела"
+			x: -2.0d
+			y: 2.0d
+		}
+	]
+	title: "Три короны"
+}

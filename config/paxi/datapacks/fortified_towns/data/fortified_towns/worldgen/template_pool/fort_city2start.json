@@ -1,0 +1,15 @@
+{
+	"name": "fortified_towns:fort_city2start",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_gate",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

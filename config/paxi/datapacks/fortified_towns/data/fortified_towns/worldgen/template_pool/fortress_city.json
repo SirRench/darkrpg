@@ -1,0 +1,456 @@
+{
+	"name": "fortified_towns:fortress_city",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 11,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_block1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 6,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_block2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_wall",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_wall2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house4",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house5",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house6",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house7",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house8",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house9",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house10",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house11",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house12",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house13",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_house14",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_plaza1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_plaza2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_plaza3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_plaza4",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_largehouse1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_largehouse2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_university",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_park1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_park2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_vineyard",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 9,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_garrison",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_farm",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_largeapartment",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_largeapartment1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_largeapartment2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_largeapartmentroof",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 6,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartmentfloor1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 6,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartmentfloor2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartment1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartment2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartment3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartment4",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartmentroof1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_apartmentroof2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under4",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under5",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under6",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_under7",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fortress_city/fortress_city_wall_corner",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

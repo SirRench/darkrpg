@@ -1,0 +1,6 @@
+kill @e[type=minecraft:villager,distance=..300,tag=!darkrpg_cap_trader]
+kill @e[type=minecraft:armor_stand,distance=..300,tag=!cap_probe_west]
+kill @e[type=minecraft:painting,distance=..300]
+kill @e[type=minecraft:item_frame,distance=..300]
+kill @e[type=minecraft:glow_item_frame,distance=..300]
+kill @e[type=minecraft:falling_block,distance=..300]

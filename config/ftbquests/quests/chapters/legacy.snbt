@@ -1,0 +1,117 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "legacy"
+	group: ""
+	icon: "minecraft:dragon_egg"
+	id: "48F1E15D32640B0A"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5B0F59A250EC7775"]
+			description: [
+				"Ты прошёл Край и одолел дракона."
+				"Принеси его дыхание — оно откроет последнюю тайну гильдии."
+			]
+			icon: "minecraft:dragon_egg"
+			id: "0D27AF127AD119B2"
+			rewards: [
+				{
+					id: "6A3BC6FCE541E763"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6F6ED8C4F8D37F77"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players set {p} darkrpg.guild_rank 4"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "1A2088AF3FF8E362"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "35F6C87803B90EA5"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			title: "Дыхание дракона"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D27AF127AD119B2"]
+			description: ["Собери хорус и жемчуг Края — следы древней магии ордена."]
+			icon: "minecraft:chorus_fruit"
+			id: "68FD25FE1C1D9986"
+			rewards: [
+				{
+					id: "57BE5B4877004707"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "490ECF1C3400BDEC"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4678F79CC97FBD2D"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5024A907CC7208EB"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "Осколки Края"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68FD25FE1C1D9986"]
+			description: [
+				"Ты доказал, что достоин звания Мастера гильдии."
+				"Добудь яйцо дракона — символ возрождённого ордена."
+			]
+			icon: "minecraft:dragon_egg"
+			id: "0EFFF309006AC263"
+			rewards: [
+				{
+					id: "614F958A3308F6D5"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 3
+					id: "7F30F6A91FEC7D7A"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7C1A9E4D52B36F01"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			title: "Наследие ордена"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "Наследие гильдии"
+}

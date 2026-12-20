@@ -1,0 +1,15 @@
+{
+	"name": "fortified_towns:forlorn_castle",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:forlorn_castle/forlorn_castle_throne",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

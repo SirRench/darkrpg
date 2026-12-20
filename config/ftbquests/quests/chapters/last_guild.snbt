@@ -1,0 +1,300 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "last_guild"
+	group: ""
+	icon: "minecraft:anvil"
+	id: "487191C389E61913"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["604319797BAEA2F0"]
+			description: [
+				"Глава I. Последний очаг — всё, что осталось от ордена авантюристов."
+				"Зима уже здесь. Скрафти 8 факелов, чтобы осветить путь, и прочитай «Спутник авантюриста»."
+			]
+			icon: "minecraft:written_book"
+			id: "7D68718DFFF35277"
+			rewards: [
+				{
+					id: "3194D30450D360A5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 9
+					id: "73D9194C1BC0CFB1"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players set {p} darkrpg.guild_rank 1"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "295F64E8287F0D1D"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "7D8330376BD044AD"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "Пепел и очаг"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D68718DFFF35277"]
+			description: [
+				"Людям в деревнях нужны еда и тепло."
+				"Собери 8 хлеба и 16 угля и сдай заказ — всё уйдёт жителям."
+				"Сдавай предметы, нажав на задание."
+			]
+			icon: "minecraft:bread"
+			id: "16F0C9852343A652"
+			rewards: [
+				{
+					id: "4BC40534DAA8EFFA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					count: 18
+					id: "0EB5120D7D4BB67F"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "696F798DE6E87D8E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "42072B10C5650347"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			title: "Первый заказ: провизия"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16F0C9852343A652"]
+			description: [
+				"Нежить и звери не дают людям жить спокойно."
+				"Очисти окрестности от зомби и скелетов."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4979E3B87D61102C"
+			rewards: [
+				{
+					id: "6066EC7FB5B75C21"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 27
+					id: "2CEFDE9A55617E43"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					id: "6D75485E495D935D"
+					type: "kill"
+					value: 8L
+				}
+				{
+					entity: "minecraft:skeleton"
+					id: "707215FE8E10D4AA"
+					type: "kill"
+					value: 5L
+				}
+			]
+			title: "Защита деревень"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4979E3B87D61102C"]
+			description: [
+				"Переночуй в поселении (квест зачтётся после сна в кровати)."
+				"Найди старосту или глашатая (ПКМ по NPC — поговорить)."
+				"Не забывай про розыск: убийства жителей и стражников приводят стражу."
+			]
+			icon: "minecraft:compass"
+			id: "3A2F87794AC929F8"
+			rewards: [
+				{
+					id: "3DA9EE0FBFB503B7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 18
+					id: "67C5246B4A3B9D3C"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players set {p} darkrpg.guild_rank 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "13657D93A2F714B0"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "490C9FFE82B8B3E4"
+				type: "advancement"
+			}]
+			title: "След гильдии"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A2F87794AC929F8"]
+			description: [
+				"Доверие не купишь за один вечер."
+				"Сдай 8 изумрудов в пользу гильдии — и люди тебе поверят."
+				"Сдавай предметы, нажав на задание."
+			]
+			icon: "minecraft:emerald"
+			id: "27B1ACE7D75A9311"
+			rewards: [
+				{
+					id: "62A52CF68753EC33"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 27
+					id: "1798EE49AFAA5DCF"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					command: "/scoreboard players set {p} darkrpg.guild_rank 3"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "3B8EB059186A0A24"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "63D01EA5719F1BEE"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "Доверие людей"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["27B1ACE7D75A9311"]
+			description: [
+				"Слухи ведут на Север, в студёные пустоши."
+				"Собери алмазы и подготовь крепкое снаряжение."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2A7DDE9A47977290"
+			rewards: [
+				{
+					id: "504738B6F73230AE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 36
+					id: "59EA007EF99FD1E1"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 5L
+				id: "13B1F1EAB608B5EF"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "Снаряжение для Севера"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A7DDE9A47977290"]
+			description: [
+				"Последняя печать ордена спрятана в Краю — за драконом."
+				"Собери жемчуг Края и стержни ифритов, найди крепость и построй портал."
+				"Только пройдя Край, ты узнаешь правду о падении гильдии и вернёшь её имя."
+			]
+			icon: "minecraft:ender_eye"
+			id: "5B0F59A250EC7775"
+			rewards: [
+				{
+					id: "29AFBF6D025DFFA4"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 45
+					id: "67ED44954D97C40A"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 12L
+					id: "7D9419554CAC15E6"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5334CCB226DAE3AD"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			title: "Печать гильдии"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	title: "Последняя гильдия"
+}

@@ -1,0 +1,186 @@
+{
+	"name": "fortified_towns:fort_city2",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 10,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_path1",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_path2",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_path3",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_path4",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_path5",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_path6",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_innerhouse1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_innerhouse2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_stable",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_blockhouse1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 4,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_blockhouse2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_blockhouse3",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_blockhouse4",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_blockhouse5",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 6,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_wall1",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_wall2",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_wall3",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_wall4",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_wall5",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_city2/fort_city2_gate",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

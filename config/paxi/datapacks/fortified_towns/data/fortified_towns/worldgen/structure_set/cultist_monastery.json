@@ -1,0 +1,15 @@
+{
+	"placement": {
+		"type": "minecraft:random_spread",
+		"salt": 20273513,
+		"separation": 35,
+		"spacing": 70,
+		"frequency": 0.9
+	},
+	"structures": [
+		{
+			"structure": "fortified_towns:cultist_monastery",
+			"weight": 1
+		}
+	]
+}

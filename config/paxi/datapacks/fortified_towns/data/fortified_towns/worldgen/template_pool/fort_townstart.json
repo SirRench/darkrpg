@@ -1,0 +1,15 @@
+{
+	"name": "fortified_towns:fort_townstart",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_path1_intersection",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

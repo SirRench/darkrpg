@@ -1,0 +1,15 @@
+{
+	"placement": {
+		"type": "minecraft:random_spread",
+		"salt": 23681372,
+		"separation": 50,
+		"spacing": 55,
+		"frequency": 0.6
+	},
+	"structures": [
+		{
+			"structure": "fortified_towns:lost_library",
+			"weight": 1
+		}
+	]
+}

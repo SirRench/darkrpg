@@ -1,0 +1,186 @@
+{
+	"name": "fortified_towns:fort_town",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_house1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_path1_across",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_path1_corner",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_tavern1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 10,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_house2",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_blacksmith1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_farm1",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_wallgate_across",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_tower1_across",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_tower1_corner",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_wall_across",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_small_fortress",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_market",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_market_stalls",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_small_wall",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_inn",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 5,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_bakery",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 3,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_library",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 2,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_bell_tower",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	},
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:fort_town/fort_town_path1_intersection",
+		"processors": "minecraft:empty",
+			"projection": "terrain_matching",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

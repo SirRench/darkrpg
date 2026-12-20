@@ -1,0 +1,1 @@
+execute if score @s darkrpg.wanted matches 2.. unless entity @e[type=minecraft:vindicator,tag=darkrpg_bounty,distance=..96] unless score @s darkrpg.cd_bounty matches 1.. run function darkrpg:crime/spawn_hunter

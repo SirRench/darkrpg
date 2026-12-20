@@ -1,0 +1,17 @@
+# Локальные данные игры
+saves/
+logs/
+screenshots/
+crash-reports/
+xaero/
+XaeroWaypoints_BACKUP240807/
+modernfix/
+local/
+easy_npc/
+patchouli_books/
+patchouli_data.json
+usercache.json
+usernamecache.json
+mods-backup/
+*.tmp
+__pycache__/

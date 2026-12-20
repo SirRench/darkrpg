@@ -1,0 +1,15 @@
+{
+	"name": "fortified_towns:cultist_monastery",
+	"fallback": "minecraft:empty",
+	"elements": [
+	{
+		"weight": 1,
+		"element": {
+			"location": "fortified_towns:cultist_monastery/cultist_monastery",
+		"processors": "minecraft:empty",
+			"projection": "rigid",
+		"element_type": "minecraft:single_pool_element"
+		}
+	}
+	]
+}

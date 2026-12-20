@@ -1,0 +1,15 @@
+{
+	"placement": {
+		"type": "minecraft:random_spread",
+		"salt": 165125516,
+		"separation": 50,
+		"spacing": 150,
+		"frequency": 0.2
+	},
+	"structures": [
+		{
+			"structure": "fortified_towns:forlorn_castle",
+			"weight": 1
+		}
+	]
+}

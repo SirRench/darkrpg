@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 15369816,
+    "separation": 35,
+    "spacing": 55,
+    "frequency": 0.0
+  },
+  "structures": [
+    {
+      "structure": "fortified_towns:youthful_village",
+      "weight": 1
+    }
+  ]
+}

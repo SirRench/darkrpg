@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 25395882,
+    "separation": 40,
+    "spacing": 58,
+    "frequency": 0.0
+  },
+  "structures": [
+    {
+      "structure": "fortified_towns:fort_city2",
+      "weight": 1
+    }
+  ]
+}

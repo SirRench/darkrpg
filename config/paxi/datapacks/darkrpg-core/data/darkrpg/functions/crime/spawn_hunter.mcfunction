@@ -1,0 +1,8 @@
+scoreboard players set @s darkrpg.cd_bounty 30
+tellraw @s [{"text":"[Розыск] ","color":"red"},{"text":"Стража или охотники вышли на ваш след!","color":"gray"}]
+execute if entity @e[type=minecraft:villager,distance=..48,tag=!darkrpg_service_npc] run summon minecraft:vindicator ~ ~ ~ {Tags:["darkrpg_bounty","darkrpg_bounty_spawn"],CustomName:'{"text":"Стражник короны","color":"red"}',PersistenceRequired:1b,HandItems:[{id:"minecraft:iron_sword",Count:1b},{}]}
+execute if entity @e[type=minecraft:villager,distance=..48,tag=!darkrpg_service_npc] if score @s darkrpg.wanted matches 4 run summon minecraft:vindicator ~ ~ ~ {Tags:["darkrpg_bounty","darkrpg_bounty_spawn"],CustomName:'{"text":"Стражник короны","color":"red"}',PersistenceRequired:1b,HandItems:[{id:"minecraft:iron_sword",Count:1b},{}]}
+execute unless entity @e[type=minecraft:villager,distance=..48,tag=!darkrpg_service_npc] run summon minecraft:vindicator ~ ~ ~ {Tags:["darkrpg_bounty","darkrpg_bounty_spawn"],CustomName:'{"text":"Охотник за головами","color":"red"}',PersistenceRequired:1b,HandItems:[{id:"minecraft:iron_sword",Count:1b},{}]}
+execute unless entity @e[type=minecraft:villager,distance=..48,tag=!darkrpg_service_npc] if score @s darkrpg.wanted matches 4 run summon minecraft:vindicator ~ ~ ~ {Tags:["darkrpg_bounty","darkrpg_bounty_spawn"],CustomName:'{"text":"Охотник за головами","color":"red"}',PersistenceRequired:1b,HandItems:[{id:"minecraft:iron_sword",Count:1b},{}]}
+execute at @s run spreadplayers ~ ~ 3 14 false @e[tag=darkrpg_bounty_spawn,distance=..32]
+tag @e[tag=darkrpg_bounty_spawn] remove darkrpg_bounty_spawn
