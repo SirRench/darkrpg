@@ -45,3 +45,8 @@ https://creativecommons.org/licenses/by/4.0/
 - Tenebrous Brothers Carnival - Act One — Kevin MacLeod (incompetech.com), CC BY 4.0
 
 Использование в сборке: замена фоновой музыки Minecraft (меню, Верхний мир, Нижний мир, Край, творчество, под водой, титры, бой с драконом) и всех 16 музыкальных пластинок.
+
+Боевая музыка (мод Mob Battle Music, переопределение треков ресурспаком):
+- Aggro (стычки с мобами): Five Armies — Kevin MacLeod (incompetech.com), CC BY 4.0
+- Player (PvP): Final Battle of the Dark Wizards — Kevin MacLeod (incompetech.com), CC BY 4.0
+- Non-aggro (напряжение рядом с мобами): Oppressive Gloom — Kevin MacLeod (incompetech.com), CC BY 4.0
