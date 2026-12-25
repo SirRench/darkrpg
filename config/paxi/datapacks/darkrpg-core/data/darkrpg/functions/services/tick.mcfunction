@@ -8,3 +8,4 @@ execute if score #alchemist darkrpg.camp matches 1 unless entity @e[tag=darkrpg_
 execute if score #cook darkrpg.camp matches 1 unless entity @e[tag=darkrpg_trader_cook,distance=..96] run function darkrpg:services/spawn_cook
 execute if score #dragonkeeper darkrpg.camp matches 1 unless entity @e[tag=darkrpg_trader_dragonkeeper,distance=..96] run function darkrpg:services/spawn_dragonkeeper
 execute if score #trainer darkrpg.camp matches 1 unless entity @e[tag=darkrpg_trader_trainer,distance=..96] run function darkrpg:services/spawn_trainer
+function darkrpg:services/markers
