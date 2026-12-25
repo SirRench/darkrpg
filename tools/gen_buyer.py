@@ -97,7 +97,6 @@ def price_item(i):
     # exclude obvious junk/technical/building basics
     base_name = path.split('/')[-1]
     if ZERO_PAT.search(base_name): return 0
-    if base_name.startswith(('dirt', 'grass', 'stone', 'cobble', 'deepslate', 'sand', 'snow', 'ice', 'netherrack', 'end_stone')) and not any(m in base_name for m in ('ore','block')): return 0
     if any(base_name.endswith(s) for s in ('_stairs','_slab','_wall','_fence','_fence_gate','_door','_trapdoor','_button','_pressure_plate','_sign','_hanging_sign','_boat','_chest_boat','_carpet','_banner','_bed','_glass','_pane','_bars','_ladder','_rail','_candle')):
         return 0
     if base_name.endswith(('_ore','_planks','_log','_stem','_hyphae','_wood')):
@@ -131,6 +130,8 @@ def price_item(i):
     if 'food' in base_name or base_name.startswith(('cooked_','raw_','roasted_','baked_','fried_','smoked_','grilled_')): return 8
     if base_name.endswith('_tier') or 'template' in base_name or 'upgrade' in base_name: return 256
     if base_name.endswith('_potion') or base_name == 'potion' or base_name.endswith('_spell_book') or base_name.endswith('_scroll') or 'spellbook' in base_name: return 256
+    # basic terrain blocks are worthless, but tools/items with these prefixes (stone_axe, ice_dragon_heart, ...) keep their price
+    if base_name.startswith(('dirt', 'grass', 'stone', 'cobble', 'deepslate', 'sand', 'snow', 'ice', 'netherrack', 'end_stone')) and not any(m in base_name for m in ('ore','block')): return 0
     # modded unknown item: small positive so buyer accepts almost anything (building blocks already excluded)
     return 16
 
