@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# ВНИМАНИЕ: этот файл устарел относительно текущих глав в config/ftbquests (другие id/структура). Не запускать без сверки: перезапишет актуальные главы.
 """DarkRPG FTB Quests generator. Part 1: tutorial (10), adventurer handbook (15), camp upgrade (10).
 Story / Ice and Fire / Backpack chapters are added in the next step."""
 import os, json, hashlib, re, sys, io
