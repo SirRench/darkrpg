@@ -1,0 +1,76 @@
+{
+  "content": {
+    "fletcher_obj_bone": {
+      "type": "item",
+      "content": "minecraft:bone",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 12,
+      "weightMult": 0.5
+    },
+    "fletcher_obj_feather": {
+      "type": "item",
+      "content": "minecraft:feather",
+      "amount": {
+        "min": 6,
+        "max": 18
+      },
+      "unitWorth": 15,
+      "weightMult": 0.7
+    },
+    "fletcher_obj_flint": {
+      "type": "item",
+      "content": "minecraft:flint",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 15,
+      "weightMult": 0.7
+    },
+    "fletcher_obj_phantom_membrane": {
+      "type": "item",
+      "content": "minecraft:phantom_membrane",
+      "amount": {
+        "min": 3,
+        "max": 6
+      },
+      "unitWorth": 900,
+      "rarity": "RARE",
+      "weightMult": 0.12
+    },
+    "fletcher_obj_stick": {
+      "type": "item",
+      "content": "minecraft:stick",
+      "amount": {
+        "min": 8,
+        "max": 32
+      },
+      "unitWorth": 8,
+      "weightMult": 0.7
+    },
+    "fletcher_obj_string": {
+      "type": "item",
+      "content": "minecraft:string",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 15,
+      "weightMult": 0.6
+    },
+    "fletcher_obj_target": {
+      "type": "item",
+      "content": "minecraft:target",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 200,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.25
+    }
+  }
+}

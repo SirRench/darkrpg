@@ -1,0 +1,515 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "adventurer"
+	group: ""
+	icon: "minecraft:book"
+	id: "1A034FFB92EA07A6"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Corpse оставляет после смерти труп со всем инвентарём, бронёй, оффхендом и Curios (включая рюкзак)."
+				"Труп не исчезает со временем; открыть его можешь только ты. Подойди и забери вещи."
+				"Рюкзак Traveler's Backpack надевается на спину, внутри есть спальник для ночлега в дороге (точку возрождения он не меняет)."
+				"Отметь выполнение галочкой в задании."
+			]
+			icon: "minecraft:chest"
+			id: "3FDB95E96C0BAC51"
+			rewards: [
+				{
+					id: "49900039FF4E6DB5"
+					type: "xp"
+					xp: 20
+				},
+				{
+					count: 8
+					id: "A9EF36AF76FF3C9C"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "E92D8377AEA6D68B"
+				type: "checkmark"
+			}
+			]
+			title: "Могила и рюкзак"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Waystones добавляет обелиски — точки быстрого перемещения. Они стоят в деревнях и в лагере."
+				"Подойди к обелиску и активируй его (ПКМ). После этого между открытыми обелисками можно телепортироваться."
+				"Отметь галочкой, когда активируешь первый обелиск."
+			]
+			icon: "waystones:waystone"
+			id: "DFC68B127E84940F"
+			rewards: [
+				{
+					id: "CC8194117C7E56B1"
+					type: "xp"
+					xp: 25
+				},
+				{
+					count: 4
+					id: "780C22C53F920AD2"
+					item: "waystones:warp_dust"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "1A58B98504EF4D1A"
+				type: "checkmark"
+			}
+			]
+			title: "Обелиск"
+			x: 0.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["DFC68B127E84940F"]
+			description: [
+				"Варп-камень — переносной обелиск: подержи его в руке, чтобы открыть список открытых точек и телепортироваться."
+				"Скрафти варп-камень (рецепт смотри в JEI) или найди его в сундуках."
+				"Держи варп-камень в инвентаре — задача проверит его наличие."
+			]
+			icon: "waystones:warp_stone"
+			id: "AE79CAFC518468E2"
+			rewards: [
+				{
+					id: "C613830C03E76F14"
+					type: "xp"
+					xp: 30
+				},
+				{
+					count: 1
+					id: "ACA4BF23A6B801AB"
+					item: "waystones:warp_scroll"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "B1FC5AA726AF2A68"
+				item: "waystones:warp_stone"
+				type: "item"
+			}
+			]
+			title: "Варп-камень"
+			x: 2.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Доски заказов Bountiful стоят в деревнях. Подойди к доске и возьми заказ (ПКМ)."
+				"У заказа есть цель (принести предметы, убить мобов и т.п.), награда и срок; сдать его можно на той же доске."
+				"Отметь галочкой, когда возьмёшь первый заказ."
+			]
+			icon: "bountiful:decree"
+			id: "30677B70462CC5FC"
+			rewards: [
+				{
+					id: "EB7EA2DF0CAF375C"
+					type: "xp"
+					xp: 25
+				},
+				{
+					count: 4
+					id: "4179BC17B717E30E"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "F7C26AA2211090BF"
+				type: "checkmark"
+			}
+			]
+			title: "Заказ на доске"
+			x: 0.0d
+			y: 4.0d
+		},
+		{
+			dependencies: ["30677B70462CC5FC"]
+			description: [
+				"Выполни взятый заказ и сдай его на доске Bountiful — ждать таймер не нужно."
+				"За заказы платят медью, железными монетами и полезными предметами; декрет (decree) меняет пул заказов."
+				"Отметь галочкой, когда сдашь первый заказ."
+			]
+			icon: "bountiful:decree"
+			id: "FE365B1D75EA8345"
+			rewards: [
+				{
+					id: "D4E77A7F9492C8A3"
+					type: "xp"
+					xp: 35
+				},
+				{
+					count: 4
+					id: "0C0A71C5A76E0AD9"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "2C1B2218550CBD93"
+				type: "checkmark"
+			}
+			]
+			title: "Сдать заказ"
+			x: 2.0d
+			y: 4.0d
+		},
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Подсезон длится 5 дней, сезон — 15, год — 60. Сезоны меняют погоду, урожай и вид мира."
+				"Календарь Serene Seasons показывает текущий сезон и его день; датчик сезонов (season_sensor) можно поставить дома."
+				"Скрафти или купи календарь (у Повара — 18 меди) и держи его в инвентаре."
+			]
+			icon: "sereneseasons:calendar"
+			id: "E9B5E9D7DDE5B13F"
+			rewards: [
+				{
+					id: "58B3FC413B83A483"
+					type: "xp"
+					xp: 25
+				},
+				{
+					count: 4
+					id: "ABBDC94667883205"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "8B146D0BEC2F6B3E"
+				item: "sereneseasons:calendar"
+				type: "item"
+			}
+			]
+			title: "Календарь сезонов"
+			x: 0.0d
+			y: 6.0d
+		},
+		{
+			dependencies: ["E9B5E9D7DDE5B13F"]
+			description: [
+				"Зимой большинство культур не растёт. Исключения — капуста Farmer's Delight, снежники и ели; теплица из стекла помогает и в холод."
+				"Посади капусту (семена капусты продаёт Повар) и собери 3 кочана. Держи их в инвентаре."
+				"Семена и овощи не списываются, если не просит задача."
+			]
+			icon: "farmersdelight:cabbage"
+			id: "4BFFE064303D2C58"
+			rewards: [
+				{
+					id: "242352E40DF469D5"
+					type: "xp"
+					xp: 30
+				},
+				{
+					count: 2
+					id: "AA694F19D3C3A326"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 3L
+				id: "80BF345A9D3757FF"
+				item: "farmersdelight:cabbage"
+				type: "item"
+			}
+			]
+			title: "Зимние культуры"
+			x: 2.0d
+			y: 6.0d
+		},
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Epic Fight меняет бой: выносливость, комбо, блок, парирование и уклонение. Клавиша N открывает дерево навыков Epic Fight, K — дерево Pufferfish."
+				"Скрафти боккен (epicfight:bokken) и поставь стойку для брони — на ней удобно тренироваться."
+				"Держи боккен и стойку для брони в инвентаре."
+			]
+			icon: "epicfight:bokken"
+			id: "E05B6B585CA0107B"
+			rewards: [
+				{
+					id: "56AB5A4D27540B25"
+					type: "xp"
+					xp: 30
+				},
+				{
+					count: 3
+					id: "93B0672E60D981EA"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "37AF462390CB9DE1"
+				item: "epicfight:bokken"
+				type: "item"
+			},
+{
+				count: 1L
+				id: "8FFA2264210F86E8"
+				item: "minecraft:armor_stand"
+				type: "item"
+			}
+			]
+			title: "Боккен и стойка"
+			x: 4.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["E05B6B585CA0107B"]
+			description: [
+				"Блок держи правой кнопкой, уклонение — Alt. Парирование в нужный момент оглушает врага."
+				"Не спамь удары: следи за выносливостью. Потренируйся в бою с любым мобом."
+				"Отметь выполнение галочкой."
+			]
+			icon: "minecraft:shield"
+			id: "1869730BA23FC7CF"
+			rewards: [
+				{
+					id: "91586A625FF04551"
+					type: "xp"
+					xp: 35
+				},
+				{
+					count: 2
+					id: "029240BC297CC656"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "7037DBF9E3C8066C"
+				type: "checkmark"
+			}
+			]
+			title: "Блок и уклонение"
+			x: 6.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["1869730BA23FC7CF"]
+			description: [
+				"Книги навыков Epic Fight открывают активные приёмы: стойку, уклонение, движение, пассивные узлы."
+				"Книги продаёт Наставник боя в лагере (появляется после «Тренировочной площадки» в «Улучшении лагеря»)."
+				"Купи или получи любую книгу навыков и держи её в инвентаре."
+			]
+			icon: "epicfight:skillbook_guard"
+			id: "0A26753989623CAE"
+			rewards: [
+				{
+					id: "99C759917DA5CFC1"
+					type: "xp"
+					xp: 45
+				},
+				{
+					count: 1
+					id: "F513FD04BB4B46F7"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "AF0D5262F594C1C4"
+				item: "epicfight:skillbook_guard"
+				type: "item"
+			}
+			]
+			title: "Книги навыков"
+			x: 8.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Iron's Spellbooks — большая магическая система: огонь, лёд, молнии, кровь, святость, эндер и другие школы."
+				"Скрафти первую книгу заклинаний — «Хлипкий журнал» (Flimsy Journal, irons_spellbooks:copper_spell_book); рецепт смотри в JEI."
+				"Держи книгу в инвентаре."
+			]
+			icon: "irons_spellbooks:copper_spell_book"
+			id: "5414C6319120930A"
+			rewards: [
+				{
+					id: "B723C87C0B55CD87"
+					type: "xp"
+					xp: 30
+				},
+				{
+					count: 2
+					id: "B20C341AEF8E044B"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "5EA591A5E999D7A0"
+				item: "irons_spellbooks:copper_spell_book"
+				type: "item"
+			}
+			]
+			title: "Книга заклинаний"
+			x: 4.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["5414C6319120930A"]
+			description: [
+				"На столе начертаний (inscription_table) можно изучить свитки заклинаний и создать новые."
+				"Скрафти стол начертаний по рецепту из JEI и держи его в инвентаре."
+			]
+			icon: "irons_spellbooks:inscription_table"
+			id: "0A94C608F81416E9"
+			rewards: [
+				{
+					id: "5D9CC1260F8F9990"
+					type: "xp"
+					xp: 35
+				},
+				{
+					count: 3
+					id: "D012B2941B587768"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "FFE8EB9B02B7B660"
+				item: "irons_spellbooks:inscription_table"
+				type: "item"
+			}
+			]
+			title: "Стол начертаний"
+			x: 6.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["0A94C608F81416E9"]
+			description: [
+				"Кузница свитков (scroll_forge) создаёт свитки заклинаний из чернил, рун и материалов."
+				"Построй кузницу свитков и держи её в инвентаре."
+			]
+			icon: "irons_spellbooks:scroll_forge"
+			id: "5C314976668F42F6"
+			rewards: [
+				{
+					id: "0F943BE7BB26DDD6"
+					type: "xp"
+					xp: 35
+				},
+				{
+					count: 1
+					id: "6BA9A4AD3F7B764E"
+					item: "irons_spellbooks:uncommon_ink"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "78A9A2D4DAE88FBA"
+				item: "irons_spellbooks:scroll_forge"
+				type: "item"
+			}
+			]
+			title: "Кузница свитков"
+			x: 8.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["5C314976668F42F6"]
+			description: [
+				"Кузнец чар (arcane_anvil) улучшает книгу заклинаний, меняет заклинания и усиливает снаряжение магов."
+				"Скрафти кузнец чар и держи его в инвентаре."
+			]
+			icon: "irons_spellbooks:arcane_anvil"
+			id: "417213D63D94534B"
+			rewards: [
+				{
+					id: "97F045E16A566300"
+					type: "xp"
+					xp: 45
+				},
+				{
+					count: 1
+					id: "9696220A4D95E2E1"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "2C79F2DF57AD7D95"
+				item: "irons_spellbooks:arcane_anvil"
+				type: "item"
+			}
+			]
+			title: "Кузнец чар"
+			x: 10.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["F68C0FF30DFF7845"]
+			description: [
+				"Банкир меняет монеты: 9 медных ↔ 1 железная, 9 железных ↔ 1 золотая. Он появляется после «Казны» в «Улучшении лагеря»."
+				"Скупщик Варфоломей покупает предметы: возьми предмет в основную руку и зажми Shift рядом с ним. Он появляется после «Скупочного уголка»."
+				"Отметь галочкой, когда познакомишься с обоими."
+			]
+			icon: "coinsje:iron_coin"
+			id: "6E7CC8630FB270FD"
+			rewards: [
+				{
+					id: "62817C134F3BAA8B"
+					type: "xp"
+					xp: 30
+				},
+				{
+					count: 3
+					id: "709C601A0EEAB3E1"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "331F1C79F38DE830"
+				type: "checkmark"
+			}
+			]
+			title: "Банкир и Скупщик"
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+	title: "Учебник авантюриста"
+}

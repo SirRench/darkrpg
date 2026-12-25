@@ -4,5 +4,12 @@
   "item.iceandfire.raw_silver": "Необработанное серебро",
   "entity.iceandfire.lightning_dragon_charge": "Драконий молниеносный заряд",
   "entity.iceandfire.amphithere_arrow": "Амфиферная стрела",
-  "bestiary_gui": "Бестиарий"
+  "bestiary_gui": "Бестиарий",
+  "item.iceandfire.hippogryph_sword.desc_1": "Каждый удар — размашистая атака по области.",
+  "item.iceandfire.tide_trident_inventory": "Трезубец прилива",
+  "item.iceandfire.air_pods": "Яблочные наушники",
+  "advancements.iceandfire.dragon_forge_brick.title": "Ещё один кирпич в стене",
+  "advancements.iceandfire.dragonsteel_weapon.title": "Драконья эволюция",
+  "advancements.iceandfire.kill_ghost.title": "Кого звать-то?",
+  "advancements.iceandfire.kill_ghost.description": "Убейте призрака."
 }

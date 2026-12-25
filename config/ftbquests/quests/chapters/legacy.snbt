@@ -4,114 +4,187 @@
 	filename: "legacy"
 	group: ""
 	icon: "minecraft:dragon_egg"
-	id: "48F1E15D32640B0A"
-	order_index: 3
+	id: "04D67EFC893C4740"
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["5B0F59A250EC7775"]
+			dependencies: ["BAB85D1E6D2E6DE6", "36068FAEDFC1515A", "12B1CAFF495AB93C"]
 			description: [
-				"Ты прошёл Край и одолел дракона."
-				"Принеси его дыхание — оно откроет последнюю тайну гильдии."
+				"Глава III. Наследие ордена."
+				"Дракон дышит только в бою. Возьми пустые стеклянные бутылки и собери дыхание дракона, пока он дышит (ПКМ бутылкой по облаку)."
+				"Держи дыхание в инвентаре — задача проверит его наличие."
 			]
-			icon: "minecraft:dragon_egg"
-			id: "0D27AF127AD119B2"
+			icon: "minecraft:dragon_breath"
+			id: "999610859E70AF80"
 			rewards: [
 				{
-					id: "6A3BC6FCE541E763"
+					id: "89993D708BB68D3A"
 					type: "xp"
-					xp: 200
-				}
+					xp: 180
+				},
 				{
-					id: "6F6ED8C4F8D37F77"
+					count: 1
+					id: "9A73F48DD60969FF"
 					item: "coinsje:gold_coin"
 					type: "item"
-				}
+				},
+				{
+					count: 4
+					id: "6834A267C1225A16"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				},
 				{
 					auto: "invisible"
-					command: "/scoreboard players set {p} darkrpg.guild_rank 4"
+					command: "/scoreboard players set {p} darkrpg.story 4"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "1A2088AF3FF8E362"
+					id: "2854474AEC942BEF"
 					silent: true
 					type: "command"
 				}
 			]
-			tasks: [{
-				id: "35F6C87803B90EA5"
+			tasks: [
+{
+				count: 1L
+				id: "3DC4FB93EBE0EB8C"
 				item: "minecraft:dragon_breath"
 				type: "item"
-			}]
+			}
+			]
 			title: "Дыхание дракона"
 			x: 0.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["0D27AF127AD119B2"]
-			description: ["Собери хорус и жемчуг Края — следы древней магии ордена."]
+			dependencies: ["999610859E70AF80"]
+			description: [
+				"Край полон странных плодов и жемчуга."
+				"Собери и держи в инвентаре 8 плодов хоруса и 8 жемчужин Края."
+			]
 			icon: "minecraft:chorus_fruit"
-			id: "68FD25FE1C1D9986"
+			id: "A9F1E011898AC8E7"
 			rewards: [
 				{
-					id: "57BE5B4877004707"
+					id: "0A55B7C0F9835DE3"
 					type: "xp"
 					xp: 150
-				}
+				},
 				{
 					count: 2
-					id: "490ECF1C3400BDEC"
-					item: "coinsje:gold_coin"
+					id: "0F550992C386C83F"
+					item: "minecraft:diamond"
 					type: "item"
 				}
 			]
 			tasks: [
-				{
-					count: 8L
-					id: "4678F79CC97FBD2D"
-					item: "minecraft:chorus_fruit"
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "5024A907CC7208EB"
-					item: "minecraft:ender_pearl"
-					type: "item"
-				}
+{
+				count: 8L
+				id: "74BC9F99B95D2D5A"
+				item: "minecraft:chorus_fruit"
+				type: "item"
+			},
+{
+				count: 8L
+				id: "BA1F51101848E8A6"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}
 			]
 			title: "Осколки Края"
 			x: 2.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["68FD25FE1C1D9986"]
+			dependencies: ["A9F1E011898AC8E7"]
 			description: [
-				"Ты доказал, что достоин звания Мастера гильдии."
-				"Добудь яйцо дракона — символ возрождённого ордена."
+				"Дракон Края охраняет последнюю тайну ордена."
+				"Победи дракона Края и забери его яйцо. Достижение засчитается, когда яйцо окажется у тебя в инвентаре."
 			]
 			icon: "minecraft:dragon_egg"
-			id: "0EFFF309006AC263"
+			id: "DE891ECDED667FB5"
 			rewards: [
 				{
-					id: "614F958A3308F6D5"
+					id: "91967CA7C25EF7DF"
 					type: "xp"
-					xp: 250
-				}
+					xp: 200
+				},
 				{
-					count: 3
-					id: "7F30F6A91FEC7D7A"
+					count: 1
+					id: "29D5C7E6ABC85F45"
 					item: "coinsje:gold_coin"
+					type: "item"
+				},
+				{
+					count: 4
+					id: "511E6484E2407C5F"
+					item: "iceandfire:dragon_meal"
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "7C1A9E4D52B36F01"
-				item: "minecraft:dragon_egg"
-				type: "item"
-			}]
-			title: "Наследие ордена"
+			tasks: [
+{
+				advancement: "darkrpg:legacy/dragon_egg"
+				criterion: ""
+				id: "44838469310BAEB2"
+				type: "advancement"
+			}
+			]
+			title: "Яйцо дракона"
 			x: 4.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["DE891ECDED667FB5"]
+			description: [
+				"Ты прошёл путь от костра до врат Края. Собери всё воедино."
+				"Нажми галочку в задании, чтобы завершить историю: титул, клинок «Последнего очага» и книга «Последние слова» появятся в награде."
+				"Три короны признали гильдию, а её пламя больше не погаснет."
+			]
+			icon: "minecraft:dragon_egg"
+			id: "8F7133907E35D768"
+			rewards: [
+				{
+					id: "0F8E45F5732DF1AB"
+					type: "xp"
+					xp: 250
+				},
+				{
+					count: 3
+					id: "59BD99399178865E"
+					item: "coinsje:gold_coin"
+					type: "item"
+				},
+				{
+					auto: "invisible"
+					command: "/function darkrpg:story/finale_end"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "C8831254A840A695"
+					silent: true
+					type: "command"
+				},
+				{
+					auto: "invisible"
+					command: "/scoreboard players set {p} darkrpg.story 5"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "D04DB4995DC96724"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+{
+				id: "1DD498DCE6FBD031"
+				type: "checkmark"
+			}
+			]
+			title: "Наследие ордена"
+			x: 6.0d
 			y: 0.0d
 		}
 	]
-	title: "Наследие гильдии"
+	title: "Наследие ордена"
 }

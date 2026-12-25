@@ -1,0 +1,158 @@
+{
+  "content": {
+    "butcher_obj_beef": {
+      "type": "item",
+      "content": "minecraft:beef",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 45,
+      "weightMult": 0.8
+    },
+    "butcher_obj_chicken": {
+      "type": "item",
+      "content": "minecraft:chicken",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 35,
+      "weightMult": 0.8
+    },
+    "butcher_obj_cooked_beef": {
+      "type": "item",
+      "content": "minecraft:cooked_beef",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 75,
+      "weightMult": 0.6
+    },
+    "butcher_obj_cooked_chicken": {
+      "type": "item",
+      "content": "minecraft:cooked_chicken",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 65,
+      "weightMult": 0.6
+    },
+    "butcher_obj_cooked_mutton": {
+      "type": "item",
+      "content": "minecraft:cooked_mutton",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 70,
+      "weightMult": 0.6
+    },
+    "butcher_obj_cooked_porkchop": {
+      "type": "item",
+      "content": "minecraft:cooked_porkchop",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 70,
+      "weightMult": 0.6
+    },
+    "butcher_obj_egg": {
+      "type": "item",
+      "content": "minecraft:egg",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 10,
+      "weightMult": 0.6
+    },
+    "butcher_obj_grilled_strider": {
+      "type": "item",
+      "content": "nethersdelight:grilled_strider",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35
+    },
+    "butcher_obj_hoglin_ham": {
+      "type": "item",
+      "content": "nethersdelight:plate_of_stuffed_hoglin_ham",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2800,
+      "rarity": "RARE",
+      "weightMult": 0.1
+    },
+    "butcher_obj_hoglin_loin": {
+      "type": "item",
+      "content": "nethersdelight:hoglin_loin",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60,
+      "weightMult": 0.5
+    },
+    "butcher_obj_hoglin_roast": {
+      "type": "item",
+      "content": "nethersdelight:plate_of_stuffed_hoglin_roast",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 5500,
+      "rarity": "RARE",
+      "weightMult": 0.08
+    },
+    "butcher_obj_hoglin_sirloin": {
+      "type": "item",
+      "content": "nethersdelight:hoglin_sirloin",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    },
+    "butcher_obj_mutton": {
+      "type": "item",
+      "content": "minecraft:mutton",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 40,
+      "weightMult": 0.8
+    },
+    "butcher_obj_porkchop": {
+      "type": "item",
+      "content": "minecraft:porkchop",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 40,
+      "weightMult": 0.8
+    },
+    "butcher_obj_rabbit": {
+      "type": "item",
+      "content": "minecraft:rabbit",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 50,
+      "weightMult": 0.5
+    }
+  }
+}

@@ -3,296 +3,256 @@
 	default_quest_shape: "circle"
 	filename: "last_guild"
 	group: ""
-	icon: "minecraft:anvil"
-	id: "487191C389E61913"
+	icon: "minecraft:campfire"
+	id: "AA88FBE9CB175536"
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["604319797BAEA2F0"]
 			description: [
 				"Глава I. Последний очаг — всё, что осталось от ордена авантюристов."
-				"Зима уже здесь. Скрафти 8 факелов, чтобы осветить путь, и прочитай «Спутник авантюриста»."
+				"Разожги свой очаг: принеси или скрафти костёр и держи его в инвентаре. С этого начинается путь гильдии."
+				"Сюжет ведут книги и квесты. После этого квеста ночные события станут возможны — но только в глуши, не в лагере и не во сне."
 			]
-			icon: "minecraft:written_book"
-			id: "7D68718DFFF35277"
+			icon: "minecraft:campfire"
+			id: "6A4B8DF7C4A189D8"
 			rewards: [
 				{
-					id: "3194D30450D360A5"
+					id: "AA0B73A50A5DAB16"
 					type: "xp"
-					xp: 10
-				}
+					xp: 50
+				},
 				{
-					count: 9
-					id: "73D9194C1BC0CFB1"
-					item: "coinsje:copper_coin"
+					count: 8
+					id: "84A6802BAD82DC5C"
+					item: "minecraft:torch"
 					type: "item"
-				}
+				},
 				{
 					auto: "invisible"
-					command: "/scoreboard players set {p} darkrpg.guild_rank 1"
+					command: "/scoreboard players set {p} darkrpg.story 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "295F64E8287F0D1D"
+					id: "30AE3C859FE085FB"
 					silent: true
 					type: "command"
 				}
 			]
-			tasks: [{
-				count: 8L
-				id: "7D8330376BD044AD"
-				item: "minecraft:torch"
+			tasks: [
+{
+				count: 1L
+				id: "0C9A61AF851A5EF6"
+				item: "minecraft:campfire"
 				type: "item"
-			}]
-			title: "Пепел и очаг"
+			}
+			]
+			title: "Пепел у очага"
 			x: 0.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["7D68718DFFF35277"]
+			dependencies: ["6A4B8DF7C4A189D8"]
 			description: [
-				"Людям в деревнях нужны еда и тепло."
-				"Собери 8 хлеба и 16 угля и сдай заказ — всё уйдёт жителям."
-				"Сдавай предметы, нажав на задание."
+				"Для первых заказов нужны провизия и топливо."
+				"Собери и держи в инвентаре: 4 хлеба и 8 угля. Предметы не списываются."
 			]
 			icon: "minecraft:bread"
-			id: "16F0C9852343A652"
+			id: "F64BC4E767391960"
 			rewards: [
 				{
-					id: "4BC40534DAA8EFFA"
+					id: "3C257EFCE809283C"
 					type: "xp"
-					xp: 20
-				}
+					xp: 70
+				},
 				{
-					count: 18
-					id: "0EB5120D7D4BB67F"
-					item: "coinsje:copper_coin"
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					consume_items: true
-					count: 8L
-					id: "696F798DE6E87D8E"
+					count: 4
+					id: "2B286FB1E71D1849"
 					item: "minecraft:bread"
 					type: "item"
 				}
-				{
-					consume_items: true
-					count: 16L
-					id: "42072B10C5650347"
-					item: "minecraft:coal"
-					type: "item"
-				}
 			]
-			title: "Первый заказ: провизия"
+			tasks: [
+{
+				count: 4L
+				id: "E140161EA5E82530"
+				item: "minecraft:bread"
+				type: "item"
+			},
+{
+				count: 8L
+				id: "C5B6EFB45E70E1B5"
+				item: "minecraft:coal"
+				type: "item"
+			}
+			]
+			title: "Припасы гильдии"
 			x: 2.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["16F0C9852343A652"]
+			dependencies: ["F64BC4E767391960"]
 			description: [
-				"Нежить и звери не дают людям жить спокойно."
-				"Очисти окрестности от зомби и скелетов."
+				"Деревням не хватает защитников."
+				"Убей 5 зомби и 3 скелетов. Считаются убийства после открытия квеста."
 			]
-			icon: {
-				Count: 1
-				id: "minecraft:shield"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "4979E3B87D61102C"
+			icon: "minecraft:iron_sword"
+			id: "056A4352AC37988C"
 			rewards: [
 				{
-					id: "6066EC7FB5B75C21"
+					id: "663F17E2BC7C8F7F"
 					type: "xp"
-					xp: 30
-				}
+					xp: 90
+				},
 				{
-					count: 27
-					id: "2CEFDE9A55617E43"
-					item: "coinsje:copper_coin"
+					count: 2
+					id: "07A80309C68EF395"
+					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 			]
 			tasks: [
-				{
-					entity: "minecraft:zombie"
-					id: "6D75485E495D935D"
-					type: "kill"
-					value: 8L
-				}
-				{
-					entity: "minecraft:skeleton"
-					id: "707215FE8E10D4AA"
-					type: "kill"
-					value: 5L
-				}
+{
+				entity: "minecraft:zombie"
+				id: "056C2C9BCB9052FA"
+				type: "kill"
+				value: 5L
+			},
+{
+				entity: "minecraft:skeleton"
+				id: "23E0BCD895B357AF"
+				type: "kill"
+				value: 3L
+			}
 			]
 			title: "Защита деревень"
 			x: 4.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["4979E3B87D61102C"]
+			dependencies: ["056A4352AC37988C"]
 			description: [
-				"Переночуй в поселении (квест зачтётся после сна в кровати)."
-				"Найди старосту или глашатая (ПКМ по NPC — поговорить)."
-				"Не забывай про розыск: убийства жителей и стражников приводят стражу."
+				"Для дальних земель нужно надёжное оружие."
+				"Скрафти алмазный меч и держи его в инвентаре. Алмазную броню нельзя скрафтить — её заказывают у Кузнеца Грома в лагере за монеты и алмазы."
 			]
-			icon: "minecraft:compass"
-			id: "3A2F87794AC929F8"
+			icon: "minecraft:diamond_sword"
+			id: "52AD1ACE17B8A7F5"
 			rewards: [
 				{
-					id: "3DA9EE0FBFB503B7"
+					id: "F8C6D42BE149FA05"
 					type: "xp"
-					xp: 30
-				}
+					xp: 110
+				},
 				{
-					count: 18
-					id: "67C5246B4A3B9D3C"
-					item: "coinsje:copper_coin"
+					count: 1
+					id: "701401E89CAA6D50"
+					item: "minecraft:diamond"
 					type: "item"
-				}
+				},
 				{
-					auto: "invisible"
-					command: "/scoreboard players set {p} darkrpg.guild_rank 2"
-					elevate_perms: true
-					exclude_from_claim_all: true
-					id: "13657D93A2F714B0"
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [{
-				advancement: "minecraft:adventure/sleep_in_bed"
-				criterion: ""
-				id: "490C9FFE82B8B3E4"
-				type: "advancement"
-			}]
-			title: "След гильдии"
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3A2F87794AC929F8"]
-			description: [
-				"Доверие не купишь за один вечер."
-				"Сдай 8 изумрудов в пользу гильдии — и люди тебе поверят."
-				"Сдавай предметы, нажав на задание."
-			]
-			icon: "minecraft:emerald"
-			id: "27B1ACE7D75A9311"
-			rewards: [
-				{
-					id: "62A52CF68753EC33"
-					type: "xp"
-					xp: 40
-				}
-				{
-					count: 27
-					id: "1798EE49AFAA5DCF"
-					item: "coinsje:copper_coin"
-					type: "item"
-				}
-				{
-					auto: "invisible"
-					command: "/scoreboard players set {p} darkrpg.guild_rank 3"
-					elevate_perms: true
-					exclude_from_claim_all: true
-					id: "3B8EB059186A0A24"
-					silent: true
-					type: "command"
-				}
-			]
-			tasks: [{
-				consume_items: true
-				count: 8L
-				id: "63D01EA5719F1BEE"
-				item: "minecraft:emerald"
-				type: "item"
-			}]
-			title: "Доверие людей"
-			x: 8.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["27B1ACE7D75A9311"]
-			description: [
-				"Слухи ведут на Север, в студёные пустоши."
-				"Собери алмазы и подготовь крепкое снаряжение."
-			]
-			icon: {
-				Count: 1
-				id: "minecraft:diamond_chestplate"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "2A7DDE9A47977290"
-			rewards: [
-				{
-					id: "504738B6F73230AE"
-					type: "xp"
-					xp: 50
-				}
-				{
-					count: 36
-					id: "59EA007EF99FD1E1"
-					item: "coinsje:copper_coin"
-					type: "item"
-				}
-			]
-			tasks: [{
-				count: 5L
-				id: "13B1F1EAB608B5EF"
-				item: "minecraft:diamond"
-				type: "item"
-			}]
-			title: "Снаряжение для Севера"
-			x: 10.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2A7DDE9A47977290"]
-			description: [
-				"Последняя печать ордена спрятана в Краю — за драконом."
-				"Собери жемчуг Края и стержни ифритов, найди крепость и построй портал."
-				"Только пройдя Край, ты узнаешь правду о падении гильдии и вернёшь её имя."
-			]
-			icon: "minecraft:ender_eye"
-			id: "5B0F59A250EC7775"
-			rewards: [
-				{
-					id: "29AFBF6D025DFFA4"
-					type: "xp"
-					xp: 80
-				}
-				{
-					count: 45
-					id: "67ED44954D97C40A"
-					item: "coinsje:copper_coin"
+					count: 4
+					id: "AA214E46BCCE34FD"
+					item: "minecraft:cooked_beef"
 					type: "item"
 				}
 			]
 			tasks: [
+{
+				count: 1L
+				id: "FF41391420DD5CCE"
+				item: "minecraft:diamond_sword"
+				type: "item"
+			}
+			]
+			title: "Снаряжение для похода"
+			x: 6.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["056A4352AC37988C"]
+			description: [
+				"Земли вокруг принадлежали трём коронам: Северу, Вольным городам и Древнему пределу."
+				"Собери и держи в инвентаре компас и карту — они помогут не сбиться с пути."
+			]
+			icon: "minecraft:map"
+			id: "CE6ADD3B76827CC7"
+			rewards: [
 				{
-					count: 12L
-					id: "7D9419554CAC15E6"
-					item: "minecraft:ender_pearl"
+					id: "ED4C88D66AA7E306"
+					type: "xp"
+					xp: 100
+				},
+				{
+					count: 3
+					id: "6A474D1507F7EF96"
+					item: "coinsje:copper_coin"
 					type: "item"
-				}
+				},
 				{
-					count: 6L
-					id: "5334CCB226DAE3AD"
-					item: "minecraft:blaze_rod"
+					count: 4
+					id: "58E58E4C19BC43F2"
+					item: "minecraft:paper"
 					type: "item"
 				}
 			]
-			title: "Печать гильдии"
-			x: 12.0d
+			tasks: [
+{
+				count: 1L
+				id: "F6960EF9F236B42B"
+				item: "minecraft:compass"
+				type: "item"
+			},
+{
+				count: 1L
+				id: "F98F06B91EA9CF19"
+				item: "minecraft:map"
+				type: "item"
+			}
+			]
+			title: "Карта трёх корон"
+			x: 6.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["52AD1ACE17B8A7F5", "CE6ADD3B76827CC7"]
+			description: [
+				"Гильдия снова заявляет о себе."
+				"Подними знамя: скрафти белое знамя и держи его в инвентаре. Впереди три короны — Север, Вольные города и Древний предел."
+				"Короны ждут в своих землях: ищи обелиски и держи путь по карте."
+			]
+			icon: "minecraft:white_banner"
+			id: "9E0350DE9FC7C0E9"
+			rewards: [
+				{
+					id: "DD5A70EC41B9DAF5"
+					type: "xp"
+					xp: 120
+				},
+				{
+					count: 2
+					id: "3A09313951BEEC9E"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				},
+				{
+					auto: "invisible"
+					command: "/scoreboard players set {p} darkrpg.story 2"
+					elevate_perms: true
+					exclude_from_claim_all: true
+					id: "A42836A2B76B2BE4"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "A547E4ADF624B057"
+				item: "minecraft:white_banner"
+				type: "item"
+			}
+			]
+			title: "На пороге трёх корон"
+			x: 8.0d
 			y: 0.0d
 		}
 	]

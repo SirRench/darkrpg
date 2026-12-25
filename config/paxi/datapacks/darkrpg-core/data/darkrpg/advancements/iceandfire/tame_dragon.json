@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "fire": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "iceandfire:fire_dragon"
+        }
+      }
+    },
+    "ice": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "iceandfire:ice_dragon"
+        }
+      }
+    },
+    "lightning": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "iceandfire:lightning_dragon"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fire",
+      "ice",
+      "lightning"
+    ]
+  ]
+}

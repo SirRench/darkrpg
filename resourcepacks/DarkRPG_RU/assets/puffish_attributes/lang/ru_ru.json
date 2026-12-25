@@ -1,0 +1,14 @@
+{
+  "attribute.puffish_attributes.tamed_damage": "Урон приручённых",
+  "attribute.puffish_attributes.sword_damage": "Урон мечом",
+  "attribute.puffish_attributes.axe_damage": "Урон топором",
+  "attribute.puffish_attributes.trident_damage": "Урон трезубцем",
+  "attribute.puffish_attributes.breaking_speed": "Скорость разрушения",
+  "attribute.puffish_attributes.mount_speed": "Скорость ездовых",
+  "attribute.puffish_attributes.consuming_speed": "Скорость еды",
+  "attribute.puffish_attributes.tamed_resistance": "Сопротивление приручённых",
+  "attribute.puffish_attributes.damage_reflection": "Отражение урона",
+  "attribute.puffish_attributes.bow_projectile_speed": "Скорость стрел лука",
+  "attribute.puffish_attributes.crossbow_projectile_speed": "Скорость болтов арбалета",
+  "attribute.puffish_attributes.experience": "Опыт"
+}

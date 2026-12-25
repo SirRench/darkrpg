@@ -1,91 +1,183 @@
 {
   "content": {
+    "farmer_rew_apple": {
+      "type": "item",
+      "content": "minecraft:apple",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 35,
+      "weightMult": 0.6
+    },
+    "farmer_rew_apple_pie_slice": {
+      "type": "item",
+      "content": "farmersdelight:apple_pie_slice",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    },
+    "farmer_rew_baked_potato": {
+      "type": "item",
+      "content": "minecraft:baked_potato",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 45,
+      "weightMult": 0.7
+    },
+    "farmer_rew_beef_stew": {
+      "type": "item",
+      "content": "farmersdelight:beef_stew",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 180,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45
+    },
     "farmer_rew_bread": {
       "type": "item",
       "content": "minecraft:bread",
       "amount": {
         "min": 2,
-        "max": 16
-      },
-      "unitWorth": 165
-    },
-    "farmer_rew_pumpkin_pie": {
-      "type": "item",
-      "content": "minecraft:pumpkin_pie",
-      "amount": {
-        "min": 1,
         "max": 8
       },
-      "unitWorth": 250
+      "unitWorth": 35,
+      "weightMult": 0.9
     },
-    "farmer_rew_apple": {
+    "farmer_rew_cabbage_rolls": {
       "type": "item",
-      "content": "minecraft:apple",
-      "amount": {
-        "min": 1,
-        "max": 4
-      },
-      "unitWorth": 250
-    },
-    "farmer_rew_cookie": {
-      "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:cookie",
+      "content": "farmersdelight:cabbage_rolls",
       "amount": {
         "min": 2,
-        "max": 32
+        "max": 4
       },
-      "unitWorth": 150
+      "unitWorth": 130,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45
     },
-    "farmer_rew_sus_stew": {
+    "farmer_rew_cabbage_seeds": {
       "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:suspicious_stew",
+      "content": "farmersdelight:cabbage_seeds",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 20,
+      "weightMult": 0.4
+    },
+    "farmer_rew_cake": {
+      "type": "item",
+      "content": "minecraft:cake",
       "amount": {
         "min": 1,
         "max": 1
       },
-      "unitWorth": 1000.0
-    },
-    "farmer_rew_cake": {
-      "type": "item",
+      "unitWorth": 800,
       "rarity": "RARE",
-      "content": "minecraft:cake",
+      "weightMult": 0.25
+    },
+    "farmer_rew_cookie": {
+      "type": "item",
+      "content": "minecraft:cookie",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 12,
+      "weightMult": 0.5
+    },
+    "farmer_rew_fruit_salad": {
+      "type": "item",
+      "content": "farmersdelight:fruit_salad",
       "amount": {
         "min": 1,
         "max": 2
       },
-      "unitWorth": 1000.0
+      "unitWorth": 90,
+      "weightMult": 0.5
     },
     "farmer_rew_honey_bottle": {
       "type": "item",
-      "rarity": "RARE",
       "content": "minecraft:honey_bottle",
       "amount": {
         "min": 1,
-        "max": 3
+        "max": 2
       },
-      "unitWorth": 1000.0
+      "unitWorth": 200,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35
     },
-    "farmer_rew_gold_carrot": {
+    "farmer_rew_pumpkin_slice": {
       "type": "item",
-      "rarity": "EPIC",
-      "content": "minecraft:golden_carrot",
+      "content": "farmersdelight:pumpkin_slice",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 25,
+      "weightMult": 0.5
+    },
+    "farmer_rew_roast_chicken": {
+      "type": "item",
+      "content": "farmersdelight:roast_chicken",
       "amount": {
         "min": 1,
         "max": 1
       },
-      "unitWorth": 1000.0
+      "unitWorth": 850,
+      "rarity": "RARE",
+      "weightMult": 0.25
     },
-    "farmer_rew_melon_slice": {
+    "farmer_rew_shepherds_pie": {
       "type": "item",
-      "rarity": "EPIC",
-      "content": "minecraft:glistering_melon_slice",
+      "content": "farmersdelight:shepherds_pie",
       "amount": {
-        "min": 3,
-        "max": 6
+        "min": 1,
+        "max": 1
       },
-      "unitWorth": 700.0
+      "unitWorth": 900,
+      "rarity": "RARE",
+      "weightMult": 0.25
+    },
+    "farmer_rew_stuffed_potato": {
+      "type": "item",
+      "content": "farmersdelight:stuffed_potato",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    },
+    "farmer_rew_tomato_seeds": {
+      "type": "item",
+      "content": "farmersdelight:tomato_seeds",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 20,
+      "weightMult": 0.4
+    },
+    "farmer_rew_vegetable_soup": {
+      "type": "item",
+      "content": "farmersdelight:vegetable_soup",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 140,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5
     }
   }
 }

@@ -324,5 +324,15 @@
   "gui.xaero_pac_add_claiming_anchor": "Добавить якорь утверждения",
   "gui.xaero_pac_remove_claiming_anchor": "Удалить привязку претензии",
   "gui.xaero_pac_remove_claiming_anchor_confirm_line1": "Удалить следующую привязку утверждения и все претензии только в его диапазоне?",
-  "gui.xaero_pac_remove_claiming_anchor_confirm_line2": "Это действие невозможно отменить! Якорный фрагмент: %1$s"
+  "gui.xaero_pac_remove_claiming_anchor_confirm_line2": "Это действие невозможно отменить! Якорный фрагмент: %1$s",
+  "effect.xaeroworldmap.no_cave_maps.desc": "Запрещает карты пещер на карте мира.",
+  "effect.xaeroworldmap.no_cave_maps.description": "Запрещает карты пещер на карте мира.",
+  "effect.xaeroworldmap.no_cave_maps_harmful.desc": "Запрещает карты пещер на карте мира.",
+  "effect.xaeroworldmap.no_cave_maps_harmful.description": "Запрещает карты пещер на карте мира.",
+  "effect.xaeroworldmap.no_world_map.desc": "Запрещает отображение карты мира.",
+  "effect.xaeroworldmap.no_world_map.description": "Запрещает отображение карты мира.",
+  "effect.xaeroworldmap.no_world_map_beneficial.desc": "Запрещает отображение карты мира.",
+  "effect.xaeroworldmap.no_world_map_beneficial.description": "Запрещает отображение карты мира.",
+  "effect.xaeroworldmap.no_world_map_harmful.desc": "Запрещает отображение карты мира.",
+  "effect.xaeroworldmap.no_world_map_harmful.description": "Запрещает отображение карты мира."
 }

@@ -1,0 +1,35 @@
+scoreboard players set @s darkrpg.hostile_kills 0
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_zombie
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_skeleton
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_spider
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_creeper
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_drowned
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_husk
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_stray
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_witch
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_pillager
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_vindicator
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_evoker
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_ravager
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_phantom
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_slime
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_mcube
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_blaze
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_ghast
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_wskel
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_enderman
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_silverfish
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_cspider
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_zvil
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_zpig
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_pbrute
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_hoglin
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_zoglin
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_guardian
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_eguard
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_shulker
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_vex
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_illusioner
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_wither
+scoreboard players operation @s darkrpg.hostile_kills += @s darkrpg.k_ender_dragon
+execute if score @s darkrpg.hostile_kills matches 5.. run advancement grant @s only darkrpg:tutorial/night_watch

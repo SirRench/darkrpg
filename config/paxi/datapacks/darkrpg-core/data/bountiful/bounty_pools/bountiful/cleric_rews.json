@@ -1,47 +1,99 @@
 {
   "content": {
-    "cleric_rew_redstone": {
+    "cleric_rew_arcane_essence": {
       "type": "item",
-      "content": "minecraft:redstone",
+      "content": "irons_spellbooks:arcane_essence",
       "amount": {
         "min": 1,
-        "max": 6
+        "max": 2
       },
-      "unitWorth": 500
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35
     },
-    "cleric_rew_magma_cream": {
+    "cleric_rew_blood_vial": {
       "type": "item",
-      "content": "minecraft:magma_cream",
+      "content": "irons_spellbooks:blood_vial",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 300,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35
+    },
+    "cleric_rew_common_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:common_ink",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5
+    },
+    "cleric_rew_ender_pearl": {
+      "type": "item",
+      "content": "minecraft:ender_pearl",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1000,
+      "rarity": "RARE",
+      "weightMult": 0.35
+    },
+    "cleric_rew_ghast_tear": {
+      "type": "item",
+      "content": "minecraft:ghast_tear",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800,
+      "rarity": "RARE",
+      "weightMult": 0.3
+    },
+    "cleric_rew_glass_bottle": {
+      "type": "item",
+      "content": "minecraft:glass_bottle",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 12,
+      "weightMult": 0.6
+    },
+    "cleric_rew_glowstone_dust": {
+      "type": "item",
+      "content": "minecraft:glowstone_dust",
       "amount": {
         "min": 2,
         "max": 6
       },
-      "unitWorth": 450,
-      "forbids": [
-        {
-          "type": "item",
-          "content": "minecraft:magma_cream"
-        }
-      ]
+      "unitWorth": 50,
+      "weightMult": 0.7
     },
     "cleric_rew_lapis": {
       "type": "item",
       "content": "minecraft:lapis_lazuli",
       "amount": {
-        "min": 1,
-        "max": 3
+        "min": 2,
+        "max": 6
       },
-      "unitWorth": 750
+      "unitWorth": 40,
+      "weightMult": 0.6
     },
-    "cleric_rew_potion_heals": {
+    "cleric_rew_magma_cream": {
       "type": "item",
-      "content": "minecraft:potion",
+      "content": "minecraft:magma_cream",
       "amount": {
         "min": 1,
         "max": 3
       },
-      "unitWorth": 550,
-      "nbt": "{Potion:\"minecraft:healing\"}"
+      "unitWorth": 120,
+      "weightMult": 0.5
     },
     "cleric_rew_potion_fire_resist": {
       "type": "item",
@@ -50,69 +102,66 @@
         "min": 1,
         "max": 1
       },
-      "unitWorth": 600,
+      "unitWorth": 200,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35,
       "nbt": "{Potion:\"minecraft:fire_resistance\"}"
     },
-    "cleric_rew_glowstone": {
+    "cleric_rew_potion_heals": {
       "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:glowstone",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 2000
-    },
-    "cleric_rew_ghast_tear": {
-      "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:ghast_tear",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 2000
-    },
-    "cleric_rew_ender_pearl": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:ender_pearl",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 4000
-    },
-    "cleric_rew_potion_luck": {
-      "type": "item",
-      "rarity": "RARE",
       "content": "minecraft:potion",
       "amount": {
         "min": 1,
         "max": 2
       },
-      "unitWorth": 2000,
-      "nbt": "{Potion:\"minecraft:luck\"}"
+      "unitWorth": 120,
+      "weightMult": 0.6,
+      "nbt": "{Potion:\"minecraft:healing\"}"
+    },
+    "cleric_rew_potion_regen": {
+      "type": "item",
+      "content": "minecraft:potion",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35,
+      "nbt": "{Potion:\"minecraft:regeneration\"}"
+    },
+    "cleric_rew_rare_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:rare_ink",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 700,
+      "rarity": "RARE",
+      "weightMult": 0.4
+    },
+    "cleric_rew_uncommon_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:uncommon_ink",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
     },
     "cleric_rew_xp_bottle": {
       "type": "item",
-      "rarity": "EPIC",
       "content": "minecraft:experience_bottle",
       "amount": {
-        "min": 1,
-        "max": 1
+        "min": 2,
+        "max": 4
       },
-      "unitWorth": 1000.0
-    },
-    "cleric_rew_ender_pearl_bargain": {
-      "type": "item",
-      "rarity": "LEGENDARY",
-      "content": "minecraft:ender_pearl",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 2500
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
     }
   }
 }

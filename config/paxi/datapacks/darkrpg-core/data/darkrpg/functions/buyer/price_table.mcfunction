@@ -594,7 +594,6 @@ execute if entity @s[nbt={SelectedItem:{id:"deeperdarker:warden_shovel"}}] run s
 execute if entity @s[nbt={SelectedItem:{id:"deeperdarker:warden_sword"}}] run scoreboard players set #units darkrpg.temp 64
 execute if entity @s[nbt={SelectedItem:{id:"deeperdarker:warden_upgrade_smithing_template"}}] run scoreboard players set #units darkrpg.temp 256
 execute if entity @s[nbt={SelectedItem:{id:"dragonscales_armor:desc"}}] run scoreboard players set #units darkrpg.temp 16
-execute if entity @s[nbt={SelectedItem:{id:"easy_npc_config_ui:preset_browser"}}] run scoreboard players set #units darkrpg.temp 16
 execute if entity @s[nbt={SelectedItem:{id:"ender_remastered:chorus_bush"}}] run scoreboard players set #units darkrpg.temp 16
 execute if entity @s[nbt={SelectedItem:{id:"ender_remastered:chourus_grass"}}] run scoreboard players set #units darkrpg.temp 16
 execute if entity @s[nbt={SelectedItem:{id:"ender_remastered:deep_log"}}] run scoreboard players set #units darkrpg.temp 2

@@ -1,0 +1,162 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "farmersdelight"
+	group: ""
+	icon: "farmersdelight:tomato"
+	id: "23271A6A6DAA9C0F"
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Farmer's Delight добавляет готовку, разделку и новые блюда. Начни с разделочной доски, ножа и котелка или сковороды: разделывай мясо и овощи, готовь на плите и в котелке. Сытая еда даёт больше насыщения и бонусы; семена и рецепты смотри в JEI. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
+			]
+			icon: "farmersdelight:tomato"
+			id: "2AB1E456260AFF0B"
+			rewards: [
+				{
+					id: "D553560ABB487D57"
+					type: "xp"
+					xp: 50
+				},
+				{
+					count: 2
+					id: "EC6B9456AA75541B"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				},
+				{
+					count: 2
+					id: "40FA3EAFCE54C670"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "CEFFC40A13E218EB"
+				type: "checkmark"
+			}
+			]
+			title: "С чего начать"
+			x: -2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["2AB1E456260AFF0B"]
+			description: [
+				"Посади и собери томаты, капусту и лук. Держи по 2 овоща в инвентаре."
+			]
+			icon: "farmersdelight:tomato"
+			id: "6BCDE7F77FF0EC73"
+			rewards: [
+				{
+					id: "03FFC6808DD6A3A4"
+					type: "xp"
+					xp: 80
+				},
+				{
+					count: 6
+					id: "312CF8472261A1BD"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 2L
+				id: "2954B691A4FD7F77"
+				item: "farmersdelight:tomato"
+				type: "item"
+			},
+{
+				count: 2L
+				id: "7A3DE7810B767657"
+				item: "farmersdelight:cabbage"
+				type: "item"
+			},
+{
+				count: 2L
+				id: "3143DD886CF0A8DD"
+				item: "farmersdelight:onion"
+				type: "item"
+			}
+			]
+			title: "Огород"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["2AB1E456260AFF0B"]
+			description: [
+				"Сделай 2 бутылки молока и приготовь 2 жареных яйца. Держи их в инвентаре."
+			]
+			icon: "farmersdelight:milk_bottle"
+			id: "78B3A97CE89A45F0"
+			rewards: [
+				{
+					id: "5556D4172C2DC820"
+					type: "xp"
+					xp: 100
+				},
+				{
+					count: 4
+					id: "001F6859ABEF03FF"
+					item: "minecraft:egg"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 2L
+				id: "A369662DCD3BF478"
+				item: "farmersdelight:milk_bottle"
+				type: "item"
+			},
+{
+				count: 2L
+				id: "51F3B7ADDC5D9807"
+				item: "farmersdelight:fried_egg"
+				type: "item"
+			}
+			]
+			title: "Молоко и яйца"
+			x: 2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["78B3A97CE89A45F0"]
+			description: [
+				"Свари томатный соус и держи его в инвентаре."
+			]
+			icon: "farmersdelight:tomato_sauce"
+			id: "2555A8284E4A857B"
+			rewards: [
+				{
+					id: "4CFA7CB4317EA299"
+					type: "xp"
+					xp: 110
+				},
+				{
+					count: 2
+					id: "EBEB312F45C630D2"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "D1811DFF006E799F"
+				item: "farmersdelight:tomato_sauce"
+				type: "item"
+			}
+			]
+			title: "Томатный соус"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "Farmer's Delight: кухня"
+}

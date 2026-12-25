@@ -51,11 +51,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "lightmanscurrency": {
-    "model_variant": true,
-    "model_variant.locked": false,
-    "paygate": true
-  },
   "jade": {
     "coordinates.rel": false,
     "distance": false,
@@ -66,6 +61,9 @@
   },
   "waystones": {
     "waystone": true
+  },
+  "corpse": {
+    "corpse": true
   },
   "balm": {
     "jade": true

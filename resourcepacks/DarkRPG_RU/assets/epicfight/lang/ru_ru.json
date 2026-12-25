@@ -168,5 +168,9 @@
   "datapack_edit.mob_patch.blood_color.tooltip": "Определяет цвет крови сущности. Если ничего другого не установлено, объект сохраняет текущий патч\n(необязательно).",
   "epicfight.messages.version_notifier": "EpicFight-%s",
   "epicfight.messages.mode_switching_disabled": "В этом мире переключение режима vanilla/epicfight отключено. Включите правило игры или запросите оператора сервера.",
-  "eof": "эоф"
+  "eof": "эоф",
+  "effect.epicfight.instability.desc": "Неустойчивость: сбивает равновесие и мешает держать блок и стойку.",
+  "effect.epicfight.instability.description": "Неустойчивость: сбивает равновесие и мешает держать блок и стойку.",
+  "effect.epicfight.stun_immunity.desc": "Иммунитет к оглушению: временно защищает от оглушающих ударов.",
+  "effect.epicfight.stun_immunity.description": "Иммунитет к оглушению: временно защищает от оглушающих ударов."
 }

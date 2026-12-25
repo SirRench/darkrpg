@@ -1,0 +1,119 @@
+{
+  "content": {
+    "metal_obj_chain": {
+      "type": "item",
+      "content": "minecraft:chain",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 40,
+      "weightMult": 0.4
+    },
+    "metal_obj_coal": {
+      "type": "item",
+      "content": "minecraft:coal",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 25,
+      "weightMult": 0.8
+    },
+    "metal_obj_diamond": {
+      "type": "item",
+      "content": "minecraft:diamond",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "RARE",
+      "weightMult": 0.15
+    },
+    "metal_obj_gold_ingot": {
+      "type": "item",
+      "content": "minecraft:gold_ingot",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3
+    },
+    "metal_obj_iron_bars": {
+      "type": "item",
+      "content": "minecraft:iron_bars",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.5
+    },
+    "metal_obj_iron_ingot": {
+      "type": "item",
+      "content": "minecraft:iron_ingot",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 85,
+      "weightMult": 0.8
+    },
+    "metal_obj_netherite_ingot": {
+      "type": "item",
+      "content": "minecraft:netherite_ingot",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6500,
+      "rarity": "RARE",
+      "weightMult": 0.03
+    },
+    "metal_obj_netherite_scrap": {
+      "type": "item",
+      "content": "minecraft:netherite_scrap",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1800,
+      "rarity": "RARE",
+      "weightMult": 0.08
+    },
+    "metal_obj_raw_copper": {
+      "type": "item",
+      "content": "minecraft:raw_copper",
+      "amount": {
+        "min": 6,
+        "max": 16
+      },
+      "unitWorth": 45,
+      "weightMult": 0.7
+    },
+    "metal_obj_raw_gold": {
+      "type": "item",
+      "content": "minecraft:raw_gold",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    },
+    "metal_obj_raw_iron": {
+      "type": "item",
+      "content": "minecraft:raw_iron",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 65,
+      "weightMult": 0.8
+    }
+  }
+}

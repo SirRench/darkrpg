@@ -1,79 +1,161 @@
 {
   "content": {
-    "butcher_rew_rabbit_stew": {
+    "butcher_rew_cooked_beef": {
       "type": "item",
-      "content": "minecraft:rabbit_stew",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 1000
-    },
-    "butcher_rew_cooked_porkchop": {
-      "type": "item",
-      "content": "minecraft:cooked_porkchop",
+      "content": "minecraft:cooked_beef",
       "amount": {
         "min": 2,
-        "max": 12
+        "max": 6
       },
-      "unitWorth": 200
+      "unitWorth": 75,
+      "weightMult": 0.8
     },
     "butcher_rew_cooked_chicken": {
       "type": "item",
       "content": "minecraft:cooked_chicken",
       "amount": {
         "min": 2,
-        "max": 12
+        "max": 6
       },
-      "unitWorth": 125
-    },
-    "butcher_rew_leather": {
-      "type": "item",
-      "content": "minecraft:leather",
-      "amount": {
-        "min": 2,
-        "max": 8
-      },
-      "unitWorth": 150
-    },
-    "butcher_rew_cooked_beef": {
-      "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:cooked_beef",
-      "amount": {
-        "min": 2,
-        "max": 12
-      },
-      "unitWorth": 125
+      "unitWorth": 65,
+      "weightMult": 0.9
     },
     "butcher_rew_cooked_mutton": {
       "type": "item",
-      "rarity": "UNCOMMON",
       "content": "minecraft:cooked_mutton",
       "amount": {
         "min": 2,
-        "max": 12
-      },
-      "unitWorth": 125
-    },
-    "butcher_rew_phantom_membrane": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:phantom_membrane",
-      "amount": {
-        "min": 1,
         "max": 6
       },
-      "unitWorth": 500
+      "unitWorth": 70,
+      "weightMult": 0.8
+    },
+    "butcher_rew_cooked_porkchop": {
+      "type": "item",
+      "content": "minecraft:cooked_porkchop",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 70,
+      "weightMult": 0.9
     },
     "butcher_rew_feather": {
       "type": "item",
       "content": "minecraft:feather",
       "amount": {
         "min": 4,
-        "max": 32
+        "max": 12
       },
-      "unitWorth": 75
+      "unitWorth": 15,
+      "weightMult": 0.5
+    },
+    "butcher_rew_grilled_strider": {
+      "type": "item",
+      "content": "nethersdelight:grilled_strider",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45
+    },
+    "butcher_rew_hoglin_ear": {
+      "type": "item",
+      "content": "nethersdelight:hoglin_ear",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 60,
+      "weightMult": 0.4
+    },
+    "butcher_rew_hoglin_ham": {
+      "type": "item",
+      "content": "nethersdelight:plate_of_stuffed_hoglin_ham",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900,
+      "rarity": "RARE",
+      "weightMult": 0.2
+    },
+    "butcher_rew_hoglin_roast": {
+      "type": "item",
+      "content": "nethersdelight:plate_of_stuffed_hoglin_roast",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "weightMult": 0.2
+    },
+    "butcher_rew_hoglin_sirloin": {
+      "type": "item",
+      "content": "nethersdelight:hoglin_sirloin",
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "unitWorth": 100,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    },
+    "butcher_rew_leather": {
+      "type": "item",
+      "content": "minecraft:leather",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 60,
+      "weightMult": 0.7
+    },
+    "butcher_rew_magma_gelatin": {
+      "type": "item",
+      "content": "nethersdelight:magma_gelatin",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.45
+    },
+    "butcher_rew_nether_skewer": {
+      "type": "item",
+      "content": "nethersdelight:nether_skewer",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 180,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.5
+    },
+    "butcher_rew_rabbit_stew": {
+      "type": "item",
+      "content": "minecraft:rabbit_stew",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 200,
+      "weightMult": 0.4
+    },
+    "butcher_rew_strider_moss_stew": {
+      "type": "item",
+      "content": "nethersdelight:strider_moss_stew",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
     }
   }
 }

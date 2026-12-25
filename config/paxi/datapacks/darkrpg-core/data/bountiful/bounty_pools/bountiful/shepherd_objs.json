@@ -1,0 +1,97 @@
+{
+  "content": {
+    "shepherd_obj_banner": {
+      "type": "item_tag",
+      "content": "minecraft:banners",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3
+    },
+    "shepherd_obj_bed": {
+      "type": "item_tag",
+      "content": "minecraft:beds",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 300,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3
+    },
+    "shepherd_obj_black_dye": {
+      "type": "item",
+      "content": "minecraft:black_dye",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.5
+    },
+    "shepherd_obj_gray_dye": {
+      "type": "item",
+      "content": "minecraft:gray_dye",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.5
+    },
+    "shepherd_obj_string": {
+      "type": "item",
+      "content": "minecraft:string",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 15,
+      "weightMult": 0.5
+    },
+    "shepherd_obj_white_dye": {
+      "type": "item",
+      "content": "minecraft:white_dye",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 30,
+      "weightMult": 0.5
+    },
+    "shepherd_obj_white_wool_bulk": {
+      "type": "item",
+      "content": "minecraft:white_wool",
+      "amount": {
+        "min": 32,
+        "max": 64
+      },
+      "unitWorth": 30,
+      "rarity": "RARE",
+      "weightMult": 0.15
+    },
+    "shepherd_obj_wool": {
+      "type": "item_tag",
+      "content": "minecraft:wool",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 25,
+      "weightMult": 0.9
+    },
+    "shepherd_obj_wool_carpet": {
+      "type": "item_tag",
+      "content": "minecraft:wool_carpets",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.4
+    }
+  }
+}

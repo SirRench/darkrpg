@@ -1,5 +1,59 @@
 {
   "content": {
+    "shepherd_rew_banner": {
+      "type": "item_tag",
+      "content": "minecraft:banners",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3
+    },
+    "shepherd_rew_banner_bulk": {
+      "type": "item_tag",
+      "content": "minecraft:banners",
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "unitWorth": 150,
+      "rarity": "RARE",
+      "weightMult": 0.25
+    },
+    "shepherd_rew_carpet": {
+      "type": "item_tag",
+      "content": "minecraft:wool_carpets",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 25,
+      "weightMult": 0.4
+    },
+    "shepherd_rew_lead": {
+      "type": "item",
+      "content": "minecraft:lead",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 150,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35
+    },
+    "shepherd_rew_painting": {
+      "type": "item",
+      "content": "minecraft:painting",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 300,
+      "rarity": "RARE",
+      "weightMult": 0.25
+    },
     "shepherd_rew_shears": {
       "type": "item",
       "content": "minecraft:shears",
@@ -7,139 +61,51 @@
         "min": 1,
         "max": 1
       },
-      "unitWorth": 2000,
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4,
       "nbt": "{Damage:0}"
     },
-    "shepherd_rew_lapis_block": {
+    "shepherd_rew_string": {
       "type": "item",
-      "content": "minecraft:lapis_block",
+      "content": "minecraft:string",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 15,
+      "weightMult": 0.5
+    },
+    "shepherd_rew_white_bed": {
+      "type": "item",
+      "content": "minecraft:white_bed",
       "amount": {
         "min": 1,
         "max": 1
       },
-      "unitWorth": 1000
+      "unitWorth": 300,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.35
     },
-    "shepherd_rew_wool_random": {
+    "shepherd_rew_white_dye": {
       "type": "item",
-      "content": "#minecraft:wool",
+      "content": "minecraft:white_dye",
       "amount": {
-        "min": 4,
-        "max": 24
-      },
-      "unitWorth": 70,
-      "weightMult": 4.0
-    },
-    "shepherd_rew_carpet_random": {
-      "type": "item",
-      "content": "#minecraft:wool_carpets",
-      "amount": {
-        "min": 1,
+        "min": 2,
         "max": 6
       },
-      "unitWorth": 250,
-      "weightMult": 4.0
+      "unitWorth": 30,
+      "weightMult": 0.45
     },
-    "shepherd_rew_bed_random": {
-      "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "#minecraft:beds",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 1000,
-      "weightMult": 4.0
-    },
-    "shepherd_rew_banner_random": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "#minecraft:banners",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 1000.0,
-      "weightMult": 4.0
-    },
-    "shepherd_rew_painting": {
-      "type": "item",
-      "rarity": "EPIC",
-      "content": "minecraft:painting",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 650
-    },
-    "shepherd_rew_light_gray_dye": {
-      "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:light_gray_dye",
+    "shepherd_rew_wool": {
+      "type": "item_tag",
+      "content": "minecraft:wool",
       "amount": {
         "min": 4,
-        "max": 8
+        "max": 12
       },
-      "unitWorth": 80
-    },
-    "shepherd_rew_purple_dye": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:purple_dye",
-      "amount": {
-        "min": 4,
-        "max": 8
-      },
-      "unitWorth": 80
-    },
-    "shepherd_rew_magenta_dye": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:magenta_dye",
-      "amount": {
-        "min": 4,
-        "max": 8
-      },
-      "unitWorth": 80
-    },
-    "shepherd_rew_blue_dye": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:blue_dye",
-      "amount": {
-        "min": 4,
-        "max": 8
-      },
-      "unitWorth": 80
-    },
-    "shepherd_rew_cyan_dye": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:cyan_dye",
-      "amount": {
-        "min": 4,
-        "max": 8
-      },
-      "unitWorth": 80
-    },
-    "shepherd_rew_green_dye": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:green_dye",
-      "amount": {
-        "min": 4,
-        "max": 8
-      },
-      "unitWorth": 80
-    },
-    "shepherd_rew_brown_dye": {
-      "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:brown_dye",
-      "amount": {
-        "min": 4,
-        "max": 8
-      },
-      "unitWorth": 80
+      "unitWorth": 25,
+      "weightMult": 0.8
     }
   }
 }

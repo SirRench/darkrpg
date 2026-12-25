@@ -102,5 +102,7 @@
   "subtitles.entity.stalker.notice": "Сталкер обращает внимание",
   "tooltips.deeperdarker.crystallized_amber.item": "Содержит %s",
   "tooltips.deeperdarker.crystallized_amber.leech": "Содержит черепную пиявку",
-  "tooltips.deeperdarker.ice_lily.flowerless": "Бесцветный"
+  "tooltips.deeperdarker.ice_lily.flowerless": "Бесцветный",
+  "effect.deeperdarker.sculk_affinity.desc": "Скалковая близость: приглушает шаги и делает скалк-мобов менее враждебными.",
+  "effect.deeperdarker.sculk_affinity.description": "Скалковая близость: приглушает шаги и делает скалк-мобов менее враждебными."
 }

@@ -198,5 +198,8 @@
   "text.autoconfig.epicknights.option.armor.enableCuirassierArmor": "Включить кирасирскую броню",
   "text.autoconfig.epicknights.option.armor.enableKastenbrustArmor": "Включить кастенбрустовую броню",
   "text.autoconfig.epicknights.option.armor.enableLamellarArmor": "Включить ламеллярную броню",
-  "text.autoconfig.epicknights.option.mobEquipments.equipments": "Списки"
+  "text.autoconfig.epicknights.option.mobEquipments.equipments": "Списки",
+  "item.magistuarmory.tin_ingot": "Оловянный слиток",
+  "item.magistuarmory.silver_ingot": "Серебряный слиток",
+  "item.magistuarmory.bronze_ingot": "Бронзовый слиток"
 }

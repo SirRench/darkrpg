@@ -438,5 +438,12 @@
   "config.mowziesmobs.suns_blessing.tooltip": "",
   "config.mowziesmobs.earthrend_gauntlet.tooltip": "",
   "config.mowziesmobs.tool_data.tooltip": "",
-  "config.mowziesmobs.armor_data.tooltip": ""
+  "config.mowziesmobs.armor_data.tooltip": "",
+  "effect.mowziesmobs.eclipsed.desc": "Предотвращает все другие статусные эффекты, пока активно.",
+  "effect.mowziesmobs.fragility.desc": "Увеличивает получаемый урон.",
+  "effect.mowziesmobs.frozen.desc": "Блокирует все действия на короткое время. Урон от огня преждевременно снимет эффект.",
+  "effect.mowziesmobs.geomancy.desc": "Позволяет вам управлять силой земли.",
+  "effect.mowziesmobs.poison_resist.desc": "Предотвращает эффект статуса «Яд».",
+  "effect.mowziesmobs.sunblock.desc": "Небольшой бонус к регенерации и устойчивости к урону.",
+  "effect.mowziesmobs.suns_blessing.desc": "Позволяет вам управлять силой солнца."
 }

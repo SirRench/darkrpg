@@ -1,47 +1,26 @@
 {
   "content": {
-    "all_obj_primary_currency": {
-      "type": "item",
-      "content": "minecraft:copper_ingot",
-      "amount": {
-        "min": 6,
-        "max": 24
-      },
-      "unitWorth": 150,
-      "weightMult": 0.65
-    },
-    "all_obj_iron_block": {
-      "type": "item",
-      "rarity": "EPIC",
-      "content": "minecraft:iron_block",
+    "all_obj_creeper": {
+      "type": "entity",
+      "timeMult": 7.0,
+      "content": "minecraft:creeper",
       "amount": {
         "min": 1,
-        "max": 6
+        "max": 2
       },
-      "unitWorth": 9000,
-      "weightMult": 0.1
+      "unitWorth": 550,
+      "weightMult": 0.12
     },
-    "all_obj_anvil": {
-      "type": "item",
-      "rarity": "EPIC",
-      "content": "minecraft:anvil",
-      "amount": {
-        "min": 1,
-        "max": 6
-      },
-      "unitWorth": 24000,
-      "weightMult": 0.1
-    },
-    "all_obj_zombie": {
+    "all_obj_skeleton": {
       "type": "entity",
       "timeMult": 6.0,
-      "content": "minecraft:zombie",
+      "content": "minecraft:skeleton",
       "amount": {
         "min": 1,
-        "max": 4
+        "max": 3
       },
-      "unitWorth": 250,
-      "weightMult": 0.2
+      "unitWorth": 260,
+      "weightMult": 0.15
     },
     "all_obj_spider": {
       "type": "entity",
@@ -49,52 +28,21 @@
       "content": "minecraft:spider",
       "amount": {
         "min": 1,
-        "max": 4
+        "max": 3
       },
       "unitWorth": 275,
-      "weightMult": 0.2
+      "weightMult": 0.12
     },
-    "all_obj_creeper": {
+    "all_obj_zombie": {
       "type": "entity",
-      "timeMult": 7.0,
-      "content": "minecraft:creeper",
+      "timeMult": 6.0,
+      "content": "minecraft:zombie",
       "amount": {
         "min": 1,
-        "max": 4
+        "max": 3
       },
-      "unitWorth": 550,
-      "weightMult": 0.2
-    },
-    "all_obj_dirt": {
-      "type": "item",
-      "content": "minecraft:dirt",
-      "amount": {
-        "min": 24,
-        "max": 64
-      },
-      "unitWorth": 15,
-      "weightMult": 0.2
-    },
-    "all_obj_cobblestone": {
-      "type": "item",
-      "content": "minecraft:cobblestone",
-      "amount": {
-        "min": 24,
-        "max": 64
-      },
-      "unitWorth": 25,
-      "weightMult": 0.2
-    },
-    "all_obj_stonebrick": {
-      "type": "item",
-      "rarity": "UNCOMMON",
-      "content": "minecraft:stone_bricks",
-      "amount": {
-        "min": 12,
-        "max": 64
-      },
-      "unitWorth": 50,
-      "weightMult": 0.2
+      "unitWorth": 250,
+      "weightMult": 0.15
     }
   }
 }

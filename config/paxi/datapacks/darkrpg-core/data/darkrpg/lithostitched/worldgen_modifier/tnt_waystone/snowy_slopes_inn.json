@@ -1,0 +1,29 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "predicate": {
+    "type": "lithostitched:all_of",
+    "predicates": [
+      {
+        "type": "lithostitched:mod_loaded",
+        "mod_id": "waystones"
+      }
+    ]
+  },
+  "template_pools": "kaisyn:village/snowy_slopes_inn/decor",
+  "elements": [
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "lithostitched:guaranteed",
+        "delegate": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "processors": "minecraft:empty",
+          "location": "kaisyn:village/modded/waystones/waystone_default"
+        },
+        "count": 1,
+        "min_depth": 1
+      }
+    }
+  ]
+}

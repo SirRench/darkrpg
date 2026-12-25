@@ -1,0 +1,119 @@
+{
+  "content": {
+    "librarian_obj_blank_rune": {
+      "type": "item",
+      "content": "irons_spellbooks:blank_rune",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3
+    },
+    "librarian_obj_book": {
+      "type": "item",
+      "content": "minecraft:book",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 60,
+      "weightMult": 0.7
+    },
+    "librarian_obj_bookshelf_bulk": {
+      "type": "item",
+      "content": "minecraft:bookshelf",
+      "amount": {
+        "min": 12,
+        "max": 20
+      },
+      "unitWorth": 200,
+      "rarity": "RARE",
+      "weightMult": 0.08
+    },
+    "librarian_obj_common_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:common_ink",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 100,
+      "weightMult": 0.6
+    },
+    "librarian_obj_feather": {
+      "type": "item",
+      "content": "minecraft:feather",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 15,
+      "weightMult": 0.5
+    },
+    "librarian_obj_glow_ink_sac": {
+      "type": "item",
+      "content": "minecraft:glow_ink_sac",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 120,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3
+    },
+    "librarian_obj_ink_sac": {
+      "type": "item",
+      "content": "minecraft:ink_sac",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 25,
+      "weightMult": 0.7
+    },
+    "librarian_obj_paper": {
+      "type": "item",
+      "content": "minecraft:paper",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 15,
+      "weightMult": 0.8
+    },
+    "librarian_obj_rare_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:rare_ink",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 700,
+      "rarity": "RARE",
+      "weightMult": 0.2
+    },
+    "librarian_obj_sugar_cane": {
+      "type": "item",
+      "content": "minecraft:sugar_cane",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 12,
+      "weightMult": 0.7
+    },
+    "librarian_obj_uncommon_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:uncommon_ink",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 250,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    }
+  }
+}

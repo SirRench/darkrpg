@@ -1,0 +1,139 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "epicknights"
+	group: ""
+	icon: "magistuarmory:steel_ingot"
+	id: "6302F26D3A891020"
+	order_index: 18
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Epic Knights — средневековое снаряжение: латы, шлемы, щиты и оружие разных школ и стилей. Начни с железа и кожи: крафть базовые вещи, затем переходи к стали. Тяжёлая броня даёт защиту, лёгкая — скорость; рецепты смотри в JEI. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
+			]
+			icon: "magistuarmory:steel_ingot"
+			id: "A99ABE8A86B9DB2E"
+			rewards: [
+				{
+					id: "8A63FC2DF722592F"
+					type: "xp"
+					xp: 50
+				},
+				{
+					count: 2
+					id: "05CB4FEFB3984875"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "2054500970AFEB35"
+				type: "checkmark"
+			}
+			]
+			title: "С чего начать"
+			x: -2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["A99ABE8A86B9DB2E"]
+			description: [
+				"Сплавы и сталь — основа снаряжения Epic Knights."
+				"Добудь 1 слиток стали и держи его в инвентаре."
+			]
+			icon: "magistuarmory:steel_ingot"
+			id: "7CB4C71DD23FCFB6"
+			rewards: [
+				{
+					id: "BD2AB62B6FBC03FF"
+					type: "xp"
+					xp: 90
+				},
+				{
+					count: 8
+					id: "48081929AEAE05EB"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "0B608303FE20BDA2"
+				item: "magistuarmory:steel_ingot"
+				type: "item"
+			}
+			]
+			title: "Сталь"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["7CB4C71DD23FCFB6"]
+			description: [
+				"Скрафти стальной короткий меч и держи его в инвентаре."
+			]
+			icon: "magistuarmory:steel_shortsword"
+			id: "61C83265DC883394"
+			rewards: [
+				{
+					id: "A32E01D16864C6FF"
+					type: "xp"
+					xp: 110
+				},
+				{
+					count: 2
+					id: "CD8B9FBC81938205"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "266BC680B64B1BD5"
+				item: "magistuarmory:steel_shortsword"
+				type: "item"
+			}
+			]
+			title: "Стальной меч"
+			x: 2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["61C83265DC883394"]
+			description: [
+				"Скрафти стальной щит-нагреватель (Heater Shield) и держи его в инвентаре."
+			]
+			icon: "magistuarmory:steel_heatershield"
+			id: "7608F9A8D433EABD"
+			rewards: [
+				{
+					id: "193D177989BFCF4D"
+					type: "xp"
+					xp: 130
+				},
+				{
+					count: 2
+					id: "FF4B7ECC8351E2CD"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "9CAA38B4B623765E"
+				item: "magistuarmory:steel_heatershield"
+				type: "item"
+			}
+			]
+			title: "Стальной щит"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "Epic Knights: сталь и доспех"
+}

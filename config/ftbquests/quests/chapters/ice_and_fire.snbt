@@ -1,0 +1,376 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "ice_and_fire"
+	group: ""
+	icon: "iceandfire:dragonegg_red"
+	id: "C49CF53CF2074F18"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["52AD1ACE17B8A7F5"]
+			description: [
+				"Драконы Ice and Fire — одни из самых опасных существ мира. Ice and Fire не ослаблен: урон, разрушение блоков и дальность поиска такие же, как в моде."
+				"Добудь 4 кости дракона (падают с драконов и драконьих скелетов в пустошах)."
+			]
+			icon: "iceandfire:dragonbone"
+			id: "F4B2841864F52393"
+			rewards: [
+				{
+					id: "55589134BE1A460C"
+					type: "xp"
+					xp: 100
+				},
+				{
+					count: 4
+					id: "6495664B4CFFB378"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 4L
+				id: "F1EAD7D1355CC446"
+				item: "iceandfire:dragonbone"
+				type: "item"
+			}
+			]
+			title: "Кости и чешуя"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["F4B2841864F52393"]
+			description: [
+				"Найди яйцо дракона в логове или получи своё."
+				"Помести яйцо в мир при подходящей температуре (огонь для огненного, холод для ледяного) и дождись вылупления."
+			]
+			icon: "iceandfire:dragonegg_red"
+			id: "ABFE3D6FB23180AC"
+			rewards: [
+				{
+					id: "56E77C6C6D041ACD"
+					type: "xp"
+					xp: 120
+				},
+				{
+					count: 4
+					id: "35D1F743F8F32724"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				advancement: "iceandfire:dragon_egg"
+				criterion: ""
+				id: "1A64FE39D56335BC"
+				type: "advancement"
+			}
+			]
+			title: "Яйцо дракона"
+			x: 2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["ABFE3D6FB23180AC"]
+			description: [
+				"Вырасти своего дракона. Стадии идут по возрасту: 1–2 детёныш, 3–4 подросток, 5 взрослый."
+				"Дракон должен находиться рядом с тобой и прожить достаточно дней. Корми его драконьим кормом."
+			]
+			icon: "iceandfire:dragon_meal"
+			id: "F0D43A374CCD2ECE"
+			rewards: [
+				{
+					id: "5F0796FA7E03BBD6"
+					type: "xp"
+					xp: 150
+				},
+				{
+					count: 8
+					id: "6C1858F20C383513"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				advancement: "darkrpg:iceandfire/dragon_stage3"
+				criterion: ""
+				id: "A7A3D175A1D9C51B"
+				type: "advancement"
+			}
+			]
+			title: "Дракон до 3-й стадии"
+			x: 4.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["F0D43A374CCD2ECE"]
+			description: [
+				"Взрослый дракон 5-й стадии — грозная сила."
+				"Дождись, пока твой дракон проживёт достаточно дней и достигнет 5-й стадии."
+			]
+			icon: "iceandfire:dragon_horn_fire"
+			id: "92D02CEB62602EF6"
+			rewards: [
+				{
+					id: "8C868B40834EDDDB"
+					type: "xp"
+					xp: 220
+				},
+				{
+					count: 1
+					id: "81C3DB1BA0FC2529"
+					item: "iceandfire:ambrosia"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				advancement: "darkrpg:iceandfire/dragon_stage5"
+				criterion: ""
+				id: "7EFCF6C7D57DDA1E"
+				type: "advancement"
+			}
+			]
+			title: "Дракон до 5-й стадии"
+			x: 6.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["ABFE3D6FB23180AC"]
+			description: [
+				"Приручи дракона: корми его драконьим кормом, пока он не станет ручным."
+				"Прирученный дракон не вызывает предупреждение «Дракон рядом!»."
+			]
+			icon: "iceandfire:dragon_flute"
+			id: "36F03054856C5605"
+			rewards: [
+				{
+					id: "CAB1F34658533D0E"
+					type: "xp"
+					xp: 150
+				},
+				{
+					count: 8
+					id: "B86A67E1FF248C73"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				advancement: "darkrpg:iceandfire/tame_dragon"
+				criterion: ""
+				id: "6AA94E81116C1939"
+				type: "advancement"
+			}
+			]
+			title: "Приручить дракона"
+			x: 4.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["36F03054856C5605"]
+			description: [
+				"Убей огненного дракона."
+			]
+			icon: "iceandfire:fire_dragon_heart"
+			id: "91009C4F59CA47EA"
+			rewards: [
+				{
+					id: "E3C8B1FBB99AFEA4"
+					type: "xp"
+					xp: 200
+				},
+				{
+					count: 4
+					id: "F702B7A97BA5D484"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				},
+				{
+					count: 1
+					id: "6B10748569571401"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				entity: "iceandfire:fire_dragon"
+				id: "933297FF52474428"
+				type: "kill"
+				value: 1L
+			}
+			]
+			title: "Огненный дракон"
+			x: 6.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["36F03054856C5605"]
+			description: [
+				"Убей ледяного дракона."
+			]
+			icon: "iceandfire:ice_dragon_heart"
+			id: "4C3B40BEFBA44633"
+			rewards: [
+				{
+					id: "12826516EF53536B"
+					type: "xp"
+					xp: 200
+				},
+				{
+					count: 4
+					id: "78A430D72A7B56FD"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				},
+				{
+					count: 1
+					id: "1A4B2269DF5A69E0"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				entity: "iceandfire:ice_dragon"
+				id: "6D49C60009C2A969"
+				type: "kill"
+				value: 1L
+			}
+			]
+			title: "Ледяной дракон"
+			x: 6.0d
+			y: 3.0d
+		},
+		{
+			dependencies: ["36F03054856C5605"]
+			description: [
+				"Убей громового дракона."
+			]
+			icon: "iceandfire:lightning_dragon_heart"
+			id: "144626B9E0B097AC"
+			rewards: [
+				{
+					id: "34B03E4DE2649F41"
+					type: "xp"
+					xp: 200
+				},
+				{
+					count: 4
+					id: "D374F15241FCCCC3"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				},
+				{
+					count: 1
+					id: "9DDCCAB693B0D7EE"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				entity: "iceandfire:lightning_dragon"
+				id: "1CE80DEAB303C987"
+				type: "kill"
+				value: 1L
+			}
+			]
+			title: "Громовой дракон"
+			x: 6.0d
+			y: 4.0d
+		},
+		{
+			dependencies: ["91009C4F59CA47EA", "4C3B40BEFBA44633", "144626B9E0B097AC"]
+			description: [
+				"Ты бросил вызов всем трём драконьим стихиям и победил."
+				"Отдельная награда за победу над огненным, ледяным и громовым драконами."
+			]
+			icon: "iceandfire:dragon_skull_fire"
+			id: "C442D2AE4A9BAC67"
+			rewards: [
+				{
+					id: "FC7F98B293510C4A"
+					type: "xp"
+					xp: 250
+				},
+				{
+					count: 8
+					id: "856C190C07FBBB8A"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				},
+				{
+					count: 2
+					id: "733826AE7B3287C2"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				entity: "iceandfire:fire_dragon"
+				id: "40CED75BDBFEEE47"
+				type: "kill"
+				value: 1L
+			},
+{
+				entity: "iceandfire:ice_dragon"
+				id: "BBA7E0F4D04DD511"
+				type: "kill"
+				value: 1L
+			},
+{
+				entity: "iceandfire:lightning_dragon"
+				id: "10E0B30E8F4A2140"
+				type: "kill"
+				value: 1L
+			}
+			]
+			title: "Повелитель трёх стихий"
+			x: 8.0d
+			y: 3.0d
+		},
+		{
+			dependencies: ["C442D2AE4A9BAC67"]
+			description: [
+				"Драконья сталь — вершина кузнечного дела Ice and Fire."
+				"Выкуй слиток драконьей стали в драконьей кузне (нужны кровь, кости и сердце дракона)."
+			]
+			icon: "iceandfire:dragonsteel_fire_ingot"
+			id: "57DEACA564B4FD33"
+			rewards: [
+				{
+					id: "A2DD34C28945CCEB"
+					type: "xp"
+					xp: 200
+				},
+				{
+					count: 1
+					id: "5C077F8BED27EB5E"
+					item: "coinsje:gold_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "8A4A8AF63192C77E"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}
+			]
+			title: "Драконья сталь"
+			x: 10.0d
+			y: 3.0d
+		}
+	]
+	title: "Ice and Fire: драконы"
+}

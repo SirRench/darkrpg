@@ -1,98 +1,88 @@
 {
   "content": {
-    "all_rew_primary_currency": {
+    "all_rew_arrow": {
       "type": "item",
-      "content": "coinsje:copper_coin",
+      "content": "minecraft:arrow",
       "amount": {
-        "min": 9,
-        "max": 36
+        "min": 8,
+        "max": 16
       },
-      "unitWorth": 111,
-      "weightMult": 1.3
+      "unitWorth": 6,
+      "weightMult": 0.7
     },
-    "all_rew_primary_currency_rare_bargain": {
+    "all_rew_copper_mid": {
       "type": "item",
       "content": "coinsje:copper_coin",
       "amount": {
-        "min": 9,
-        "max": 36
+        "min": 6,
+        "max": 12
       },
-      "unitWorth": 89,
-      "weightMult": 0.2
+      "unitWorth": 100,
+      "weightMult": 1.1
+    },
+    "all_rew_copper_small": {
+      "type": "item",
+      "content": "coinsje:copper_coin",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 100,
+      "weightMult": 1.8
     },
     "all_rew_decree": {
       "type": "item",
-      "rarity": "UNCOMMON",
       "content": "bountiful:decree",
       "amount": {
         "min": 1,
         "max": 1
       },
-      "unitWorth": 800,
-      "weightMult": 0.35
+      "unitWorth": 600,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.12
     },
-    "all_rew_spyglass": {
+    "all_rew_gold_coin": {
       "type": "item",
-      "content": "minecraft:spyglass",
-      "rarity": "RARE",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 2500.0
-    },
-    "all_rew_arrow": {
-      "type": "item",
-      "content": "minecraft:arrow",
-      "amount": {
-        "min": 3,
-        "max": 9
-      },
-      "unitWorth": 100,
-      "weightMult": 0.4
-    },
-    "all_rew_glow_ink": {
-      "type": "item",
-      "content": "minecraft:glow_ink_sac",
-      "rarity": "EPIC",
-      "weightMult": 0.3,
-      "amount": {
-        "min": 1,
-        "max": 3
-      },
-      "unitWorth": 500
-    },
-    "all_rew_prismarine_crystals": {
-      "type": "item",
-      "content": "minecraft:prismarine_crystals",
-      "rarity": "EPIC",
-      "weightMult": 0.15,
-      "amount": {
-        "min": 1,
-        "max": 6
-      },
-      "unitWorth": 2000
-    },
-    "all_rew_axolotl_bucket": {
-      "type": "item",
-      "content": "minecraft:axolotl_bucket",
-      "rarity": "LEGENDARY",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 4000
-    },
-    "all_rew_gold_coins": {
-      "type": "item",
-      "rarity": "RARE",
       "content": "coinsje:gold_coin",
       "amount": {
         "min": 1,
         "max": 1
       },
       "unitWorth": 8100,
-      "weightMult": 0.3
+      "rarity": "RARE",
+      "weightMult": 0.35
+    },
+    "all_rew_iron_coin": {
+      "type": "item",
+      "content": "coinsje:iron_coin",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.9
+    },
+    "all_rew_iron_coins": {
+      "type": "item",
+      "content": "coinsje:iron_coin",
+      "amount": {
+        "min": 2,
+        "max": 2
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.2
+    },
+    "all_rew_torch": {
+      "type": "item",
+      "content": "minecraft:torch",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 15,
+      "weightMult": 0.7
     }
   }
 }

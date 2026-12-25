@@ -1,4 +1,0 @@
-execute if block ~17 ~ ~ minecraft:grass_block if block ~17 ~ ~4 minecraft:grass_block if block ~17 ~ ~-4 minecraft:grass_block run tp @e[tag=cap_probe_west,limit=1] ~17 ~1 ~
-execute unless block ~17 ~ ~ minecraft:grass_block if block ~-17 ~ ~ minecraft:grass_block if block ~-17 ~ ~4 minecraft:grass_block if block ~-17 ~ ~-4 minecraft:grass_block run tp @e[tag=cap_probe_west,limit=1] ~-17 ~1 ~
-execute unless block ~17 ~ ~ minecraft:grass_block unless block ~-17 ~ ~ minecraft:grass_block if block ~ ~ ~17 minecraft:grass_block if block ~4 ~ ~17 minecraft:grass_block if block ~-4 ~ ~17 minecraft:grass_block run tp @e[tag=cap_probe_west,limit=1] ~ ~1 ~17
-execute unless block ~17 ~ ~ minecraft:grass_block unless block ~-17 ~ ~ minecraft:grass_block unless block ~ ~ ~17 minecraft:grass_block if block ~ ~ ~-17 minecraft:grass_block if block ~4 ~ ~-17 minecraft:grass_block if block ~-4 ~ ~-17 minecraft:grass_block run tp @e[tag=cap_probe_west,limit=1] ~ ~1 ~-17

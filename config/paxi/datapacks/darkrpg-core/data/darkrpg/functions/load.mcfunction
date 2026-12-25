@@ -3,6 +3,7 @@ scoreboard objectives add darkrpg.season dummy
 scoreboard players set #one darkrpg.state 1
 scoreboard players set #two darkrpg.state 2
 scoreboard players set #three darkrpg.state 3
+scoreboard players set #four darkrpg.state 4
 scoreboard players set #five darkrpg.state 5
 scoreboard players set #eight darkrpg.state 8
 scoreboard players set #twelve darkrpg.state 12
@@ -19,54 +20,13 @@ worldborder damage amount 0.4
 scoreboard objectives add darkrpg.story dummy
 scoreboard players set #season_prev darkrpg.season -1
 scoreboard players set #chapter darkrpg.story 0
-scoreboard objectives add darkrpg.kills_villager minecraft.killed:minecraft.villager
-scoreboard objectives add darkrpg.kills_guard minecraft.killed:guardvillagers.guard
-scoreboard objectives add darkrpg.wanted dummy
 scoreboard players set #last_day darkrpg.state 0
 scoreboard objectives add darkrpg.temp dummy
 scoreboard objectives add darkrpg.sleep minecraft.custom:minecraft.sleep_in_bed
-scoreboard objectives add darkrpg.kills_hunter minecraft.killed:minecraft.vindicator
 scoreboard players set #nine darkrpg.state 9
 scoreboard players set #ten darkrpg.state 10
 scoreboard players set #fifteen darkrpg.state 15
-scoreboard objectives add darkrpg.guild_rank dummy
-scoreboard objectives add darkrpg.rank_seen dummy
 scoreboard players set #event_timer darkrpg.state 0
-scoreboard objectives add darkrpg.zone dummy
-scoreboard objectives add darkrpg.zone_seen dummy
-scoreboard objectives add darkrpg.rep_north dummy
-scoreboard objectives add darkrpg.rep_east dummy
-scoreboard objectives add darkrpg.rep_west dummy
-execute unless score #built_north darkrpg.state matches -2147483648..2147483647 run scoreboard players set #built_north darkrpg.state 0
-execute unless score #built_east darkrpg.state matches -2147483648..2147483647 run scoreboard players set #built_east darkrpg.state 0
-execute unless score #built_west darkrpg.state matches -2147483648..2147483647 run scoreboard players set #built_west darkrpg.state 0
-execute unless score #ws_north darkrpg.state matches -2147483648..2147483647 run scoreboard players set #ws_north darkrpg.state 0
-execute unless score #ws_east darkrpg.state matches -2147483648..2147483647 run scoreboard players set #ws_east darkrpg.state 0
-execute unless score #ws_west darkrpg.state matches -2147483648..2147483647 run scoreboard players set #ws_west darkrpg.state 0
-execute unless score #cap_fb_north darkrpg.state matches -2147483648..2147483647 run scoreboard players set #cap_fb_north darkrpg.state 0
-execute unless score #cap_fb_east darkrpg.state matches -2147483648..2147483647 run scoreboard players set #cap_fb_east darkrpg.state 0
-execute unless score #cap_fb_west darkrpg.state matches -2147483648..2147483647 run scoreboard players set #cap_fb_west darkrpg.state 0
-execute if score #built_north darkrpg.state matches 2 run forceload remove -192 -2000 192 -1936
-execute if score #built_north darkrpg.state matches 2 run forceload remove -192 -1920 192 -1856
-execute if score #built_north darkrpg.state matches 2 run forceload remove -192 -1840 192 -1776
-execute if score #built_north darkrpg.state matches 2 run forceload remove -192 -1760 192 -1696
-execute if score #built_north darkrpg.state matches 2 run forceload remove -192 -1680 192 -1616
-execute if score #built_east darkrpg.state matches 2 run forceload remove 1600 -192 1984 -128
-execute if score #built_east darkrpg.state matches 2 run forceload remove 1600 -112 1984 -48
-execute if score #built_east darkrpg.state matches 2 run forceload remove 1600 -32 1984 32
-execute if score #built_east darkrpg.state matches 2 run forceload remove 1600 48 1984 112
-execute if score #built_east darkrpg.state matches 2 run forceload remove 1600 128 1984 192
-execute if score #built_west darkrpg.state matches 2 run forceload remove -2000 -192 -1616 -128
-execute if score #built_west darkrpg.state matches 2 run forceload remove -2000 -112 -1616 -48
-execute if score #built_west darkrpg.state matches 2 run forceload remove -2000 -32 -1616 32
-execute if score #built_west darkrpg.state matches 2 run forceload remove -2000 48 -1616 112
-execute if score #built_west darkrpg.state matches 2 run forceload remove -2000 128 -1616 192
-execute if score #built_north darkrpg.state matches 2 run kill @e[tag=cap_probe_north]
-execute if score #built_east darkrpg.state matches 2 run kill @e[tag=cap_probe_east]
-execute if score #built_west darkrpg.state matches 2 run kill @e[tag=cap_probe_west]
-execute if score #built_north darkrpg.state matches 2 run scoreboard players set #built_north darkrpg.state 0
-execute if score #built_east darkrpg.state matches 2 run scoreboard players set #built_east darkrpg.state 0
-execute if score #built_west darkrpg.state matches 2 run scoreboard players set #built_west darkrpg.state 0
 scoreboard objectives add darkrpg.hud dummy
 scoreboard objectives modify darkrpg.hud displayname {"text":"Гильдия","color":"gold"}
 scoreboard objectives setdisplay sidebar darkrpg.hud
@@ -92,12 +52,55 @@ scoreboard players reset Осень·прохладно darkrpg.hud
 scoreboard players reset Осень·зябко darkrpg.hud
 scoreboard players reset Осень·холодно darkrpg.hud
 scoreboard players reset Осень·переохлаждение darkrpg.hud
-scoreboard objectives add darkrpg.chest_open minecraft.custom:minecraft.open_chest
-scoreboard objectives add darkrpg.chest_seen dummy
-scoreboard players set #sixtyfour darkrpg.state 64
-scoreboard players set #eightyone darkrpg.state 81
 scoreboard objectives add darkrpg.cd_buyer dummy
-scoreboard objectives add darkrpg.cd_bounty dummy
-scoreboard objectives add darkrpg.cd_theft dummy
-scoreboard objectives add darkrpg.jail dummy
-scoreboard objectives add darkrpg.capzone dummy
+scoreboard objectives add darkrpg.play_day dummy
+scoreboard objectives add darkrpg.play_age dummy
+scoreboard objectives add darkrpg.cd_dragon dummy
+scoreboard objectives add darkrpg.hostile_kills dummy
+scoreboard objectives add darkrpg.k_zombie minecraft.killed:minecraft.zombie
+scoreboard objectives add darkrpg.k_skeleton minecraft.killed:minecraft.skeleton
+scoreboard objectives add darkrpg.k_spider minecraft.killed:minecraft.spider
+scoreboard objectives add darkrpg.k_creeper minecraft.killed:minecraft.creeper
+scoreboard objectives add darkrpg.k_drowned minecraft.killed:minecraft.drowned
+scoreboard objectives add darkrpg.k_husk minecraft.killed:minecraft.husk
+scoreboard objectives add darkrpg.k_stray minecraft.killed:minecraft.stray
+scoreboard objectives add darkrpg.k_witch minecraft.killed:minecraft.witch
+scoreboard objectives add darkrpg.k_pillager minecraft.killed:minecraft.pillager
+scoreboard objectives add darkrpg.k_vindicator minecraft.killed:minecraft.vindicator
+scoreboard objectives add darkrpg.k_evoker minecraft.killed:minecraft.evoker
+scoreboard objectives add darkrpg.k_ravager minecraft.killed:minecraft.ravager
+scoreboard objectives add darkrpg.k_phantom minecraft.killed:minecraft.phantom
+scoreboard objectives add darkrpg.k_slime minecraft.killed:minecraft.slime
+scoreboard objectives add darkrpg.k_mcube minecraft.killed:minecraft.magma_cube
+scoreboard objectives add darkrpg.k_blaze minecraft.killed:minecraft.blaze
+scoreboard objectives add darkrpg.k_ghast minecraft.killed:minecraft.ghast
+scoreboard objectives add darkrpg.k_wskel minecraft.killed:minecraft.wither_skeleton
+scoreboard objectives add darkrpg.k_enderman minecraft.killed:minecraft.enderman
+scoreboard objectives add darkrpg.k_silverfish minecraft.killed:minecraft.silverfish
+scoreboard objectives add darkrpg.k_cspider minecraft.killed:minecraft.cave_spider
+scoreboard objectives add darkrpg.k_zvil minecraft.killed:minecraft.zombie_villager
+scoreboard objectives add darkrpg.k_zpig minecraft.killed:minecraft.zombified_piglin
+scoreboard objectives add darkrpg.k_pbrute minecraft.killed:minecraft.piglin_brute
+scoreboard objectives add darkrpg.k_hoglin minecraft.killed:minecraft.hoglin
+scoreboard objectives add darkrpg.k_zoglin minecraft.killed:minecraft.zoglin
+scoreboard objectives add darkrpg.k_guardian minecraft.killed:minecraft.guardian
+scoreboard objectives add darkrpg.k_eguard minecraft.killed:minecraft.elder_guardian
+scoreboard objectives add darkrpg.k_shulker minecraft.killed:minecraft.shulker
+scoreboard objectives add darkrpg.k_vex minecraft.killed:minecraft.vex
+scoreboard objectives add darkrpg.k_illusioner minecraft.killed:minecraft.illusioner
+scoreboard objectives add darkrpg.k_wither minecraft.killed:minecraft.wither
+scoreboard objectives add darkrpg.k_ender_dragon minecraft.killed:minecraft.ender_dragon
+scoreboard objectives add darkrpg.deaths deathCount
+scoreboard objectives add darkrpg.deaths_seen dummy
+scoreboard objectives add darkrpg.calm dummy
+scoreboard objectives add darkrpg.camp dummy
+scoreboard players add #buyer darkrpg.camp 0
+scoreboard players add #banker darkrpg.camp 0
+scoreboard players add #stable darkrpg.camp 0
+scoreboard players add #healer darkrpg.camp 0
+scoreboard players add #smith darkrpg.camp 0
+scoreboard players add #scribe darkrpg.camp 0
+scoreboard players add #alchemist darkrpg.camp 0
+scoreboard players add #cook darkrpg.camp 0
+scoreboard players add #trainer darkrpg.camp 0
+scoreboard players add #dragonkeeper darkrpg.camp 0

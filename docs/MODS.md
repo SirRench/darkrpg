@@ -1,6 +1,6 @@
-# Список модов сборки (83 файла)
+# Список модов сборки (84 файла)
 
-Всего: 83 файлов, 351.4 МБ.
+Всего: 84 файлов, 351.0 МБ.
 
 | Мод | Размер, МБ |
 |---|---:|
@@ -11,6 +11,7 @@
 | `Clumps-forge-1.20.1-12.0.0.4.jar` | 0.0 |
 | `Coins-Forge-1.20.1-13.0.4.jar` | 0.0 |
 | `DungeonsArise-1.20.x-2.1.58-release.jar` | 8.4 |
+| `EffectDescriptions-v8.0.2-1.20.1-Forge.jar` | 0.1 |
 | `FarmersDelight-1.20.1-1.3.4.jar` | 3.2 |
 | `GlitchCore-forge-1.20.1-0.0.1.1.jar` | 0.1 |
 | `Incendium_1.20.x_v5.3.5.jar` | 4.4 |
@@ -21,6 +22,7 @@
 | `MouseTweaks-forge-mc1.20.1-2.25.1.jar` | 0.1 |
 | `Nullscape_1.20.x_v1.2.8.jar` | 0.4 |
 | `Paxi-1.20-Forge-4.0.jar` | 0.1 |
+| `PuzzlesLib-v8.1.36-1.20.1-Forge.jar` | 1.7 |
 | `SereneSeasons-forge-1.20.1-9.1.0.3.jar` | 0.2 |
 | `SimplyTooltips-forge-0.1.5-1.20.1.jar` | 5.2 |
 | `Terralith_1.20.x_v2.5.4.jar` | 3.0 |
@@ -38,13 +40,11 @@
 | `blueprint-1.20.1-7.1.5.jar` | 1.1 |
 | `citadel-2.6.3-1.20.1.jar` | 3.0 |
 | `cloth-config-11.1.165-forge.jar` | 1.1 |
+| `corpse-forge-1.20.1-1.0.23.jar` | 0.2 |
 | `cristellib-1.1.6-forge.jar` | 0.4 |
 | `curios-forge-5.14.1+1.20.1.jar` | 0.4 |
 | `deeperdarker-forge-1.20.1-1.3.3.jar` | 17.0 |
 | `default_skill_trees-1.1.jar` | 0.0 |
-| `easy_npc-forge-1.20.1-7.22.2.jar` | 3.0 |
-| `easy_npc_bundle-forge-1.20.1-7.22.2.jar` | 0.0 |
-| `easy_npc_config_ui-forge-1.20.1-7.22.2.jar` | 0.9 |
 | `embeddium-0.3.31+mc1.20.1.jar` | 1.3 |
 | `ender_remastered-1.0.0-forge-1.20.1.jar` | 4.0 |
 | `endergetic-1.20.1-5.0.1.jar` | 14.9 |
@@ -83,9 +83,13 @@
 | `puffish_skills-0.19.2-1.20-forge.jar` | 0.6 |
 | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | 15.0 |
 | `sound-physics-remastered-forge-1.20.1-1.5.1.jar` | 0.2 |
+| `travelersbackpack-forge-1.20.1-9.1.57.jar` | 1.4 |
 | `villagertradingplus-forge-mc1.20.1-1.1.1.jar` | 0.2 |
 | `waystones-forge-1.20.1-14.1.21.jar` | 0.5 |
 | `xaerominimap-forge-1.20.1-26.6.0.jar` | 2.1 |
 | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | 1.4 |
 
-Примечание: `mowziesmobs-1.8.2.jar` пропатчен полным русским переводом (оригинал — в `backup_mods/mowziesmobs-1.8.2.jar.orig` в архиве сборки).
+Примечания:
+- Easy NPC (`easy_npc*`) удалён из сборки (заменён обычными жителями).
+- Добавлен `atg-2.0.3+1.20.1.jar` (Attack Through Grass).
+- Модовый контент не урезался; Ice and Fire не нерфился.

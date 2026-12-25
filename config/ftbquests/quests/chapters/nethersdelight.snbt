@@ -1,0 +1,138 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "nethersdelight"
+	group: ""
+	icon: "nethersdelight:nether_skewer"
+	id: "127258DDC540FF99"
+	order_index: 16
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Nether's Delight добавляет адскую кухню: тесаки, коптильни и блюда из хоглинов и лавомерок. Начни с похода в Нижний мир за мясом хоглинов; готовь в котелке и на сковороде. Ингредиенты ищи в Нижнем мире, рецепты — в JEI. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
+			]
+			icon: "nethersdelight:nether_skewer"
+			id: "4BE8A4F015692B0C"
+			rewards: [
+				{
+					id: "8AF4E90E5A4198D9"
+					type: "xp"
+					xp: 50
+				},
+				{
+					count: 2
+					id: "BAECC352FEA69143"
+					item: "nethersdelight:hoglin_loin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "93889D114B3443D8"
+				type: "checkmark"
+			}
+			]
+			title: "С чего начать"
+			x: -2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["4BE8A4F015692B0C"]
+			description: [
+				"Добудь 4 куска мяса хоглина в Нижнем мире и держи их в инвентаре."
+			]
+			icon: "nethersdelight:hoglin_loin"
+			id: "273181101DAF782C"
+			rewards: [
+				{
+					id: "A987D431D5987AF5"
+					type: "xp"
+					xp: 90
+				},
+				{
+					count: 2
+					id: "22C699EAA5ABD480"
+					item: "nethersdelight:hoglin_ear"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 4L
+				id: "A39751EBAD8CE5BE"
+				item: "nethersdelight:hoglin_loin"
+				type: "item"
+			}
+			]
+			title: "Охота в Нижнем мире"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["273181101DAF782C"]
+			description: [
+				"Приготовь 2 шашлыка (Nether Skewer) и держи их в инвентаре."
+			]
+			icon: "nethersdelight:nether_skewer"
+			id: "5C06363097B9D45F"
+			rewards: [
+				{
+					id: "7ECF2F028FBDFE94"
+					type: "xp"
+					xp: 100
+				},
+				{
+					count: 1
+					id: "5C42CCFD98169732"
+					item: "nethersdelight:magma_gelatin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 2L
+				id: "00F8BD41E8DFA47E"
+				item: "nethersdelight:nether_skewer"
+				type: "item"
+			}
+			]
+			title: "Шашлык"
+			x: 2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["5C06363097B9D45F"]
+			description: [
+				"Приготовь жареного страйдера и держи его в инвентаре."
+			]
+			icon: "nethersdelight:grilled_strider"
+			id: "6EE96FC80C3FEC24"
+			rewards: [
+				{
+					id: "9B10B8990479BDF5"
+					type: "xp"
+					xp: 120
+				},
+				{
+					count: 2
+					id: "A60E9DBEADA810E0"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "0D07DB6C78C39A05"
+				item: "nethersdelight:grilled_strider"
+				type: "item"
+			}
+			]
+			title: "Пир на огне"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "Nether's Delight"
+}

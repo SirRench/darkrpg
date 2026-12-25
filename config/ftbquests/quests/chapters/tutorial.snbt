@@ -4,275 +4,353 @@
 	filename: "tutorial"
 	group: ""
 	icon: "minecraft:campfire"
-	id: "78E3D12355B25D97"
+	id: "E890391B13C4B93D"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			description: [
-				"Ты — последний из гильдии авантюристов. Зима уже пришла."
-				"Скрафти костёр: 3 бревна, 3 палки и уголь."
-				"Справа на экране — компактная подсказка: сезон, день и сколько дней до его смены."
+				"Ты — последний из гильдии авантюристов. Зима уже пришла, но у костра есть припасы."
+				"Возьми «Спутник авантюриста» (он уже в инвентаре) — это твоя карта выживания."
+				"Справа на экране: сезон, день и сколько дней до его смены. После обучения откроется необязательная глава «Учебник авантюриста», а после «Торговли и монетами» — «Улучшение лагеря»."
 			]
-			icon: "minecraft:campfire"
-			id: "439C4D2549ECF6D9"
+			icon: "minecraft:written_book"
+			id: "D542030B40B3790B"
 			rewards: [
 				{
-					id: "01FAC26CEAEB39CD"
+					id: "D672A88CD99DBDEA"
 					type: "xp"
-					xp: 5
-				}
+					xp: 20
+				},
 				{
-					count: 3
-					id: "254FFA8BC93E0E2E"
-					item: "coinsje:copper_coin"
+					count: 2
+					id: "3FB413323BC6D8E1"
+					item: "minecraft:bread"
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "6C5F41918059DB9B"
-				item: "minecraft:campfire"
+			tasks: [
+{
+				count: 1L
+				id: "2003C6F0E6484E7B"
+				item: "minecraft:written_book"
 				type: "item"
-			}]
-			title: "У костра"
+			}
+			]
+			title: "Спутник авантюриста"
 			x: 0.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["439C4D2549ECF6D9"]
+			dependencies: ["D542030B40B3790B"]
 			description: [
-				"Голодным ты долго не протянешь."
-				"Испеки хлеб или найди еду в деревне."
+				"Для начала нужны доски и верстак."
+				"Добудь 4 дубовых бревна (они лежат в сундуке у костра) и скрафти верстак."
 			]
-			icon: "minecraft:bread"
-			id: "5F34332008D4B294"
+			icon: "minecraft:crafting_table"
+			id: "F62567B92843C126"
 			rewards: [
 				{
-					id: "528DEDB42355FEC4"
+					id: "25CDB3A120566E9B"
 					type: "xp"
-					xp: 5
-				}
+					xp: 25
+				},
 				{
 					count: 4
-					id: "6337ABFC69953071"
-					item: "coinsje:copper_coin"
+					id: "0D6063DA018E0A74"
+					item: "minecraft:torch"
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 3L
-				id: "0B434AE64B3D4CB2"
-				item: "minecraft:bread"
+			tasks: [
+{
+				count: 4L
+				id: "717A45475FF88FF2"
+				item: "minecraft:oak_log"
 				type: "item"
-			}]
-			title: "Первая еда"
+			},
+{
+				count: 1L
+				id: "6230C05E319BF644"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}
+			]
+			title: "Древесина и верстак"
 			x: 2.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["5F34332008D4B294"]
+			dependencies: ["F62567B92843C126"]
 			description: [
-				"Без кирки не добыть руду и камень."
-				"Скрафти деревянную кирку."
+				"Без инструментов не построить дом и не пережить зиму."
+				"Скрафти деревянную кирку (доски и палки). Использованная кирка тоже подойдёт."
 			]
-			icon: {
-				Count: 1
-				id: "minecraft:wooden_pickaxe"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "073DF988B08B1869"
+			icon: "minecraft:wooden_pickaxe"
+			id: "AF5D53B1D6FAFE28"
 			rewards: [
 				{
-					id: "2ED95953B9DC6572"
+					id: "DC698A57D3807200"
 					type: "xp"
-					xp: 6
-				}
+					xp: 30
+				},
 				{
-					count: 6
-					id: "66C201F86A4282FD"
-					item: "coinsje:copper_coin"
+					count: 2
+					id: "619A46402C1633CA"
+					item: "minecraft:bread"
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "1219C27538070258"
-				item: {
-					Count: 1
-					id: "minecraft:wooden_pickaxe"
-					tag: {
-						Damage: 0
-					}
-				}
+			tasks: [
+{
+				count: 1L
+				id: "6865807890214EC4"
+				item: "minecraft:wooden_pickaxe"
 				type: "item"
-			}]
+			}
+			]
 			title: "Инструменты"
 			x: 4.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["073DF988B08B1869"]
-			description: ["Зимой огонь — это жизнь. Запаси уголь для факелов и печи."]
-			icon: "minecraft:coal"
-			id: "2BDE47123AA08B6C"
+			dependencies: ["AF5D53B1D6FAFE28"]
+			description: [
+				"Каменная кирка добывает руду, а печь нужна для готовки и переплавки."
+				"Скрафти каменную кирку и печь (8 булыжников кольцом)."
+			]
+			icon: "minecraft:stone_pickaxe"
+			id: "89C2FDBD9C4EC4C8"
 			rewards: [
 				{
-					id: "218F818BF5440F0A"
+					id: "85CFF6D5FED06AB9"
 					type: "xp"
-					xp: 8
-				}
+					xp: 35
+				},
 				{
-					count: 9
-					id: "5351F300435E1993"
-					item: "coinsje:copper_coin"
+					count: 3
+					id: "D9B198B4CBEE05B7"
+					item: "minecraft:bread"
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 8L
-				id: "1FEE62A2A4B819EB"
-				item: "minecraft:coal"
+			tasks: [
+{
+				count: 1L
+				id: "4BB71AB15094889B"
+				item: "minecraft:stone_pickaxe"
 				type: "item"
-			}]
-			title: "Уголь для зимы"
+			},
+{
+				count: 1L
+				id: "0CF8CE6514789FC9"
+				item: "minecraft:furnace"
+				type: "item"
+			}
+			]
+			title: "Каменный век"
 			x: 6.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["2BDE47123AA08B6C"]
+			dependencies: ["89C2FDBD9C4EC4C8"]
 			description: [
-				"В темноте нежить чует путника."
-				"K — дерево навыков Pufferfish, N — дерево Epic Fight (там изучают и ставят навыки)."
-				"Блок, парирование и уклонение важнее простых ударов."
+				"Голодным долго не протянешь. Съешь любую еду (ПКМ, держа её в руке)."
+				"Хлеб, яблоко или мясо — подойдёт всё."
 			]
-			icon: {
-				Count: 1
-				id: "minecraft:iron_sword"
-				tag: {
-					Damage: 0
-				}
-			}
-			id: "7E6A26FCEFF3B099"
+			icon: "minecraft:bread"
+			id: "237015B7B73A565C"
 			rewards: [
 				{
-					id: "149C9B8B2AEBED03"
+					id: "7C945BA7F463C75B"
 					type: "xp"
-					xp: 10
-				}
+					xp: 25
+				},
 				{
-					count: 9
-					id: "617C8D8EB39C51A2"
-					item: "coinsje:copper_coin"
+					count: 2
+					id: "CE3D2AD8DD117643"
+					item: "minecraft:apple"
 					type: "item"
 				}
 			]
-			tasks: [{
-				entity: "minecraft:zombie"
-				id: "3C1D64B05854B6C2"
-				type: "kill"
-				value: 3L
-			}]
-			title: "Ночной дозор"
+			tasks: [
+{
+				advancement: "darkrpg:tutorial/first_food"
+				criterion: ""
+				id: "C0BC4304C626173F"
+				type: "advancement"
+			}
+			]
+			title: "Первая еда"
 			x: 8.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["7E6A26FCEFF3B099"]
+			dependencies: ["89C2FDBD9C4EC4C8"]
 			description: [
-				"Поспи в кровати в деревне или таверне."
-				"Ночлег в таверне стоит 27 меди (или 3 железных, или 1 золотую)."
-				"Ешь досыта: сытый путник крепче стоит на ногах."
+				"Собери 6 угля каменной киркой (или поищи в сундуках и деревне)."
+				"Уголь пригодится для факелов и печи."
 			]
-			icon: "minecraft:red_bed"
-			id: "1D0342C45950E16C"
+			icon: "minecraft:coal"
+			id: "B5CB1E1562451893"
 			rewards: [
 				{
-					id: "2A7CF682339E7718"
+					id: "5BCC15AAF0270C37"
 					type: "xp"
-					xp: 8
-				}
+					xp: 30
+				},
 				{
-					count: 5
-					id: "012C34A3F601ABA9"
+					count: 6
+					id: "AFBDF9D9417E8205"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 6L
+				id: "17A3F1D0D32EA285"
+				item: "minecraft:coal"
+				type: "item"
+			}
+			]
+			title: "Уголь для зимы"
+			x: 10.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["237015B7B73A565C", "B5CB1E1562451893"]
+			description: [
+				"Возьми оружие (каменный или железный меч). Бой в Epic Fight: блок, парирование и уклонение важнее простого спама удара."
+				"Убей 5 любых враждебных мобов (зомби, скелеты, пауки, криперы и т.п.). Мирные животные не считаются."
+				"В первые пять игровых дней враждебные события возле тебя не появятся — обычные ночные мобы остаются."
+			]
+			icon: "minecraft:iron_sword"
+			id: "CDEA84289197AE05"
+			rewards: [
+				{
+					id: "A0DFC4F670072A3A"
+					type: "xp"
+					xp: 40
+				},
+				{
+					count: 4
+					id: "BE358F3D092CE7A6"
 					item: "coinsje:copper_coin"
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "103A94D62E377744"
+			tasks: [
+{
+				advancement: "darkrpg:tutorial/night_watch"
+				criterion: ""
+				id: "43BAE463FF40DA9D"
+				type: "advancement"
+			}
+			]
+			title: "Ночной дозор"
+			x: 12.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["CDEA84289197AE05"]
+			description: [
+				"Поспи в кровати или в спальнике рюкзака Traveler's Backpack."
+				"Спальник не меняет точку возрождения. Если спальник не засчитан — поставь обычную кровать."
+			]
+			icon: "minecraft:red_bed"
+			id: "010BB895A9F2DC6A"
+			rewards: [
+				{
+					id: "3BAE32A2B39DA593"
+					type: "xp"
+					xp: 30
+				},
+				{
+					count: 2
+					id: "9EE2FBFEA0AA289D"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "0C59C9236C2272C8"
 				stat: "minecraft:sleep_in_bed"
 				type: "stat"
 				value: 1
-			}]
+			}
+			]
 			title: "Тёплый ночлег"
-			x: 10.0d
+			x: 14.0d
 			y: 0.0d
-		}
+		},
 		{
-			dependencies: ["1D0342C45950E16C"]
+			dependencies: ["010BB895A9F2DC6A"]
 			description: [
-				"Жители и доски Bountiful торгуют за монеты."
-				"9 меди = 1 железная, 9 железных = 1 золотая."
-				"В лагере за монеты торгуют лекарь, писарь, конюх и кузнец — открой их меню торговли (ПКМ по NPC)."
-				"Соверши первую сделку с жителем — квест зачтётся сам."
+				"Монеты пригодятся для обмена у Банкира в лагере: 9 медных = 1 железная, 9 железных = 1 золотая."
+				"Добудь 9 медных монет — награды за квесты, доски Bountiful или торговля."
+				"Банкир появится после квеста «Казна» в главе «Улучшение лагеря». Доски Bountiful выдают заказы, а не торгуют."
 			]
 			icon: "minecraft:emerald"
-			id: "095315B067AE6A75"
+			id: "BCA6A1BC88CB41EE"
 			rewards: [
 				{
-					id: "2633168EC7E577C2"
+					id: "EA39C93F34FF5553"
 					type: "xp"
-					xp: 6
-				}
+					xp: 35
+				},
 				{
-					count: 5
-					id: "6BFA9E1EAD86BF49"
+					count: 4
+					id: "52BDB26303B03E1D"
 					item: "coinsje:copper_coin"
 					type: "item"
 				}
 			]
-			tasks: [{
-				id: "611AC1F6A5F2FEC9"
-				stat: "minecraft:traded_with_villager"
-				type: "stat"
-				value: 1
-			}]
+			tasks: [
+{
+				count: 9L
+				id: "1906839BF16463AF"
+				item: "coinsje:copper_coin"
+				type: "item"
+			}
+			]
 			title: "Торговля и монеты"
-			x: 8.0d
-			y: 2.0d
-		}
+			x: 16.0d
+			y: 0.0d
+		},
 		{
-			dependencies: ["095315B067AE6A75"]
+			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
-				"Обелиски в деревнях и у лагеря откроют быстрый переход. Переход бесплатный."
-				"Алмазную и незеритовую броню не скрафтить — её куёт кузнец в лагере за монеты и ресурсы."
-				"Для начала добудь и переплавь 4 железных слитка."
+				"Переплавь руду в печи и собери 4 железных слитка."
+				"Обелиски в деревнях и у лагеря — бесплатный быстрый переход между открытыми точками; активируй их по пути."
 			]
 			icon: "minecraft:iron_ingot"
-			id: "604319797BAEA2F0"
+			id: "F68C0FF30DFF7845"
 			rewards: [
 				{
-					id: "10A9DF08077235C3"
+					id: "0D1B3ECD646E3B57"
 					type: "xp"
-					xp: 12
-				}
+					xp: 40
+				},
 				{
-					count: 9
-					id: "442C8B20D03A7A1D"
-					item: "coinsje:copper_coin"
+					count: 1
+					id: "53F941D2F917B1C5"
+					item: "minecraft:bucket"
 					type: "item"
 				}
 			]
-			tasks: [{
+			tasks: [
+{
 				count: 4L
-				id: "58AAA6BF582E6423"
+				id: "AD74145789AB262D"
 				item: "minecraft:iron_ingot"
 				type: "item"
-			}]
+			}
+			]
 			title: "Железо и дорога"
-			x: 6.0d
-			y: 2.0d
+			x: 18.0d
+			y: 0.0d
 		}
 	]
 	title: "Обучение"

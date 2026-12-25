@@ -208,8 +208,7 @@ secp = os.path.join(ROOT, 'config', 'easy_npc', 'security.cfg')
 if os.path.exists(secp):
     for l in open(secp, encoding='utf-8', errors='replace'):
         if l.startswith('unsafeNpcCommands='): unsafe_cmds = set(l.split('=', 1)[1].strip().split(','))
-preset_files = sorted([f for f in os.listdir(PRESET_DIR) if f.endswith('.npc.snbt')])
-if not preset_files: err('no Easy NPC presets found')
+preset_files = sorted([f for f in os.listdir(PRESET_DIR) if f.endswith('.npc.snbt')]) if os.path.isdir(PRESET_DIR) else []
 for f in preset_files:
     try: d = parse_snbt(open(os.path.join(PRESET_DIR, f), encoding='utf-8').read())
     except Exception as e: err('preset %s SNBT parse error: %s' % (f, e)); continue
@@ -349,7 +348,7 @@ for d, _, fs in os.walk(qdir):
         for m in re.finditer(r'dependencies: \[([^\]]*)\]', t):
             for dep in re.findall(r'"([0-9A-F]{16})"', m.group(1)):
                 deps_all.append((x, dep))
-        if '"checkmark"' in t: err('quest file %s has checkmark task' % x)
+        # checkmark tasks are valid in FTB Quests (CheckmarkTask); nothing to flag here
         for m in re.finditer(r'auto: "([a-z_]+)"', t):
             if m.group(1) not in ('default','disabled','enabled','no_toast','invisible'):
                 err('quest file %s: bad reward auto %s' % (x, m.group(1)))

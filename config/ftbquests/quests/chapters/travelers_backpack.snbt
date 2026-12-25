@@ -1,0 +1,146 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "travelers_backpack"
+	group: ""
+	icon: "travelersbackpack:standard"
+	id: "150AB61EB78444A7"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["010BB895A9F2DC6A"]
+			description: [
+				"Создай спальник (3 шерсти), два бака (стекло и железо) и стандартный рюкзак Traveler's Backpack (кожа, нитки, сундук)."
+				"Рюкзак надевается в слот Curios на спине. Внутри — вместительное хранилище, слоты инструментов, сетка крафта и спальник."
+				"Спальник позволяет спать в дороге, но не меняет точку возрождения."
+			]
+			icon: "travelersbackpack:standard"
+			id: "6942CAACCBCBB09B"
+			rewards: [
+				{
+					id: "C5003706F2B1F736"
+					type: "xp"
+					xp: 80
+				},
+				{
+					count: 4
+					id: "168C83BBA409DE4F"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "3682C769402A5DE2"
+				item: "travelersbackpack:standard"
+				type: "item"
+			}
+			]
+			title: "Рюкзак путешественника"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["6942CAACCBCBB09B"]
+			description: [
+				"Поспи в спальнике рюкзака (кнопка в интерфейсе надетого рюкзака) или в обычной кровати."
+				"Это минимум второй ночлег по счёту: первый был в обучении."
+			]
+			icon: "travelersbackpack:black_sleeping_bag"
+			id: "FE94675A2541E085"
+			rewards: [
+				{
+					id: "EE73B6CCFC958C0A"
+					type: "xp"
+					xp: 60
+				},
+				{
+					count: 8
+					id: "79B86BFD4A41C7DF"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "C020A475B3FEB2A6"
+				stat: "minecraft:sleep_in_bed"
+				type: "stat"
+				value: 2
+			}
+			]
+			title: "Спальник в дороге"
+			x: 2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["6942CAACCBCBB09B"]
+			description: [
+				"В рюкзаке есть бак для воды, лавы и зелий."
+				"Создай шланг (Hose) и набери воды в бак через режим всасывания."
+			]
+			icon: "travelersbackpack:hose"
+			id: "01D34FE7D860D70D"
+			rewards: [
+				{
+					id: "F0D0D5E1E3EC6073"
+					type: "xp"
+					xp: 80
+				},
+				{
+					count: 2
+					id: "5D5E01E00B4B373C"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "D3DBDAD8E27DEF00"
+				item: "travelersbackpack:hose"
+				type: "item"
+			}
+			]
+			title: "Фляга и шланг"
+			x: 2.0d
+			y: 2.0d
+		},
+		{
+			dependencies: ["6942CAACCBCBB09B"]
+			description: [
+				"В рюкзак ставятся улучшения: бак, верстак, печь, сбор добычи, магнит и другие."
+				"Создай любое улучшение (например, «Улучшение Верстака») и вставь его в слот улучшений рюкзака."
+			]
+			icon: "travelersbackpack:crafting_upgrade"
+			id: "C6DEF6E813F307C1"
+			rewards: [
+				{
+					id: "CFBD5E3DF085554C"
+					type: "xp"
+					xp: 100
+				},
+				{
+					count: 3
+					id: "AF6D1BD690155025"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "25A8463E0B3FD428"
+				item: "travelersbackpack:crafting_upgrade"
+				type: "item"
+			}
+			]
+			title: "Улучшения рюкзака"
+			x: 2.0d
+			y: 4.0d
+		}
+	]
+	title: "Traveler's Backpack"
+}

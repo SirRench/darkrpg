@@ -4,41 +4,112 @@
       "type": "item",
       "content": "minecraft:arrow",
       "amount": {
-        "min": 8,
-        "max": 48
+        "min": 12,
+        "max": 24
       },
-      "unitWorth": 60
+      "unitWorth": 4,
+      "weightMult": 1.2
     },
-    "fletcher_rew_tipped_arrow_heals": {
+    "fletcher_rew_bow": {
       "type": "item",
-      "rarity": "RARE",
+      "content": "minecraft:bow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 350,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3,
+      "nbt": "{Damage:0}"
+    },
+    "fletcher_rew_crossbow": {
+      "type": "item",
+      "content": "minecraft:crossbow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.3,
+      "nbt": "{Damage:0}"
+    },
+    "fletcher_rew_feather": {
+      "type": "item",
+      "content": "minecraft:feather",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 15,
+      "weightMult": 0.6
+    },
+    "fletcher_rew_flint": {
+      "type": "item",
+      "content": "minecraft:flint",
+      "amount": {
+        "min": 6,
+        "max": 12
+      },
+      "unitWorth": 15,
+      "weightMult": 0.6
+    },
+    "fletcher_rew_spectral_arrow": {
+      "type": "item",
+      "content": "minecraft:spectral_arrow",
+      "amount": {
+        "min": 4,
+        "max": 8
+      },
+      "unitWorth": 35,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4
+    },
+    "fletcher_rew_stick": {
+      "type": "item",
+      "content": "minecraft:stick",
+      "amount": {
+        "min": 8,
+        "max": 16
+      },
+      "unitWorth": 8,
+      "weightMult": 0.5
+    },
+    "fletcher_rew_tipped_harming": {
+      "type": "item",
       "content": "minecraft:tipped_arrow",
       "amount": {
         "min": 3,
-        "max": 10
+        "max": 5
       },
-      "unitWorth": 400,
-      "nbt": "{Potion:\"minecraft:strong_healing\"}"
+      "unitWorth": 500,
+      "rarity": "RARE",
+      "weightMult": 0.35,
+      "nbt": "{Potion:\"minecraft:strong_harming\"}"
     },
-    "fletcher_rew_tipped_arrow_weakness": {
+    "fletcher_rew_tipped_healing": {
       "type": "item",
       "content": "minecraft:tipped_arrow",
       "amount": {
         "min": 2,
-        "max": 8
+        "max": 4
       },
-      "unitWorth": 400.0,
-      "nbt": "{Potion:\"minecraft:weakness\"}"
+      "unitWorth": 80,
+      "rarity": "UNCOMMON",
+      "weightMult": 0.4,
+      "nbt": "{Potion:\"minecraft:healing\"}"
     },
-    "fletcher_rew_spectral_arrow": {
+    "fletcher_rew_tipped_poison": {
       "type": "item",
-      "rarity": "RARE",
-      "content": "minecraft:spectral_arrow",
+      "content": "minecraft:tipped_arrow",
       "amount": {
         "min": 3,
-        "max": 10
+        "max": 5
       },
-      "unitWorth": 400
+      "unitWorth": 500,
+      "rarity": "RARE",
+      "weightMult": 0.35,
+      "nbt": "{Potion:\"minecraft:strong_poison\"}"
     }
   }
 }

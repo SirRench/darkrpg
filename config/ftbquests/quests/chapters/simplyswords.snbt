@@ -1,0 +1,170 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "simplyswords"
+	group: ""
+	icon: "simplyswords:iron_longsword"
+	id: "37C578152F3F3F29"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Simply Swords добавляет десятки уникальных мечей и видов оружия с особыми способностями; многие клинки активируются правой кнопкой мыши. Начни с железного оружия, затем ищи руны и уникальные клинки в сундуках и с врагов. Следи за кулдауном способности оружия. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
+			]
+			icon: "simplyswords:iron_longsword"
+			id: "23C23A0307DB0047"
+			rewards: [
+				{
+					id: "CF560A7F40CDD9D8"
+					type: "xp"
+					xp: 50
+				},
+				{
+					count: 2
+					id: "23D4E931F3D21114"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				id: "AC5C10A9D91B125D"
+				type: "checkmark"
+			}
+			]
+			title: "С чего начать"
+			x: -2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["23C23A0307DB0047"]
+			description: [
+				"Скрафти железный длинный меч и держи его в инвентаре."
+			]
+			icon: "simplyswords:iron_longsword"
+			id: "6EB54AE3F7E4CCBC"
+			rewards: [
+				{
+					id: "C02AEC8065F8967C"
+					type: "xp"
+					xp: 80
+				},
+				{
+					count: 1
+					id: "72D05DCF23017F09"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "657E360C619FF161"
+				item: "simplyswords:iron_longsword"
+				type: "item"
+			}
+			]
+			title: "Сталь и форма"
+			x: 0.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["6EB54AE3F7E4CCBC"]
+			description: [
+				"Скрафти железную катану и держи её в инвентаре."
+			]
+			icon: "simplyswords:iron_katana"
+			id: "215B120202ED3838"
+			rewards: [
+				{
+					id: "CAF30D22198D265B"
+					type: "xp"
+					xp: 100
+				},
+				{
+					count: 1
+					id: "60D038D0BF431278"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "0FA3C69F28CC2FAF"
+				item: "simplyswords:iron_katana"
+				type: "item"
+			}
+			]
+			title: "Катана"
+			x: 2.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["215B120202ED3838"]
+			description: [
+				"Скрафти железную косу и держи её в инвентаре."
+			]
+			icon: "simplyswords:iron_scythe"
+			id: "698DC9E2626EC880"
+			rewards: [
+				{
+					id: "3919AC07DA7975F4"
+					type: "xp"
+					xp: 110
+				},
+				{
+					count: 1
+					id: "F9DE47397183684F"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "13B4EDF0F659CB36"
+				item: "simplyswords:iron_scythe"
+				type: "item"
+			}
+			]
+			title: "Коса"
+			x: 4.0d
+			y: 0.0d
+		},
+		{
+			dependencies: ["23C23A0307DB0047"]
+			description: [
+				"Скрафти железную глефу и держи её в инвентаре."
+			]
+			icon: "simplyswords:iron_glaive"
+			id: "434D8F3EDBE036D5"
+			rewards: [
+				{
+					id: "00A1781359EFA38E"
+					type: "xp"
+					xp: 110
+				},
+				{
+					count: 1
+					id: "5CDC038259DF88C9"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			tasks: [
+{
+				count: 1L
+				id: "C393D34F0A2A0837"
+				item: "simplyswords:iron_glaive"
+				type: "item"
+			}
+			]
+			title: "Глефа"
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+	title: "Simply Swords"
+}
