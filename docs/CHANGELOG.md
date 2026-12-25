@@ -42,6 +42,7 @@
 - Towns & Towers: добавлены 12 модификаторов для типов деревень без обелиска. Ванильные деревни покрывает Waystones. Всё проверено статически.
 
 ### Прочее
+- Alex's Mobs: отключена выдача «Книги о животных» при первом входе в мир (`config/alexsmobs.toml`: `giveBookOnStartup = false`) — теперь книга выдаётся только за вводный квест «С чего начать» главы Alex's Mobs, дубля нет.
 - Трупы (Corpse): пустой труп после сбора вещей исчезает через 5 минут (`defaultconfigs/corpse-server.toml` и `serverconfig` мира: `[corpse.despawn] time = 6000`; непустой труп остаётся, `force_time = -1`).
 - Добавлен ресурспак **DarkRPG_Music**: фоновая музыка (меню, Верхний мир, Нижний мир, Край, творчество, под водой, титры, дракон) и все 16 музыкальных пластинок заменены на тёмное фэнтези (Kevin MacLeod, incompetech.com, CC BY 4.0; список — `resourcepacks/DarkRPG_Music/CREDITS_MUSIC.txt`).
 - Достижение «Первая еда» (`darkrpg:tutorial/first_food`) ограничено списком настоящей еды (ваниль, Farmer's/Nether's Delight, Alex's Mobs, амброзия): Alex's Mobs «Книга зверей» вручную вызывает триггер `consume_item` и больше не засчитывает квест.
