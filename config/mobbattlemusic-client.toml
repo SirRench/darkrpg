@@ -16,7 +16,7 @@ threatReevaluationCooldown = 5
 #Default: true
 onlyCountVisibleMobs = true
 #A list of mobs that should NOT be considered towards music tracks playing.
-ignoredMobs = ["minecraft:creeper"]
+ignoredMobs = ["minecraft:creeper", "cataclysm:ignis", "cataclysm:the_harbinger", "cataclysm:the_leviathan", "cataclysm:scylla", "cataclysm:maledictus", "cataclysm:ancient_remnant", "cataclysm:netherite_monstrosity", "cataclysm:ender_guardian"]
 #Specifies if the ignored mob list should be used a whitelist instead of a blacklist.
 #Default: false
 whiteListMode = false

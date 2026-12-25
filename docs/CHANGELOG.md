@@ -1,5 +1,11 @@
 # Журнал изменений
 
+## 2026-12-25 — фикс музыки, стоек торговцев и боевой музыки боссов
+
+- **Музыка:** ванильные треки больше не возвращаются — `DarkRPG_Music` заменяет сами OGG ванильной музыки и пластинок (51 + 16 файлов в `assets/minecraft/sounds/music/` и `records/`), `sounds.json` и `music/darkrpg/` удалены (в 1.20.1 события `sounds.json` из разных паков складываются). `music/game/end/boss` — Final Battle of the Dark Wizards; все 38 треков Kevin MacLeod (CC BY 4.0) распределены по слотам без повторов внутри событий.
+- **Mob Battle Music:** боссы Cataclysm (`ignis`, `the_harbinger`, `the_leviathan`, `scylla`, `maledictus`, `ancient_remnant`, `netherite_monstrosity`, `ender_guardian`) добавлены в `ignoredMobs` (`config/mobbattlemusic-client.toml`) — звучат их собственные темы; обычные стычки — Five Armies, PvP — Final Battle of the Dark Wizards, напряжение — Oppressive Gloom.
+- **Стойки торговцев:** `services/markers.mcfunction` снова загружается (кириллица в `CustomName` вместо неподдерживаемого `\uXXXX`), `tools/gen_trader_markers.py` обновлён.
+
 ## 2026-12-25 — упрощение систем, 20 глав / 121 квест, Bountiful и торговцы лагеря
 
 ### Удалено

@@ -30,7 +30,7 @@ def rw(rel, text):
 lines = ['# Placeholder armor stands at trader spots until the trader is unlocked; clean up after.']
 for tid, name, flag, x, z in SPOTS:
     tag = 'darkrpg_trader_stand_' + tid
-    name_json = '{"text":"\\u041c\\u0435\\u0441\\u0442\\u043e: ' + name + '","color":"gold"}'
+    name_json = '{"text":"Место: ' + name + '","color":"gold"}'
     lines.append(
         'execute positioned ~%d ~ ~%d if score #%s darkrpg.camp matches 0 unless entity @e[tag=%s,distance=..2] '
         'run summon minecraft:armor_stand ~ ~ ~ {Tags:["darkrpg_trader_stand","%s"],NoGravity:1b,Invulnerable:1b,'
