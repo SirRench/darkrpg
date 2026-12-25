@@ -9,9 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Iron's Spellbooks — большая магическая система: школы огня, льда, молний, крови, святости, эндера и другие. Начни с медной книги заклинаний (Flimsy Journal): скрафти её, добудь чернила и свитки, изучи первые чары. Магия дополняет бой, но требует маны и свитков. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["Iron's Spellbooks — большая магическая система: школы огня, льда, молний, крови, святости, эндера и другие. Начни с медной книги заклинаний (Flimsy Journal): скрафти её, добудь чернила и свитки, изучи первые чары. Магия дополняет бой, но требует маны и свитков. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "irons_spellbooks:copper_spell_book"
 			id: "09BCDF936E1DB331"
 			rewards: [
@@ -19,24 +17,22 @@
 					id: "19F53268FD278255"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 2
-					id: "F0AA3B211B79939C"
+					id: "71A2F4F6DA3C541D"
 					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				id: "F468EC9E07C945E3"
+			tasks: [{
+				id: "2EA1603272BCE308"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["09BCDF936E1DB331"]
 			description: [
@@ -47,29 +43,26 @@
 			id: "109603ABC70E3C0E"
 			rewards: [
 				{
-					id: "AB18252550BFE81F"
+					id: "5EDCBBAB86272736"
 					type: "xp"
 					xp: 80
-				},
+				}
 				{
 					count: 2
-					id: "A623FE1393CE74DE"
+					id: "571BC96C8E489A58"
 					item: "irons_spellbooks:common_ink"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "20E2421F6D22FF24"
 				item: "irons_spellbooks:copper_spell_book"
 				type: "item"
-			}
-			]
+			}]
 			title: "Первая книга заклинаний"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["09BCDF936E1DB331"]
 			description: [
@@ -83,45 +76,42 @@
 					id: "25AAA4F18C161A40"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
-					count: 1
 					id: "13263CF31F5FBF79"
 					item: "irons_spellbooks:uncommon_ink"
 					type: "item"
 				}
 			]
 			tasks: [
-{
-				count: 2L
-				id: "5F670C8DEB33FB59"
-				item: "irons_spellbooks:common_ink"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "3BF1581E9A5803B8"
-				item: "irons_spellbooks:arcane_essence"
-				type: "item"
-			}
+				{
+					count: 2L
+					id: "5F670C8DEB33FB59"
+					item: "irons_spellbooks:common_ink"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3BF1581E9A5803B8"
+					item: "irons_spellbooks:arcane_essence"
+					type: "item"
+				}
 			]
 			title: "Чернила и свитки"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["109603ABC70E3C0E"]
-			description: [
-				"Добудь свиток заклинания (выпадает в сундуках и с мобов, продаётся у магов, создаётся в кузнице свитков) и держи его в инвентаре."
-			]
+			description: ["Добудь свиток заклинания (выпадает в сундуках и с мобов, продаётся у магов, создаётся в кузнице свитков) и держи его в инвентаре."]
 			icon: "irons_spellbooks:scroll"
 			id: "2AA120038D7A5538"
 			rewards: [
 				{
-					id: "CB2B0F38B04C3388"
+					id: "559F8E7EACF4CA68"
 					type: "xp"
 					xp: 110
-				},
+				}
 				{
 					count: 2
 					id: "49B8B9FF3E50ECDB"
@@ -129,18 +119,15 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "914089D51912919A"
+			tasks: [{
+				id: "35DB1DFCFEB98016"
 				item: "irons_spellbooks:scroll"
 				type: "item"
-			}
-			]
+			}]
 			title: "Первые чары"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["2AA120038D7A5538"]
 			description: [
@@ -151,25 +138,21 @@
 			id: "0BA082115EF1D0FC"
 			rewards: [
 				{
-					id: "948228026F9BDFD7"
+					id: "401B716E5BD2FF68"
 					type: "xp"
 					xp: 140
-				},
+				}
 				{
-					count: 1
 					id: "404193DAA79E25B9"
 					item: "irons_spellbooks:rare_ink"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "D0CB503F78046CAB"
+			tasks: [{
+				id: "5AC0A0F2B33B01C3"
 				item: "irons_spellbooks:arcane_ingot"
 				type: "item"
-			}
-			]
+			}]
 			title: "Мастер школы"
 			x: 6.0d
 			y: 0.0d

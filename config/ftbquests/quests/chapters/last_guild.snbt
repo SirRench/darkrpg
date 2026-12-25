@@ -4,7 +4,7 @@
 	filename: "last_guild"
 	group: ""
 	icon: "minecraft:campfire"
-	id: "AA88FBE9CB175536"
+	id: "2AFC3C8494D410FC"
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -18,16 +18,16 @@
 			id: "6A4B8DF7C4A189D8"
 			rewards: [
 				{
-					id: "AA0B73A50A5DAB16"
+					id: "75BA6747EE08C442"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 8
-					id: "84A6802BAD82DC5C"
+					id: "1C30E48DD757B023"
 					item: "minecraft:torch"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 1"
@@ -38,18 +38,15 @@
 					type: "command"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "0C9A61AF851A5EF6"
 				item: "minecraft:campfire"
 				type: "item"
-			}
-			]
+			}]
 			title: "Пепел у очага"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["6A4B8DF7C4A189D8"]
 			description: [
@@ -57,13 +54,13 @@
 				"Собери и держи в инвентаре: 4 хлеба и 8 угля. Предметы не списываются."
 			]
 			icon: "minecraft:bread"
-			id: "F64BC4E767391960"
+			id: "6666C5526B8273CA"
 			rewards: [
 				{
 					id: "3C257EFCE809283C"
 					type: "xp"
 					xp: 70
-				},
+				}
 				{
 					count: 4
 					id: "2B286FB1E71D1849"
@@ -72,37 +69,42 @@
 				}
 			]
 			tasks: [
-{
-				count: 4L
-				id: "E140161EA5E82530"
-				item: "minecraft:bread"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "C5B6EFB45E70E1B5"
-				item: "minecraft:coal"
-				type: "item"
-			}
+				{
+					count: 4L
+					id: "6457F42C14B03C90"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0ADAA55AC7FD0FF3"
+					item: "minecraft:coal"
+					type: "item"
+				}
 			]
 			title: "Припасы гильдии"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["F64BC4E767391960"]
 			description: [
 				"Деревням не хватает защитников."
 				"Убей 5 зомби и 3 скелетов. Считаются убийства после открытия квеста."
 			]
-			icon: "minecraft:iron_sword"
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "056A4352AC37988C"
 			rewards: [
 				{
 					id: "663F17E2BC7C8F7F"
 					type: "xp"
 					xp: 90
-				},
+				}
 				{
 					count: 2
 					id: "07A80309C68EF395"
@@ -111,62 +113,70 @@
 				}
 			]
 			tasks: [
-{
-				entity: "minecraft:zombie"
-				id: "056C2C9BCB9052FA"
-				type: "kill"
-				value: 5L
-			},
-{
-				entity: "minecraft:skeleton"
-				id: "23E0BCD895B357AF"
-				type: "kill"
-				value: 3L
-			}
+				{
+					entity: "minecraft:zombie"
+					id: "056C2C9BCB9052FA"
+					type: "kill"
+					value: 5L
+				}
+				{
+					entity: "minecraft:skeleton"
+					id: "23E0BCD895B357AF"
+					type: "kill"
+					value: 3L
+				}
 			]
 			title: "Защита деревень"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["056A4352AC37988C"]
 			description: [
 				"Для дальних земель нужно надёжное оружие."
 				"Скрафти алмазный меч и держи его в инвентаре. Алмазную броню нельзя скрафтить — её заказывают у Кузнеца Грома в лагере за монеты и алмазы."
 			]
-			icon: "minecraft:diamond_sword"
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "52AD1ACE17B8A7F5"
 			rewards: [
 				{
-					id: "F8C6D42BE149FA05"
+					id: "075A1F4DF22D0C8A"
 					type: "xp"
 					xp: 110
-				},
+				}
 				{
-					count: 1
 					id: "701401E89CAA6D50"
 					item: "minecraft:diamond"
 					type: "item"
-				},
+				}
 				{
 					count: 4
-					id: "AA214E46BCCE34FD"
+					id: "7D51474F1E31F8D8"
 					item: "minecraft:cooked_beef"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "FF41391420DD5CCE"
-				item: "minecraft:diamond_sword"
+			tasks: [{
+				id: "104D128B02E5E5FD"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
-			}
-			]
+			}]
 			title: "Снаряжение для похода"
 			x: 6.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["056A4352AC37988C"]
 			description: [
@@ -174,19 +184,19 @@
 				"Собери и держи в инвентаре компас и карту — они помогут не сбиться с пути."
 			]
 			icon: "minecraft:map"
-			id: "CE6ADD3B76827CC7"
+			id: "174F1DB91630EB46"
 			rewards: [
 				{
-					id: "ED4C88D66AA7E306"
+					id: "3B8B6F39195B78F9"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 3
 					id: "6A474D1507F7EF96"
 					item: "coinsje:copper_coin"
 					type: "item"
-				},
+				}
 				{
 					count: 4
 					id: "58E58E4C19BC43F2"
@@ -195,62 +205,57 @@
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "F6960EF9F236B42B"
-				item: "minecraft:compass"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "F98F06B91EA9CF19"
-				item: "minecraft:map"
-				type: "item"
-			}
+				{
+					id: "3898A1D847462E36"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					id: "0BE1E70B6199C762"
+					item: "minecraft:map"
+					type: "item"
+				}
 			]
 			title: "Карта трёх корон"
 			x: 6.0d
 			y: 2.0d
-		},
+		}
 		{
-			dependencies: ["52AD1ACE17B8A7F5", "CE6ADD3B76827CC7"]
+			dependencies: ["52AD1ACE17B8A7F5"]
 			description: [
 				"Гильдия снова заявляет о себе."
 				"Подними знамя: скрафти белое знамя и держи его в инвентаре. Впереди три короны — Север, Вольные города и Древний предел."
 				"Короны ждут в своих землях: ищи обелиски и держи путь по карте."
 			]
 			icon: "minecraft:white_banner"
-			id: "9E0350DE9FC7C0E9"
+			id: "5FCCA0428466E56B"
 			rewards: [
 				{
-					id: "DD5A70EC41B9DAF5"
+					id: "286FC26480AD4B0F"
 					type: "xp"
 					xp: 120
-				},
+				}
 				{
 					count: 2
 					id: "3A09313951BEEC9E"
 					item: "minecraft:iron_ingot"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 2"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "A42836A2B76B2BE4"
+					id: "7D77FE8E18151FFC"
 					silent: true
 					type: "command"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "A547E4ADF624B057"
+			tasks: [{
+				id: "32B2523F4742D975"
 				item: "minecraft:white_banner"
 				type: "item"
-			}
-			]
+			}]
 			title: "На пороге трёх корон"
 			x: 8.0d
 			y: 0.0d

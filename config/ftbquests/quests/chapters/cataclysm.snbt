@@ -9,17 +9,15 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"L_Ender's Cataclysm добавляет опасные структуры и мощных боссов: Незеритовый колосс, Игнис, Левиафан, Древний остаток и других. Начни с железа или алмазов, зелий и еды; структуры ищи в пустынях, океанах, Нижнем мире и подземельях. У боссов есть фазы и предсказуемые атаки — уклоняйся, блокируй и бей в окна. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["L_Ender's Cataclysm добавляет опасные структуры и мощных боссов: Незеритовый колосс, Игнис, Левиафан, Древний остаток и других. Начни с железа или алмазов, зелий и еды; структуры ищи в пустынях, океанах, Нижнем мире и подземельях. У боссов есть фазы и предсказуемые атаки — уклоняйся, блокируй и бей в окна. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "cataclysm:enderite_ingot"
 			id: "46612EEE4E66194B"
 			rewards: [
 				{
-					id: "817D741B01B42EB1"
+					id: "37E7F576B3C42CE0"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 4
 					id: "62EB01B12C54D23C"
@@ -27,16 +25,14 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "0E21D3847CDD22F7"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["46612EEE4E66194B"]
 			description: [
@@ -50,7 +46,7 @@
 					id: "52F64EB4189675C5"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
 					id: "259BE36FA7459AAB"
@@ -58,18 +54,16 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				count: 2L
-				id: "F9AF8D0626A94CB6"
+				id: "6AA7ED9136D95D7D"
 				item: "cataclysm:ancient_metal_ingot"
 				type: "item"
-			}
-			]
+			}]
 			title: "Следы катастрофы"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["0C6945479BB9E70A"]
 			description: [
@@ -80,29 +74,26 @@
 			id: "1E4C58062806979D"
 			rewards: [
 				{
-					id: "A772D3DD103D9653"
+					id: "373BEB3A360CC0A7"
 					type: "xp"
 					xp: 140
-				},
+				}
 				{
 					count: 4
-					id: "8D54338EEBF2F798"
+					id: "29CBF849762040A1"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "76BDEFFA94908047"
 				item: "cataclysm:witherite_ingot"
 				type: "item"
-			}
-			]
+			}]
 			title: "Витерит"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			description: [
 				"Эндерит — металл глубин Края и Cataclysm."
@@ -110,37 +101,30 @@
 			]
 			icon: "cataclysm:enderite_ingot"
 			id: "0FD5E6AD1AD16501"
-			rewards: [
-				{
-					id: "22BD11817BF9ED06"
-					type: "xp"
-					xp: 200
-				}
-			]
-			tasks: [
-{
-				count: 1L
-				id: "89DA0A9377FEE71E"
+			rewards: [{
+				id: "22BD11817BF9ED06"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "788B86CF6A2B5D9E"
 				item: "cataclysm:enderite_ingot"
 				type: "item"
-			}
-			]
+			}]
 			title: "Эндерит"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
-			description: [
-				"Добудь одну из реликвий боссов Cataclysm (например, Адскую кузню — Infernal Forge) и держи её в инвентаре."
-			]
+			description: ["Добудь одну из реликвий боссов Cataclysm (например, Адскую кузню — Infernal Forge) и держи её в инвентаре."]
 			icon: "cataclysm:infernal_forge"
 			id: "01AC0F22A25692A2"
 			rewards: [
 				{
-					id: "9E88228729407906"
+					id: "7C04D0D080DD3C2B"
 					type: "xp"
 					xp: 220
-				},
+				}
 				{
 					count: 4
 					id: "2DED94F12DAE5014"
@@ -148,14 +132,11 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "DDAD059E095A10F1"
+			tasks: [{
+				id: "4E1CA15076880F2F"
 				item: "cataclysm:infernal_forge"
 				type: "item"
-			}
-			]
+			}]
 			title: "Оружие боссов"
 			x: 6.0d
 			y: 0.0d

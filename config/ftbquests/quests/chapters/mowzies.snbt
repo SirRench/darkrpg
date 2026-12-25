@@ -9,9 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Mowzie's Mobs — коллекция ярких боссов и существ: Умвути, Морозная пасть, Феррус, Нага, Тонгби-скульптор и другие. Начни с изучения биомов и телеграфов атак; к боссам выходи с хорошей бронёй, едой и зельями. С боссов падают уникальные трофеи. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["Mowzie's Mobs — коллекция ярких боссов и существ: Умвути, Морозная пасть, Феррус, Нага, Тонгби-скульптор и другие. Начни с изучения биомов и телеграфов атак; к боссам выходи с хорошей бронёй, едой и зельями. С боссов падают уникальные трофеи. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "mowziesmobs:wrought_axe"
 			id: "6246CF3203920C43"
 			rewards: [
@@ -19,7 +17,7 @@
 					id: "73BB65DC85C36270"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 4
 					id: "5BDBDBDB1187F106"
@@ -27,29 +25,25 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				id: "F55B5A33C0C714EE"
+			tasks: [{
+				id: "648BF5BC9E0F5B94"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["6246CF3203920C43"]
-			description: [
-				"Добудь семя фолиаата и держи его в инвентаре."
-			]
+			description: ["Добудь семя фолиаата и держи его в инвентаре."]
 			icon: "mowziesmobs:foliaath_seed"
 			id: "1F30EA2E5958C2EF"
 			rewards: [
 				{
-					id: "E5A0815417C44916"
+					id: "2372291494E57821"
 					type: "xp"
 					xp: 90
-				},
+				}
 				{
 					count: 4
 					id: "779802467BD63787"
@@ -57,23 +51,18 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "81F131EE177F19C8"
+			tasks: [{
+				id: "5FCA44EC1EFE433C"
 				item: "mowziesmobs:foliaath_seed"
 				type: "item"
-			}
-			]
+			}]
 			title: "Семя фолиаата"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["1F30EA2E5958C2EF"]
-			description: [
-				"Собери 4 дротика для духового ружья и держи их в инвентаре."
-			]
+			description: ["Собери 4 дротика для духового ружья и держи их в инвентаре."]
 			icon: "mowziesmobs:dart"
 			id: "1B002894ADDAB19D"
 			rewards: [
@@ -81,39 +70,35 @@
 					id: "1BE58AC1A7FCAB6A"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 8
-					id: "87CC3F16DF561B79"
+					id: "76076CF050E30A8E"
 					item: "minecraft:arrow"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				count: 4L
-				id: "8455D7B9F15A73F2"
+				id: "22A8A52121E9ECD1"
 				item: "mowziesmobs:dart"
 				type: "item"
-			}
-			]
+			}]
 			title: "Яд и дротики"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["1B002894ADDAB19D"]
-			description: [
-				"Осиль Железного Ветряка и добудь его топор. Держи топор в инвентаре."
-			]
+			description: ["Осиль Железного Ветряка и добудь его топор. Держи топор в инвентаре."]
 			icon: "mowziesmobs:wrought_axe"
 			id: "4A16E3238E2A21B4"
 			rewards: [
 				{
-					id: "F8D9A1749AFD302A"
+					id: "0FE778FB7F448C8C"
 					type: "xp"
 					xp: 180
-				},
+				}
 				{
 					count: 2
 					id: "448DB211A22EA66F"
@@ -121,23 +106,18 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "87AAA4677E6C0428"
+			tasks: [{
+				id: "208B6F0E79147422"
 				item: "mowziesmobs:wrought_axe"
 				type: "item"
-			}
-			]
+			}]
 			title: "Топор тысячи металлов"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["4A16E3238E2A21B4"]
-			description: [
-				"Победи Умвути и добудь его Лик Солнца. Держи трофей в инвентаре."
-			]
+			description: ["Победи Умвути и добудь его Лик Солнца. Держи трофей в инвентаре."]
 			icon: "mowziesmobs:sol_visage"
 			id: "5C16FCE5F7B3375E"
 			rewards: [
@@ -145,7 +125,7 @@
 					id: "54228A746CF05C8D"
 					type: "xp"
 					xp: 230
-				},
+				}
 				{
 					count: 4
 					id: "05F0853A311DB3DF"
@@ -153,14 +133,11 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "EB6D87FE0EEA0D96"
+			tasks: [{
+				id: "1CA1608FA6DD8FFA"
 				item: "mowziesmobs:sol_visage"
 				type: "item"
-			}
-			]
+			}]
 			title: "Лик Солнца"
 			x: 6.0d
 			y: 0.0d

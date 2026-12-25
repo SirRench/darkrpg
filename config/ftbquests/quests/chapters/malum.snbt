@@ -9,36 +9,30 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Malum — тёмная магия душ, духов и тотемов. Начни с тайного угля и духов стихий: собирай души, строй алтари и тотемы. Души — главный ресурс, не трать их бездумно; рецепты и цепочки крафта смотри в JEI. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["Malum — тёмная магия душ, духов и тотемов. Начни с тайного угля и духов стихий: собирай души, строй алтари и тотемы. Души — главный ресурс, не трать их бездумно; рецепты и цепочки крафта смотри в JEI. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "malum:arcane_charcoal"
-			id: "E0846336382033C3"
+			id: "38F52032BD624236"
 			rewards: [
 				{
-					id: "8DDA1C32B9D1B92A"
+					id: "766FE7FDDC983324"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
-					count: 1
-					id: "CB22019B06AC125D"
+					id: "79D5D103CEACD907"
 					item: "malum:arcane_charcoal"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "217F90A6F1C31E78"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["E0846336382033C3"]
 			description: [
 				"Тайный уголь — основа тёмной магии Malum."
 				"Собери 2 куска тайного угля и держи их в инвентаре."
@@ -47,10 +41,10 @@
 			id: "5AC6E5DBFD48ED08"
 			rewards: [
 				{
-					id: "8A051638619B8DB0"
+					id: "3CE801FA8789C3D6"
 					type: "xp"
 					xp: 80
-				},
+				}
 				{
 					count: 8
 					id: "14257C74C278B1A7"
@@ -58,23 +52,18 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				count: 2L
-				id: "BDD977950FC7DD9F"
+				id: "05C48B21A75C838F"
 				item: "malum:arcane_charcoal"
 				type: "item"
-			}
-			]
+			}]
 			title: "Тайный уголь"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["E0846336382033C3"]
-			description: [
-				"Собери духов воздуха и воды для алтаря и держи их в инвентаре."
-			]
+			description: ["Собери духов воздуха и воды для алтаря и держи их в инвентаре."]
 			icon: "malum:aerial_spirit"
 			id: "14A97CC5B4E408D1"
 			rewards: [
@@ -82,7 +71,7 @@
 					id: "3C617B5920D374F6"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
 					id: "6DA8BB17DF957A59"
@@ -91,28 +80,24 @@
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "00460DDAB6A788D9"
-				item: "malum:aerial_spirit"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "79E0B08FC3A63851"
-				item: "malum:aqueous_spirit"
-				type: "item"
-			}
+				{
+					id: "00460DDAB6A788D9"
+					item: "malum:aerial_spirit"
+					type: "item"
+				}
+				{
+					id: "79E0B08FC3A63851"
+					item: "malum:aqueous_spirit"
+					type: "item"
+				}
 			]
 			title: "Духи стихий"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["14A97CC5B4E408D1"]
-			description: [
-				"Создай 2 порции алхимической извести (Alchemical Calx) и держи их в инвентаре."
-			]
+			description: ["Создай 2 порции алхимической извести (Alchemical Calx) и держи их в инвентаре."]
 			icon: "malum:alchemical_calx"
 			id: "1BDCC63EA51C635A"
 			rewards: [
@@ -120,39 +105,41 @@
 					id: "36D3E5D3216FF0BF"
 					type: "xp"
 					xp: 120
-				},
+				}
 				{
 					count: 3
-					id: "BED3D7BCFB8CD90C"
+					id: "4129A414C7B6F45D"
 					item: "minecraft:experience_bottle"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				count: 2L
 				id: "71CEC60AE76FA2A3"
 				item: "malum:alchemical_calx"
 				type: "item"
-			}
-			]
+			}]
 			title: "Алхимическая известь"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["1BDCC63EA51C635A"]
-			description: [
-				"Добудь алхимический импульс — ключ к продвинутым ритуалам. Держи его в инвентаре."
-			]
-			icon: "malum:alchemical_impetus"
+			description: ["Добудь алхимический импульс — ключ к продвинутым ритуалам. Держи его в инвентаре."]
+			icon: {
+				Count: 1
+				id: "malum:alchemical_impetus"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3FD3F903C3096642"
 			rewards: [
 				{
-					id: "DA5937B4E7407144"
+					id: "2E3D93B901525AA6"
 					type: "xp"
 					xp: 140
-				},
+				}
 				{
 					count: 4
 					id: "72D4FB2DD787AC69"
@@ -160,14 +147,17 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "EF240EA39F594FBA"
-				item: "malum:alchemical_impetus"
+			tasks: [{
+				id: "25404C59633D8680"
+				item: {
+					Count: 1
+					id: "malum:alchemical_impetus"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
-			}
-			]
+			}]
 			title: "Алхимический импульс"
 			x: 6.0d
 			y: 0.0d

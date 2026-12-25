@@ -4,115 +4,109 @@
 	filename: "camp"
 	group: ""
 	icon: "minecraft:lantern"
-	id: "F369DFD19FED809D"
+	id: "5650ECB0E39E8C8E"
 	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): сундук 1, факел 4, дубовые доски 8."
 				"После сдачи в лагере появится Скупщик Варфоломей. Он покупает предметы из основной руки: зажми Shift рядом с ним."
 				"Он не берёт дёрн и мусор; дешёвые вещи — только стаком (64 палки = 1 медь)."
 			]
 			icon: "minecraft:chest"
-			id: "F5E6159E32A5C6D8"
+			id: "1D4F8BA825E2773E"
 			rewards: [
 				{
-					id: "FF2D8BC5C5E86D07"
+					id: "13A2CFB36DE80263"
 					type: "xp"
 					xp: 60
-				},
+				}
 				{
-					count: 1
 					id: "6E6C9A640A7CF4FE"
 					item: "minecraft:chest"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #buyer darkrpg.camp 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "B2B53045E77F23CB"
+					id: "2F219976F480D49F"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "C0892D1168B591DE"
-				item: "minecraft:chest"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "4FB8CD6650EC1323"
-				item: "minecraft:torch"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "388DED6E242ABDD5"
-				item: "minecraft:oak_planks"
-				type: "item"
-			}
+				{
+					id: "6BAAA2F65AF352EE"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4FB8CD6650EC1323"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "388DED6E242ABDD5"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
 			]
 			title: "Скупочный уголок"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): сундук 1, медных монет 9."
 				"После сдачи в лагере появится Банкир. Он меняет монеты: 9 медных ↔ 1 железная, 9 железных ↔ 1 золотая."
 			]
 			icon: "coinsje:iron_coin"
-			id: "BBF7C74C4B99F955"
+			id: "0AA2BF9D2F231653"
 			rewards: [
 				{
-					id: "9FD00C07E9AE6FE0"
+					id: "4CBB89C180641F01"
 					type: "xp"
 					xp: 70
-				},
+				}
 				{
 					count: 2
-					id: "EF3B8CAA3C8C540D"
+					id: "3AE576834488C72D"
 					item: "minecraft:iron_ingot"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #banker darkrpg.camp 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "81F65C7F025FD51A"
+					id: "3F642F92D21440D2"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "CFB140DA456EBD52"
-				item: "minecraft:chest"
-				type: "item"
-			},
-{
-				count: 9L
-				id: "20452D9E7BA06F00"
-				item: "coinsje:copper_coin"
-				type: "item"
-			}
+				{
+					id: "639D3C02989D1591"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "20452D9E7BA06F00"
+					item: "coinsje:copper_coin"
+					type: "item"
+				}
 			]
 			title: "Казна"
 			x: 3.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): блок сена 4, яблоки 4, поводок 2."
 				"После сдачи в лагере появится Конюх Добрыня. Он продаёт лошадь, седло и железную конскую броню за 3 железные монеты, яблоки 4 шт. — за 1 медную."
@@ -121,136 +115,134 @@
 			id: "791CC3B0E30173CB"
 			rewards: [
 				{
-					id: "E3BC4B6716C47929"
+					id: "79F0E46CE6AE7824"
 					type: "xp"
 					xp: 70
-				},
+				}
 				{
 					count: 8
-					id: "C9DC4657DC322E4B"
+					id: "319ACEF099AEE111"
 					item: "minecraft:apple"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #stable darkrpg.camp 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "940DFC8463F9F6E4"
+					id: "26DBFC5A84B78E93"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 4L
-				id: "E99EFA86B65EC375"
-				item: "minecraft:hay_block"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "CFDC28802B88CBF9"
-				item: "minecraft:apple"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "0F147E4F528194E2"
-				item: "minecraft:lead"
-				type: "item"
-			}
+				{
+					count: 4L
+					id: "301EBB2A4CDDCF00"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4E92EF60A58D5628"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0F147E4F528194E2"
+					item: "minecraft:lead"
+					type: "item"
+				}
 			]
 			title: "Конюшня"
 			x: 6.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): белая кровать 2, ведро молока 2, стеклянная бутылочка 4, блестящая долька арбуза 2, факел 4."
 				"После сдачи в лагере появится Лекарь Мила. Она продаёт зелья лечения (9 меди) и регенерации (27 меди), молоко (27 меди), золотое яблоко (1 золотая), а также ночное зрение (18 меди) и огнестойкость (27 меди)."
 			]
 			icon: "minecraft:glistering_melon_slice"
-			id: "ADA3343DD855F8E5"
+			id: "67CC828DF4AB00B2"
 			rewards: [
 				{
 					id: "11306D6F4FF7AB6E"
 					type: "xp"
 					xp: 80
-				},
+				}
 				{
 					count: 4
-					id: "DC24F8CCDEE90876"
+					id: "07BFA47EBD00EB4B"
 					item: "minecraft:glistering_melon_slice"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #healer darkrpg.camp 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "D59C35E91009A462"
+					id: "2A34FB25795C2442"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 2L
-				id: "6A5F84C1705CB2EA"
-				item: "minecraft:white_bed"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "1B4D078493FFCD8D"
-				item: "minecraft:milk_bucket"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "C5CFA8349E6BBD6C"
-				item: "minecraft:glass_bottle"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "FD8CDE1722FBF2E2"
-				item: "minecraft:glistering_melon_slice"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "1305DFF3CF4D2B03"
-				item: "minecraft:torch"
-				type: "item"
-			}
+				{
+					count: 2L
+					id: "6A5F84C1705CB2EA"
+					item: "minecraft:white_bed"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1B4D078493FFCD8D"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "56C9F5192C3515A7"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1DD46E047EAF5418"
+					item: "minecraft:glistering_melon_slice"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1305DFF3CF4D2B03"
+					item: "minecraft:torch"
+					type: "item"
+				}
 			]
 			title: "Лазарет"
 			x: 9.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): стол кузнеца 1, точильный камень 1, железный блок 1, уголь 8."
 				"После сдачи в лагере появится Кузнец Гром. Он куёт железную, алмазную и незеритовую броню на заказ за монеты и материалы (цены прежние)."
 			]
 			icon: "minecraft:smithing_table"
-			id: "AD1A792CA1F677E2"
+			id: "004BDFBC88C97EF1"
 			rewards: [
 				{
-					id: "D639B9A5AB41E494"
+					id: "591F45179DBE1F7D"
 					type: "xp"
 					xp: 90
-				},
+				}
 				{
 					count: 4
 					id: "3EF4340387BFC89F"
 					item: "minecraft:iron_ingot"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #smith darkrpg.camp 1"
@@ -262,37 +254,33 @@
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "8406D770C4191D72"
-				item: "minecraft:smithing_table"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "0B2E6D347B552E9F"
-				item: "minecraft:grindstone"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "CE6B6F9ADC801389"
-				item: "minecraft:iron_block"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "4D8053CBF40A0DC8"
-				item: "minecraft:coal"
-				type: "item"
-			}
+				{
+					id: "1251724FE09AE7E0"
+					item: "minecraft:smithing_table"
+					type: "item"
+				}
+				{
+					id: "0B2E6D347B552E9F"
+					item: "minecraft:grindstone"
+					type: "item"
+				}
+				{
+					id: "5FD4F426FDFD2C21"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4D8053CBF40A0DC8"
+					item: "minecraft:coal"
+					type: "item"
+				}
 			]
 			title: "Кузница"
 			x: 12.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): стол зачарования 1, книжных полок 15, книги 8, перо 4, чернильный мешок 8, лазурит 16."
 				"После сдачи в лагере появится Писарь Ян. Он продаёт книги чар: 2 железа (Защита/Острота/Прочность/Эффективность/Сила/Невесомость II), 4 железа (III ступень, Огненный аспект I, Добыча II), 1 золото (IV ступень, Фортуна III, Добыча III, Шелковое касание I, Огненный аспект II, Шипы III), 2 золота (Скорость души II, Быстрая крадучесть II). Починка I — 3 золотые монеты."
@@ -304,13 +292,13 @@
 					id: "6EE748A5F0822E71"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
-					id: "D49D558123FE5940"
+					id: "71A8A00A2F966361"
 					item: "minecraft:book"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #scribe darkrpg.camp 1"
@@ -322,139 +310,133 @@
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "270EA81E368D4760"
-				item: "minecraft:enchanting_table"
-				type: "item"
-			},
-{
-				count: 15L
-				id: "F1D5969F7AC8F748"
-				item: "minecraft:bookshelf"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "ED9A801BD5EA5E76"
-				item: "minecraft:book"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "105360E8CB042E23"
-				item: "minecraft:feather"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "441478D46281D983"
-				item: "minecraft:ink_sac"
-				type: "item"
-			},
-{
-				count: 16L
-				id: "2F6DCB2AE09B5846"
-				item: "minecraft:lapis_lazuli"
-				type: "item"
-			}
+				{
+					id: "270EA81E368D4760"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "7347DF14E0CBDE8C"
+					item: "minecraft:bookshelf"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "268A652BFD4693D2"
+					item: "minecraft:book"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "105360E8CB042E23"
+					item: "minecraft:feather"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "441478D46281D983"
+					item: "minecraft:ink_sac"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2F6DCB2AE09B5846"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
 			]
 			title: "Библиотека"
 			x: 0.0d
 			y: 3.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): варочная стойка 1, котёл 1, стеклянная бутылочка 8, незерский нарост 4, светопыль 4, огненный порошок 2."
 				"После сдачи в лагере появится Зельевар. Он продаёт чернила Iron's (общие 3 меди, необычные 9 меди, редкие 27 меди), эссенцию (18 меди), кровь (18 меди), пустые руны (6 меди) и руны стихий — от 3 меди до 1 золотой."
 			]
 			icon: "minecraft:brewing_stand"
-			id: "B34A6AED11BDB783"
+			id: "54380751ED6556AA"
 			rewards: [
 				{
-					id: "E703EFAA67BDE89C"
+					id: "71CDB18135A40529"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 2
 					id: "63AEB14C4FDD0D5D"
 					item: "irons_spellbooks:common_ink"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #alchemist darkrpg.camp 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "8801AD02326FD6A7"
+					id: "67E30FAE30AA5BF4"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "3BBCCE4221C00E49"
-				item: "minecraft:brewing_stand"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "2B0AFF8C2D83C389"
-				item: "minecraft:cauldron"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "EE11C9D8C182EBBC"
-				item: "minecraft:glass_bottle"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "4373C4D43B1A10E2"
-				item: "minecraft:nether_wart"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "AAFB5691DFF1C992"
-				item: "minecraft:glowstone_dust"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "2D4AE691F8AA71E4"
-				item: "minecraft:blaze_powder"
-				type: "item"
-			}
+				{
+					id: "3BBCCE4221C00E49"
+					item: "minecraft:brewing_stand"
+					type: "item"
+				}
+				{
+					id: "2B0AFF8C2D83C389"
+					item: "minecraft:cauldron"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6A530916A3F0FBDE"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4373C4D43B1A10E2"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "65B33388C97F2015"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2D4AE691F8AA71E4"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
 			]
 			title: "Алхимическая мастерская"
 			x: 3.0d
 			y: 3.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): котелок 1, сковорода 1, разделочная доска 1, семена капусты 2, семена томатов 2, лук 2, томат 2, капуста 2, уголь 8."
 				"После сдачи в лагере появится Повар. Он продаёт семена и овощи Farmer's Delight (2–3 меди), готовые блюда (6–18 меди), блюда Nether's Delight (9–18 меди, 1 железо) и календарь (18 меди) с датчиком сезонов (2 железа)."
 			]
 			icon: "farmersdelight:cooking_pot"
-			id: "E2A4903FE4123B8C"
+			id: "2BF9115E8F9136A1"
 			rewards: [
 				{
-					id: "FE611C29F8EF21A6"
+					id: "7AD893F1C2C7331F"
 					type: "xp"
 					xp: 90
-				},
+				}
 				{
-					count: 1
 					id: "0C04D60F4CBC4C77"
 					item: "farmersdelight:beef_stew"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #cook darkrpg.camp 1"
@@ -466,85 +448,93 @@
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "4DC640AD0BDF2D62"
-				item: "farmersdelight:cooking_pot"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "C782005B927777AD"
-				item: "farmersdelight:skillet"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "B534EB07E525F4A1"
-				item: "farmersdelight:cutting_board"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "3F54E15E186C2FC4"
-				item: "farmersdelight:cabbage_seeds"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "C4B184E37DCE1543"
-				item: "farmersdelight:tomato_seeds"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "79A1FC02ACD80791"
-				item: "farmersdelight:onion"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "6BDCF67CD5F6EF97"
-				item: "farmersdelight:tomato"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "73BE835DD496D096"
-				item: "farmersdelight:cabbage"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "40468F0DC24F4A6A"
-				item: "minecraft:coal"
-				type: "item"
-			}
+				{
+					id: "4DC640AD0BDF2D62"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "3EA6C7183CC9308F"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "321208F553023213"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3F54E15E186C2FC4"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6A4B611D89DA37F7"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "79A1FC02ACD80791"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6BDCF67CD5F6EF97"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "73BE835DD496D096"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "40468F0DC24F4A6A"
+					item: "minecraft:coal"
+					type: "item"
+				}
 			]
 			title: "Походная кухня"
 			x: 6.0d
 			y: 3.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): боккен 1, деревянный длинный меч 1, мишени 2, стойки для брони 2, щит 1."
 				"После сдачи в лагере появится Наставник боя. Он продаёт книги навыков Epic Fight: Стойка и Уклонение — 2 железные, Движение — 3 железные, Пассивные — 4 железные, Личность — 1 золотая."
 			]
-			icon: "epicfight:bokken"
-			id: "99A3C9A524CE77AC"
+			icon: {
+				Count: 1
+				id: "epicfight:bokken"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5E4D949E4E3DDF94"
 			rewards: [
 				{
 					id: "663617C8A5804120"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
-					id: "E70AABC09E93533C"
+					id: "035CAD188FF9EF05"
 					item: "minecraft:cooked_beef"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #trainer darkrpg.camp 1"
@@ -556,96 +546,107 @@
 				}
 			]
 			tasks: [
-{
-				count: 1L
-				id: "808A17CBAFA0F232"
-				item: "epicfight:bokken"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "21A93B34FD3DED60"
-				item: "epicfight:wooden_longsword"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "CD4FA6AAA0B2C56D"
-				item: "minecraft:target"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "9CC30F71E25D71D8"
-				item: "minecraft:armor_stand"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "3AF3843B12A73EC7"
-				item: "minecraft:shield"
-				type: "item"
-			}
+				{
+					id: "4E4804C9D894F8F6"
+					item: {
+						Count: 1
+						id: "epicfight:bokken"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "21A93B34FD3DED60"
+					item: {
+						Count: 1
+						id: "epicfight:wooden_longsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "53FCBD8B5BAB0A37"
+					item: "minecraft:target"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "695A06D11251C2C3"
+					item: "minecraft:armor_stand"
+					type: "item"
+				}
+				{
+					id: "3AF3843B12A73EC7"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
 			]
 			title: "Тренировочная площадка"
 			x: 9.0d
 			y: 3.0d
-		},
+		}
 		{
-			dependencies: ["BCA6A1BC88CB41EE"]
 			description: [
 				"Собери и держи в инвентаре (предметы не списываются): драконий корм 8, огненная смесь 1, ледяная смесь 1, громовая смесь 1 (Fire/Frost/Lightning Lily Mixture)."
 				"После сдачи в лагере появится Драконовод. Он продаёт драконий корм (2 шт. — 3 меди, 8 шт. — 10 меди), смеси (9 меди) и амброзию (1 золотая). Драконью кровь он не продаёт."
 			]
 			icon: "iceandfire:dragon_meal"
-			id: "A81B59FE62EBCC22"
+			id: "3BBCC5053B0DC6DE"
 			rewards: [
 				{
 					id: "15C8220BE5704D2B"
 					type: "xp"
 					xp: 120
-				},
+				}
 				{
 					count: 4
 					id: "4EA010B9C62D350C"
 					item: "iceandfire:dragon_meal"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set #dragonkeeper darkrpg.camp 1"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "803D25EA36C6BACF"
+					id: "16CE98A3AE935415"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 8L
-				id: "641B4EBEC3413BEA"
-				item: "iceandfire:dragon_meal"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "D63A3F65AD696999"
-				item: "iceandfire:fire_stew"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "D3CEB05CAD0A7933"
-				item: "iceandfire:frost_stew"
-				type: "item"
-			},
-{
-				count: 1L
-				id: "AB4E5D6A24786A1E"
-				item: "iceandfire:lightning_stew"
-				type: "item"
-			}
+				{
+					count: 8L
+					id: "641B4EBEC3413BEA"
+					item: "iceandfire:dragon_meal"
+					type: "item"
+				}
+				{
+					id: "78EE3FAA87FAB691"
+					item: "iceandfire:fire_stew"
+					type: "item"
+				}
+				{
+					id: "4DC3CD211BDA8D8F"
+					item: "iceandfire:frost_stew"
+					type: "item"
+				}
+				{
+					id: "77B532618A59A460"
+					item: "iceandfire:lightning_stew"
+					type: "item"
+				}
 			]
 			title: "Драконий загон"
 			x: 12.0d

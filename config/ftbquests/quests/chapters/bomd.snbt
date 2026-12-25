@@ -9,17 +9,15 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Bosses of Mass Destruction добавляет мощных боссов с аренами и уникальными трофеями: Ночной Лич, Игнис, Обсидиановый голем, Пустотный цветок. Боссы требуют подготовки: возьми броню, еду, зелья и запасное оружие. Трофеи боссов — редкие материалы для крафта. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["Bosses of Mass Destruction добавляет мощных боссов с аренами и уникальными трофеями: Ночной Лич, Игнис, Обсидиановый голем, Пустотный цветок. Боссы требуют подготовки: возьми броню, еду, зелья и запасное оружие. Трофеи боссов — редкие материалы для крафта. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "bosses_of_mass_destruction:soul_star"
-			id: "8F40E91DEB552888"
+			id: "03D594C963890292"
 			rewards: [
 				{
 					id: "0E839DAF2A5B9764"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 4
 					id: "128A7CAF33F335FB"
@@ -27,113 +25,83 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "756F1A9420E45319"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
-			description: [
-				"Победи Ночного Лича в его подземелье и добудь Звезду души. Держи трофей в инвентаре."
-			]
+			description: ["Победи Ночного Лича в его подземелье и добудь Звезду души. Держи трофей в инвентаре."]
 			icon: "bosses_of_mass_destruction:soul_star"
 			id: "6011B01ACC72C102"
-			rewards: [
-				{
-					id: "45B18219E57426C4"
-					type: "xp"
-					xp: 180
-				}
-			]
-			tasks: [
-{
-				count: 1L
+			rewards: [{
+				id: "45B18219E57426C4"
+				type: "xp"
+				xp: 180
+			}]
+			tasks: [{
 				id: "0BCC248CF0386B2A"
 				item: "bosses_of_mass_destruction:soul_star"
 				type: "item"
-			}
-			]
+			}]
 			title: "Звезда души"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
-			description: [
-				"Добудь Пылающее око из огненного подземелья и держи его в инвентаре."
-			]
+			description: ["Добудь Пылающее око из огненного подземелья и держи его в инвентаре."]
 			icon: "bosses_of_mass_destruction:blazing_eye"
 			id: "7E0503A366597174"
-			rewards: [
-				{
-					id: "C26BEF718250CF6E"
-					type: "xp"
-					xp: 190
-				}
-			]
-			tasks: [
-{
-				count: 1L
-				id: "95B372BC04E56FDE"
+			rewards: [{
+				id: "102F9D6175D4A47A"
+				type: "xp"
+				xp: 190
+			}]
+			tasks: [{
+				id: "5320FF344FD3087C"
 				item: "bosses_of_mass_destruction:blazing_eye"
 				type: "item"
-			}
-			]
+			}]
 			title: "Пылающее око"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
-			description: [
-				"Победи обсидианового голема и добудь его сердце. Держи сердце в инвентаре."
-			]
+			description: ["Победи обсидианового голема и добудь его сердце. Держи сердце в инвентаре."]
 			icon: "bosses_of_mass_destruction:obsidian_heart"
 			id: "3FC675567CB259B1"
-			rewards: [
-				{
-					id: "FC9059FF28D38F21"
-					type: "xp"
-					xp: 210
-				}
-			]
-			tasks: [
-{
-				count: 1L
+			rewards: [{
+				id: "02C7FF2AECB9CAEB"
+				type: "xp"
+				xp: 210
+			}]
+			tasks: [{
 				id: "628AAE9607DEA720"
 				item: "bosses_of_mass_destruction:obsidian_heart"
 				type: "item"
-			}
-			]
+			}]
 			title: "Обсидиановое сердце"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["3FC675567CB259B1"]
-			description: [
-				"Добудь Пустотный шип в пустотном измерении и держи его в инвентаре."
-			]
+			description: ["Добудь Пустотный шип в пустотном измерении и держи его в инвентаре."]
 			icon: "bosses_of_mass_destruction:void_thorn"
 			id: "45F1C6BA23F1A95D"
-			rewards: [
-				{
-					id: "5B9EFE74D1301F1F"
-					type: "xp"
-					xp: 240
-				}
-			]
-			tasks: [
-{
-				count: 1L
-				id: "E4DDE93B909D1294"
+			rewards: [{
+				id: "5B9EFE74D1301F1F"
+				type: "xp"
+				xp: 240
+			}]
+			tasks: [{
+				id: "07F9F68F1C825587"
 				item: "bosses_of_mass_destruction:void_thorn"
 				type: "item"
-			}
-			]
+			}]
 			title: "Пустотный шип"
 			x: 6.0d
 			y: 0.0d

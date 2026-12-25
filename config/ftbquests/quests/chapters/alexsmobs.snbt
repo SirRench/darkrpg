@@ -9,36 +9,30 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Alex's Mobs добавляет десятки реальных и фантастических животных: от птиц и жуков до огромных существ. Начни с «Книги зверей» (Animal Dictionary): она подсказывает повадки, приманки, места обитания и дроп. Животных ищи в подходящих биомах, а незнакомых существ не трогай без нужды. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["Alex's Mobs добавляет десятки реальных и фантастических животных: от птиц и жуков до огромных существ. Начни с «Книги зверей» (Animal Dictionary): она подсказывает повадки, приманки, места обитания и дроп. Животных ищи в подходящих биомах, а незнакомых существ не трогай без нужды. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "alexsmobs:animal_dictionary"
-			id: "8FD2CEE81AAC4E2F"
+			id: "4B21DDBE7810DE3B"
 			rewards: [
 				{
 					id: "36CD87A4717BB953"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
-					count: 1
-					id: "F8A9EF6B84CB3F77"
+					id: "40544F333722DC79"
 					item: "alexsmobs:animal_dictionary"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "39295662708CBF10"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["8FD2CEE81AAC4E2F"]
 			description: [
 				"«Книга зверей» — твой путеводитель по существам Alex's Mobs."
 				"Держи книгу в инвентаре."
@@ -50,30 +44,25 @@
 					id: "0F104FB2AB88A775"
 					type: "xp"
 					xp: 60
-				},
+				}
 				{
 					count: 2
-					id: "E0C19989B7369F8A"
+					id: "14362C633EE4C8FD"
 					item: "minecraft:bread"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "297E8D9F24573E50"
 				item: "alexsmobs:animal_dictionary"
 				type: "item"
-			}
-			]
+			}]
 			title: "Книга зверей"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
-			description: [
-				"Собери 2 шкуры медведя и 2 пера бегунка. Держи их в инвентаре."
-			]
+			description: ["Собери 2 шкуры медведя и 2 пера бегунка. Держи их в инвентаре."]
 			icon: "alexsmobs:bear_fur"
 			id: "7A4D57C29062C6C1"
 			rewards: [
@@ -81,7 +70,7 @@
 					id: "08CA4821AE4F6A1D"
 					type: "xp"
 					xp: 90
-				},
+				}
 				{
 					count: 2
 					id: "45686E7D0BF70D67"
@@ -90,36 +79,40 @@
 				}
 			]
 			tasks: [
-{
-				count: 2L
-				id: "83FF1A458BF19F4A"
-				item: "alexsmobs:bear_fur"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "1302727B2251D9AC"
-				item: "alexsmobs:roadrunner_feather"
-				type: "item"
-			}
+				{
+					count: 2L
+					id: "7D0A0C43E567B878"
+					item: "alexsmobs:bear_fur"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1302727B2251D9AC"
+					item: "alexsmobs:roadrunner_feather"
+					type: "item"
+				}
 			]
 			title: "Перья и мех"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["7A4D57C29062C6C1"]
-			description: [
-				"Создай ботинки бегунка (Roadrunner Boots) и держи их в инвентаре."
-			]
-			icon: "alexsmobs:roadrunner_boots"
+			description: ["Создай ботинки бегунка (Roadrunner Boots) и держи их в инвентаре."]
+			icon: {
+				Count: 1
+				id: "alexsmobs:roadrunner_boots"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "7766B9DBE32EE17B"
 			rewards: [
 				{
-					id: "DF0A9E0C38B27747"
+					id: "1DC517DFBABE8229"
 					type: "xp"
 					xp: 110
-				},
+				}
 				{
 					count: 2
 					id: "77B4F1DE2C3C99F3"
@@ -127,23 +120,24 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "DD89B493CC1B57AB"
-				item: "alexsmobs:roadrunner_boots"
+			tasks: [{
+				id: "43932ECF307F180B"
+				item: {
+					Count: 1
+					id: "alexsmobs:roadrunner_boots"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
-			}
-			]
+			}]
 			title: "Ботинки бегунка"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["7766B9DBE32EE17B"]
-			description: [
-				"Добудь бутылку с лавой (Lava Bottle) и держи её в инвентаре."
-			]
+			description: ["Добудь бутылку с лавой (Lava Bottle) и держи её в инвентаре."]
 			icon: "alexsmobs:lava_bottle"
 			id: "4531ACE04A14FCB8"
 			rewards: [
@@ -151,22 +145,19 @@
 					id: "320663FA00B37577"
 					type: "xp"
 					xp: 130
-				},
+				}
 				{
 					count: 4
-					id: "D8D9DD8406FC97B6"
+					id: "5885B55E5B088953"
 					item: "coinsje:copper_coin"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "B2449FD0932AEF47"
+			tasks: [{
+				id: "43578712E3DA90F3"
 				item: "alexsmobs:lava_bottle"
 				type: "item"
-			}
-			]
+			}]
 			title: "Огненный вдох"
 			x: 6.0d
 			y: 0.0d

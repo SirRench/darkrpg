@@ -4,12 +4,11 @@
 	filename: "three_crowns"
 	group: ""
 	icon: "minecraft:white_banner"
-	id: "8A0894E51B6D6CBA"
+	id: "010E5F62833796BF"
 	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["9E0350DE9FC7C0E9"]
 			description: [
 				"Глава II. Три короны."
 				"Север — это уменьшение Z (на F3: «Towards negative Z»). Северо-восток (x>1500, z<-1500) тоже относится к Северу."
@@ -23,16 +22,15 @@
 					id: "7EF1951754E6D556"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
-					id: "E4FABD04D36FA0AC"
+					id: "73FFB940E0A3EED5"
 					item: "minecraft:leather"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				dimension: "minecraft:overworld"
 				id: "742B0C237F9F62F6"
 				ignore_dimension: false
@@ -47,12 +45,11 @@
 					3500
 				]
 				type: "location"
-			}
-			]
+			}]
 			title: "Северная корона"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["02C2987EE6D305EE"]
 			description: [
@@ -62,55 +59,54 @@
 				"Заказы всех трёх корон откроют «Наследие ордена»."
 			]
 			icon: "minecraft:coal"
-			id: "BAB85D1E6D2E6DE6"
+			id: "40A6462E9C531244"
 			rewards: [
 				{
-					id: "F6206299765109E8"
+					id: "604E6BE226B65DB5"
 					type: "xp"
 					xp: 130
-				},
+				}
 				{
 					count: 4
 					id: "52364753636726B5"
 					item: "coinsje:copper_coin"
 					type: "item"
-				},
+				}
 				{
 					count: 4
-					id: "8EB50454D6769D0B"
+					id: "4668EC8FC19DCF97"
 					item: "minecraft:cooked_beef"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 3"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "E4FE65AE357A878E"
+					id: "143F2B8130C5847E"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 8L
-				id: "2B37F3FAD61649AB"
-				item: "minecraft:coal"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "42EE3716090D96BB"
-				item: "minecraft:leather"
-				type: "item"
-			}
+				{
+					count: 8L
+					id: "2B37F3FAD61649AB"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "42EE3716090D96BB"
+					item: "minecraft:leather"
+					type: "item"
+				}
 			]
 			title: "Заказ Северной короны"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["9E0350DE9FC7C0E9"]
 			description: [
 				"Глава II. Три короны."
 				"Восток — это увеличение X (x > 1500)."
@@ -121,19 +117,18 @@
 			id: "2B1833EF96555529"
 			rewards: [
 				{
-					id: "A421711950CAD9CF"
+					id: "67D5BACBB8C215B6"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 8
-					id: "90B358A76DE23D50"
+					id: "08565A84D7F0C838"
 					item: "minecraft:bread"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				dimension: "minecraft:overworld"
 				id: "06CA1EC6F1F73399"
 				ignore_dimension: false
@@ -148,12 +143,11 @@
 					6500
 				]
 				type: "location"
-			}
-			]
+			}]
 			title: "Вольные города"
 			x: 0.0d
 			y: 3.0d
-		},
+		}
 		{
 			dependencies: ["2B1833EF96555529"]
 			description: [
@@ -169,49 +163,48 @@
 					id: "747164C3E445784A"
 					type: "xp"
 					xp: 130
-				},
+				}
 				{
 					count: 4
-					id: "AE02922B2B6B0299"
+					id: "05A48AD955A0F7A4"
 					item: "coinsje:copper_coin"
 					type: "item"
-				},
+				}
 				{
 					count: 2
 					id: "7D5A3FAFA09A3543"
 					item: "minecraft:iron_ingot"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 3"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "9EF534B1B18489F2"
+					id: "7FF60657974D99C7"
 					silent: true
 					type: "command"
 				}
 			]
 			tasks: [
-{
-				count: 8L
-				id: "F35DF92A31ADB55C"
-				item: "minecraft:bread"
-				type: "item"
-			},
-{
-				count: 4L
-				id: "5319E5F2D668E670"
-				item: "minecraft:iron_ingot"
-				type: "item"
-			}
+				{
+					count: 8L
+					id: "7EF9EB70F8172E2C"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5319E5F2D668E670"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
 			]
 			title: "Заказ Вольных городов"
 			x: 2.0d
 			y: 3.0d
-		},
+		}
 		{
-			dependencies: ["9E0350DE9FC7C0E9"]
 			description: [
 				"Глава II. Три короны."
 				"Запад — это уменьшение X (x < -1500)."
@@ -225,13 +218,13 @@
 					id: "452FA7DB52F97DD0"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 2
 					id: "208EE597C83DBD77"
 					item: "minecraft:oak_sapling"
 					type: "item"
-				},
+				}
 				{
 					count: 4
 					id: "4BC6C82910CB4A03"
@@ -239,8 +232,7 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				dimension: "minecraft:overworld"
 				id: "4D8A359416EB709F"
 				ignore_dimension: false
@@ -255,12 +247,11 @@
 					6500
 				]
 				type: "location"
-			}
-			]
+			}]
 			title: "Древний предел"
 			x: 0.0d
 			y: 6.0d
-		},
+		}
 		{
 			dependencies: ["5C5190A50F645BED"]
 			description: [
@@ -273,22 +264,22 @@
 			id: "12B1CAFF495AB93C"
 			rewards: [
 				{
-					id: "F52B600CDB5689F4"
+					id: "5D1262B96A2E7703"
 					type: "xp"
 					xp: 130
-				},
+				}
 				{
 					count: 4
-					id: "ED515920F5F5BA4D"
+					id: "4164D1F1B7BB5842"
 					item: "coinsje:copper_coin"
 					type: "item"
-				},
+				}
 				{
 					count: 8
-					id: "863A0D50496396D9"
+					id: "7060AF8FCBB929E5"
 					item: "minecraft:paper"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 3"
@@ -300,18 +291,18 @@
 				}
 			]
 			tasks: [
-{
-				count: 8L
-				id: "9F76F0697F537A5A"
-				item: "minecraft:oak_log"
-				type: "item"
-			},
-{
-				count: 2L
-				id: "A2A82BCF6B6E16E4"
-				item: "minecraft:emerald"
-				type: "item"
-			}
+				{
+					count: 8L
+					id: "08F0456FF84E348A"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6ABDB459048D6D73"
+					item: "minecraft:emerald"
+					type: "item"
+				}
 			]
 			title: "Заказ Древнего предела"
 			x: 2.0d

@@ -9,9 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"Deeper and Darker расширяет Глубинную тьму: Изнанку, скалк-мобов, эхо-осколки и снаряжение Хранителя. Начни с древнего города под землёй: найди портал в Изнанку, возьми факелы, еду и блоки. Скалк-мобы слышат шаги, а Хранитель смертельно опасен. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["Deeper and Darker расширяет Глубинную тьму: Изнанку, скалк-мобов, эхо-осколки и снаряжение Хранителя. Начни с древнего города под землёй: найди портал в Изнанку, возьми факелы, еду и блоки. Скалк-мобы слышат шаги, а Хранитель смертельно опасен. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "deeperdarker:heart_of_the_deep"
 			id: "075B88BE3DDF6F74"
 			rewards: [
@@ -19,7 +17,7 @@
 					id: "52722904253880A6"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 8
 					id: "4D51C3980860F28E"
@@ -27,29 +25,25 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "54C4997CBB35A94A"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["075B88BE3DDF6F74"]
-			description: [
-				"Добудь Сердце глубин в Изнанке и держи его в инвентаре."
-			]
+			description: ["Добудь Сердце глубин в Изнанке и держи его в инвентаре."]
 			icon: "deeperdarker:heart_of_the_deep"
 			id: "460ABA2B50B8048A"
 			rewards: [
 				{
-					id: "D338AA6AD037CF85"
+					id: "4C50D0F085A23DC5"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
 					id: "143AABF34076BA42"
@@ -57,63 +51,60 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
-				id: "B52969FF5473C883"
+			tasks: [{
+				id: "15E001EF86B2A054"
 				item: "deeperdarker:heart_of_the_deep"
 				type: "item"
-			}
-			]
+			}]
 			title: "Сердце глубин"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["460ABA2B50B8048A"]
-			description: [
-				"Собери 4 резонариума — сплава Изнанки. Держи их в инвентаре."
-			]
+			description: ["Собери 4 резонариума — сплава Изнанки. Держи их в инвентаре."]
 			icon: "deeperdarker:resonarium"
 			id: "43D2ABD9FB59856C"
 			rewards: [
 				{
-					id: "EBD1EAE5FA30F08D"
+					id: "168F63AC027CCD33"
 					type: "xp"
 					xp: 120
-				},
+				}
 				{
 					count: 2
-					id: "E6DBD37C0E5A5E22"
+					id: "624393FA6A0FE4F0"
 					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				count: 4L
 				id: "626BE90CE8025E2C"
 				item: "deeperdarker:resonarium"
 				type: "item"
-			}
-			]
+			}]
 			title: "Резонариум"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["43D2ABD9FB59856C"]
-			description: [
-				"Создай резонариумовые ботинки — часть брони Хранителя — и держи их в инвентаре."
-			]
-			icon: "deeperdarker:resonarium_boots"
+			description: ["Создай резонариумовые ботинки — часть брони Хранителя — и держи их в инвентаре."]
+			icon: {
+				Count: 1
+				id: "deeperdarker:resonarium_boots"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "3A15DC5BF34D4456"
 			rewards: [
 				{
-					id: "FCF9F3D9B95E9E10"
+					id: "19A1AF22AB2FCDDF"
 					type: "xp"
 					xp: 140
-				},
+				}
 				{
 					count: 2
 					id: "6F8145FAD0269FA8"
@@ -121,45 +112,43 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "34FFF95AD74196B2"
-				item: "deeperdarker:resonarium_boots"
+				item: {
+					Count: 1
+					id: "deeperdarker:resonarium_boots"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
-			}
-			]
+			}]
 			title: "Ботинки Хранителя"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
-			description: [
-				"Добудь усиленный эхо-осколок и держи его в инвентаре."
-			]
+			description: ["Добудь усиленный эхо-осколок и держи его в инвентаре."]
 			icon: "deeperdarker:reinforced_echo_shard"
 			id: "61EF1660F50F5DE1"
 			rewards: [
 				{
-					id: "A471EF7814ECEB2D"
+					id: "7CFEC5DE4B990031"
 					type: "xp"
 					xp: 150
-				},
+				}
 				{
 					count: 2
-					id: "A168A1AFC9FCB1A0"
+					id: "5E376674324A9E7D"
 					item: "minecraft:echo_shard"
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "7F266D49DB22CC0E"
 				item: "deeperdarker:reinforced_echo_shard"
 				type: "item"
-			}
-			]
+			}]
 			title: "Усиленный осколок"
 			x: 6.0d
 			y: 0.0d

@@ -9,32 +9,34 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["BAB85D1E6D2E6DE6", "36068FAEDFC1515A", "12B1CAFF495AB93C"]
+			dependencies: [
+				"36068FAEDFC1515A"
+				"12B1CAFF495AB93C"
+			]
 			description: [
 				"Глава III. Наследие ордена."
 				"Дракон дышит только в бою. Возьми пустые стеклянные бутылки и собери дыхание дракона, пока он дышит (ПКМ бутылкой по облаку)."
 				"Держи дыхание в инвентаре — задача проверит его наличие."
 			]
 			icon: "minecraft:dragon_breath"
-			id: "999610859E70AF80"
+			id: "333C9033DD71F756"
 			rewards: [
 				{
-					id: "89993D708BB68D3A"
+					id: "4066FC2B7A419453"
 					type: "xp"
 					xp: 180
-				},
+				}
 				{
-					count: 1
-					id: "9A73F48DD60969FF"
+					id: "3206F60F30620019"
 					item: "coinsje:gold_coin"
 					type: "item"
-				},
+				}
 				{
 					count: 4
 					id: "6834A267C1225A16"
 					item: "minecraft:cooked_beef"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 4"
@@ -45,32 +47,28 @@
 					type: "command"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "3DC4FB93EBE0EB8C"
 				item: "minecraft:dragon_breath"
 				type: "item"
-			}
-			]
+			}]
 			title: "Дыхание дракона"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["999610859E70AF80"]
 			description: [
 				"Край полон странных плодов и жемчуга."
 				"Собери и держи в инвентаре 8 плодов хоруса и 8 жемчужин Края."
 			]
 			icon: "minecraft:chorus_fruit"
-			id: "A9F1E011898AC8E7"
+			id: "67B9234EF86C8916"
 			rewards: [
 				{
 					id: "0A55B7C0F9835DE3"
 					type: "xp"
 					xp: 150
-				},
+				}
 				{
 					count: 2
 					id: "0F550992C386C83F"
@@ -79,43 +77,41 @@
 				}
 			]
 			tasks: [
-{
-				count: 8L
-				id: "74BC9F99B95D2D5A"
-				item: "minecraft:chorus_fruit"
-				type: "item"
-			},
-{
-				count: 8L
-				id: "BA1F51101848E8A6"
-				item: "minecraft:ender_pearl"
-				type: "item"
-			}
+				{
+					count: 8L
+					id: "74BC9F99B95D2D5A"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6204A45E44459ED0"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
 			]
 			title: "Осколки Края"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["A9F1E011898AC8E7"]
 			description: [
 				"Дракон Края охраняет последнюю тайну ордена."
 				"Победи дракона Края и забери его яйцо. Достижение засчитается, когда яйцо окажется у тебя в инвентаре."
 			]
 			icon: "minecraft:dragon_egg"
-			id: "DE891ECDED667FB5"
+			id: "6B83579A2D95FC40"
 			rewards: [
 				{
-					id: "91967CA7C25EF7DF"
+					id: "5D38AE9A8DE86475"
 					type: "xp"
 					xp: 200
-				},
+				}
 				{
-					count: 1
 					id: "29D5C7E6ABC85F45"
 					item: "coinsje:gold_coin"
 					type: "item"
-				},
+				}
 				{
 					count: 4
 					id: "511E6484E2407C5F"
@@ -123,64 +119,59 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				advancement: "darkrpg:legacy/dragon_egg"
 				criterion: ""
 				id: "44838469310BAEB2"
 				type: "advancement"
-			}
-			]
+			}]
 			title: "Яйцо дракона"
 			x: 4.0d
 			y: 0.0d
-		},
+		}
 		{
-			dependencies: ["DE891ECDED667FB5"]
 			description: [
 				"Ты прошёл путь от костра до врат Края. Собери всё воедино."
 				"Нажми галочку в задании, чтобы завершить историю: титул, клинок «Последнего очага» и книга «Последние слова» появятся в награде."
 				"Три короны признали гильдию, а её пламя больше не погаснет."
 			]
 			icon: "minecraft:dragon_egg"
-			id: "8F7133907E35D768"
+			id: "5C97C4E882B1CB86"
 			rewards: [
 				{
 					id: "0F8E45F5732DF1AB"
 					type: "xp"
 					xp: 250
-				},
+				}
 				{
 					count: 3
 					id: "59BD99399178865E"
 					item: "coinsje:gold_coin"
 					type: "item"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/function darkrpg:story/finale_end"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "C8831254A840A695"
+					id: "476591482539A0FA"
 					silent: true
 					type: "command"
-				},
+				}
 				{
 					auto: "invisible"
 					command: "/scoreboard players set {p} darkrpg.story 5"
 					elevate_perms: true
 					exclude_from_claim_all: true
-					id: "D04DB4995DC96724"
+					id: "0D3194F432A36724"
 					silent: true
 					type: "command"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "1DD498DCE6FBD031"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "Наследие ордена"
 			x: 6.0d
 			y: 0.0d

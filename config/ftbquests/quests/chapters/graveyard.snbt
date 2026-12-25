@@ -9,9 +9,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			description: [
-				"The Graveyard добавляет проклятые структуры, нежить и тёмное железо. Начни с поиска проклятых земель и руин; запасись факелами, едой и оружием. Тёмное железо встречается в проклятых структурах, а костяной кинжал и саркофаг пригодятся в бою и быту. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."
-			]
+			description: ["The Graveyard добавляет проклятые структуры, нежить и тёмное железо. Начни с поиска проклятых земель и руин; запасись факелами, едой и оружием. Тёмное железо встречается в проклятых структурах, а костяной кинжал и саркофаг пригодятся в бою и быту. Отметь выполнение галочкой. Глава необязательная — её можно начать в любой момент."]
 			icon: "graveyard:dark_iron_ingot"
 			id: "70C8CB27302E0FE2"
 			rewards: [
@@ -19,7 +17,7 @@
 					id: "75B1AC972088211D"
 					type: "xp"
 					xp: 50
-				},
+				}
 				{
 					count: 8
 					id: "565B8FDAD46C18FE"
@@ -27,16 +25,14 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				id: "6F88229D9662EC64"
 				type: "checkmark"
-			}
-			]
+			}]
 			title: "С чего начать"
 			x: -2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["70C8CB27302E0FE2"]
 			description: [
@@ -50,39 +46,41 @@
 					id: "5898794A860B944F"
 					type: "xp"
 					xp: 90
-				},
+				}
 				{
 					count: 2
-					id: "D51142B3308FB675"
+					id: "07B62F8EAEC028DD"
 					item: "minecraft:iron_ingot"
 					type: "item"
 				}
 			]
-			tasks: [
-{
+			tasks: [{
 				count: 2L
-				id: "DD76884FA16E9EE0"
+				id: "34AD076DD2B2A0CD"
 				item: "graveyard:dark_iron_ingot"
 				type: "item"
-			}
-			]
+			}]
 			title: "Тёмное железо"
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["70C8CB27302E0FE2"]
-			description: [
-				"Создай костяной кинжал и держи его в инвентаре."
-			]
-			icon: "graveyard:bone_dagger"
+			description: ["Создай костяной кинжал и держи его в инвентаре."]
+			icon: {
+				Count: 1
+				id: "graveyard:bone_dagger"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "39D1948335B1453F"
 			rewards: [
 				{
-					id: "8B67DBBE37718CDF"
+					id: "43F12AA310A83915"
 					type: "xp"
 					xp: 100
-				},
+				}
 				{
 					count: 4
 					id: "08DDC7F957D6DC16"
@@ -90,31 +88,32 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "3168E15BBA825631"
-				item: "graveyard:bone_dagger"
+				item: {
+					Count: 1
+					id: "graveyard:bone_dagger"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
-			}
-			]
+			}]
 			title: "Кинжал из кости"
 			x: 2.0d
 			y: 0.0d
-		},
+		}
 		{
 			dependencies: ["39D1948335B1453F"]
-			description: [
-				"Создай саркофаг — он пригодится в проклятых землях. Держи его в инвентаре."
-			]
+			description: ["Создай саркофаг — он пригодится в проклятых землях. Держи его в инвентаре."]
 			icon: "graveyard:sarcophagus"
 			id: "7EC10D3669A3D94C"
 			rewards: [
 				{
-					id: "DD466F83E81788DE"
+					id: "2A5E784782CFFBD8"
 					type: "xp"
 					xp: 120
-				},
+				}
 				{
 					count: 2
 					id: "1B6C7044A2936873"
@@ -122,14 +121,11 @@
 					type: "item"
 				}
 			]
-			tasks: [
-{
-				count: 1L
+			tasks: [{
 				id: "12002745B8FC7622"
 				item: "graveyard:sarcophagus"
 				type: "item"
-			}
-			]
+			}]
 			title: "Саркофаг"
 			x: 4.0d
 			y: 0.0d
