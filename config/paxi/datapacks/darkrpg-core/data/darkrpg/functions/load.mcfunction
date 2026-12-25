@@ -26,6 +26,7 @@ scoreboard objectives add darkrpg.sleep minecraft.custom:minecraft.sleep_in_bed
 scoreboard players set #nine darkrpg.state 9
 scoreboard players set #ten darkrpg.state 10
 scoreboard players set #fifteen darkrpg.state 15
+scoreboard players set #sixtyfour darkrpg.state 64
 scoreboard players set #eightyone darkrpg.state 81
 scoreboard players set #event_timer darkrpg.state 0
 scoreboard objectives add darkrpg.hud dummy
